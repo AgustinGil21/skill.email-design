@@ -55,6 +55,8 @@ All the text, in the product's language, with believable content, and the table 
 - With an existing system: use it and improve within it. With a brand but no system: its color, type, voice and
   objects are material for an idea of your own.
 - Without it, or a campaign: `workflows/directions.md`.
+- Write the register in one line, with its evidence (`knowledge/26-art-direction.md`, "Register"). Sober and playful are
+  both designed; choosing by habit is the mistake.
 - Write the idea in one sentence, choose the family (document, letter, poster, page, object, signal), and what
   dominates.
 - Write six ideas and discard the first ones: they are everybody's. The idea has to be **seen**, not only explained in

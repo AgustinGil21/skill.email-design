@@ -3,6 +3,28 @@
 Constraints do not explain why most emails look the same; defaults do. With one column, system type, flat color and
 space it is possible to make something nobody confuses. The files in `templates/emails/` try to show it.
 
+## Register: how far to go
+
+Decide it before looking for ideas. It comes from evidence, not from the kind of email nor from what worked last time.
+
+| Look at | Asks for restraint | Allows play |
+| --- | --- | --- |
+| **How the brand speaks today**: website, app, emails, advertising | Precise, institutional, few adjectives | Jokes, objects of its own, slang |
+| **Who reads and how** | Any age, in a hurry, will file or forward it, has been deceived by false emails | Chose the brand, reads for pleasure |
+| **The moment** | Money out, health, law, security, bad news | Arrival, launch, celebration |
+| **What a misunderstanding costs** | A claim, a missed deadline, a fraud | Nothing serious |
+
+Write one line with the conclusion: "BBVA, adults who fear phishing, money already charged: sober; the idea is to answer
+why it went up". If the signs contradict each other, the moment and the cost weigh more than the brand: a funny brand
+is also plain when it charges twice by mistake.
+
+**Sober is not generic, and creative is not funny.** In a sober email the idea is in the information: which question is
+answered first, which comparison saves a call, what is left out, one typographic decision held to the end. An object,
+a pun or an illustration there takes away credibility.
+
+If the last emails went well with a resource (an illustrated object, a scene, a big number), that is the reason to
+doubt it in the next one, not to repeat it.
+
 ## Find the idea
 
 1. **Write what the reader feels before and after.** "Is it today?" becomes "It is today, at 20:30".
@@ -30,7 +52,8 @@ If the sentence works for any other company ("clean, modern and friendly"), ther
 
 ## Families to compare directions
 
-They are points of departure to look for differences, not styles to apply.
+They are points of departure to look for differences, not styles to apply, and the list is not closed: the best answer
+may be in none of them.
 
 - **Document**: ticket, invoice, timetable. For information people keep.
 - **Letter**: text, narrow, signed. For news from a person.
@@ -84,5 +107,5 @@ Take the principle, never the drawing. The whole collection, with what works and
 ## Restraint by moment
 
 Bad news, security and money that failed ask for calm: there, character is precision and a good sentence. A code, a
-receipt or a shipping notice are not bad news: they are the emails people open most, and they admit an idea if the
-fact is still found first. How far to go is a question for the person, not a rule.
+receipt or a shipping notice can admit more, if the brand and its readers do ("Register") and the fact is still found
+first. How far to go is a question for the person, not a rule.

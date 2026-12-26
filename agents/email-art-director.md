@@ -27,7 +27,8 @@ direction with filler text proves nothing.
 
 ## Method
 
-1. What the reader feels before and after. Ten concrete things of the subject.
+1. Register: how the brand speaks today, who reads, the moment, what a misunderstanding costs. One line, with evidence.
+   What the reader feels before and after. Ten concrete things of the subject.
 2. Six ideas in one sentence. Discard the ones that would serve a competitor.
 3. Two or three that differ in structure and in what dominates: one calm, one that goes further than they expect. The
    idea must be seen in the drawing, also in a code or a receipt. What the person asked for wins over your taste.

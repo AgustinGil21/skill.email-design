@@ -14,6 +14,7 @@ Argentina, with sample data.
 | Demo | Idea | Subject | Preheader |
 | --- | --- | --- | --- |
 | [Amazon, account created](amazon-account-created/email.html) | Opening the account is opening a box: the sheet with the data comes out, and the label says what is left to fill in | Ya tenés cuenta en Amazon | Guardá una dirección y tu primera compra va a ser más rápida. |
+| [BBVA, invoice](bbva-invoice/email.html) | Sober: the invoice answers why it went up, and has no links or attachments because its readers receive false emails | Tu factura de diciembre ya está paga | Se debitó de tu cuenta terminada en 4471. Subió respecto de noviembre: te contamos por qué. |
 | [Starbucks, sign-in code](starbucks-sign-in-code/email.html) | The email is the cup: the code on the sleeve, the data in the boxes a barista fills in | 482913 es tu código de Starbucks | Vence a las 10:42 y sirve una sola vez. No lo compartas con nadie. |
 | [WhatsApp, sign-in code](whatsapp-sign-in-code/email.html) | "This message is not forwarded": a chat with the code, and the scam to recognize, with its answer | 730416 es tu código de WhatsApp | Vence a las 21:24 y sirve una sola vez. No se lo pases a nadie. |
 
@@ -24,4 +25,5 @@ Argentina, with sample data.
 - Adding a demo: a folder `<brand>-<type>/` with `email.html`, `email.txt` and `img/`, a row here, and an entry under its
   brand in `index.html`.
 - Amazon: the passkey link goes to the account page.
+- BBVA: amounts, invoice number and customer are samples. That the full invoice is in the app is an assumption.
 - Starbucks: the registered address is still `[data: …]`, because no current official source was found.

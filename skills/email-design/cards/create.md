@@ -13,7 +13,8 @@ The compact version of `workflows/create.md`.
 5. **Slop core list** (`knowledge/slop/README.md`).
 6. **Inbox first.** Sender, three subjects, three preheaders, a recommendation.
 7. **Copy** complete, with real data and with the empty cases.
-8. **Idea.** One sentence from the sender's world, turned into the drawing. Open look: two or three directions
+8. **Register, then idea.** Brand, reader, moment and cost of a misunderstanding say how sober or playful it is
+   (`knowledge/26-art-direction.md`). Idea: one sentence from the sender's world, turned into the drawing. Open look: two or three directions
    (`workflows/directions.md`). Existing brand: its emails give the material, not the limit.
 9. **Parts.** Logo, support, networks, links, legal identity: what has to be there, and where each lives in this idea
    (`knowledge/27-the-complete-email.md`). Skeleton in one line, different from your last emails for other senders.

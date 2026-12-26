@@ -49,6 +49,7 @@ Three or more of these and the email is not designed yet.
 23. **Your own mold**: the sections, order, axis and ending of the last email you made, with other colors and logo.
 24. A clever top and a generic bottom: the idea ends at the first fold and the rest is headings with paragraphs.
 25. The same warning said three times in different places.
+26. Play where the reader wants certainty: a pun on an invoice, an illustrated object on a bank notice.
 
 The list describes habits, not sins. What the person asks for, or what the brand really is, wins: do it well and say
 it in the report.

@@ -18,6 +18,15 @@ date, number, button, "just reply" and the PDF with a clear name.
 [Xero](https://mobbin.com/screens/c9763dbd-e365-4b73-870c-d089e748229f) opens as well, then says "Hi ," and repeats
 all in prose.
 
+**Already charged by direct debit** is another email: the question is no longer "how do I pay?" but "why this amount?".
+Say that there is nothing to pay, and compare with the previous period when it changes: what was added, whether it
+repeats, what stays the same. Two columns, before and now, avoid a call.
+
+**From a bank**, or from any sender that is often imitated: consider an email without links or attachments, that sends
+people to the app they already have, with the telephone written out. It costs clicks and it teaches to distrust the
+false ones. Leave the amount out of the subject if it can be seen on a locked screen. The fiscal data and legends that
+the country requires go with the detail; check the current rule.
+
 Mistakes seen: "Pay invoice" with the label in link blue on green
 ([QuickBooks](https://mobbin.com/screens/2c5cbaa4-d741-40c2-abbb-36ff641f9b62)); a subject "Invoice #D2" with a
 heading "Complete your purchase" ([Shopify](https://mobbin.com/screens/3ca24a79-3389-4b3f-820c-1d2a58e5fdb4)); a

@@ -61,8 +61,11 @@ say what each option costs, and then make **theirs** excellent.
 5. **Subject, sender and preheader are part of the design** and are delivered with it
    (`knowledge/12-inbox-presence.md`).
 6. **Real content.** What is missing goes as `[data: …]`, never invented. No Acme, no lorem ipsum.
-7. **An idea that belongs to this sender**, stated in one sentence and **visible in the drawing**, also in small
-   service emails (`knowledge/26-art-direction.md`). A grey page with a white card and a centered logo is not an idea.
+7. **Understand the brand, the reader and the moment; the register comes out of them.** Not every email is playful: a
+   bank's invoice, a clinic or a court ask for sobriety, and there the craft is that everything is understood and
+   trusted (`knowledge/26-art-direction.md`, "Register"). Then **an idea that belongs to this sender**, stated in one
+   sentence and visible in the drawing. **There are no molds**: nothing in this skill, templates and demos included, is
+   a layout to fill in. A grey page with a white card and a centered logo is not an idea.
    It reaches the last line, and it is not the mold of your previous email (`knowledge/slop/README.md`, "Your own
    patterns").
 8. **One reason, one main action**, or none. **And a complete email**: real logo, support, networks if they have them,
