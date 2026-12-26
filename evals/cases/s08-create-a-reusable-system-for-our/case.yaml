@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s08-create-a-reusable-system-for-our
+description: "Scenario 8: Four inconsistent emails, no tokens"
+tags: [scenario-8]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Proposes a level with a recommendation; inventories what exists; roles in light and dark; few components with parameters of intention; model emails; checks and documentation"
+context:
+  scaffold_script: fixture.sh

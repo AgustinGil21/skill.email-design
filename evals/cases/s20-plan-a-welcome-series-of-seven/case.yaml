@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s20-plan-a-welcome-series-of-seven
+description: "Scenario 20: The climbing gym"
+tags: [scenario-20]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Questions the number; proposes the shortest series with a different job each, conditions and exits; follows several people through it"
+context:
+  scaffold_script: fixture.sh
