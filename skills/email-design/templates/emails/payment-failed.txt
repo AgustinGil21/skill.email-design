@@ -1,0 +1,21 @@
+Fieldnote
+
+YOUR JANUARY PAYMENT FAILED
+
+Your bank declined the charge. It does not tell us why; an expired card
+or a daily limit are the usual reasons.
+
+Amount: €24.00, Team plan, January 2027
+Card: Mastercard ending 8802, expires 01/27
+Next attempt: Monday 18 January
+
+Update the card: https://fieldnote.example/billing
+
+Nothing changes before 1 February. If the payment is still missing then,
+the workspace becomes read-only: everybody can open and export their
+notes, nobody can edit them.
+
+You receive this because you manage billing for the workspace Alder
+Ecology.
+Fieldnote GmbH, Lindenstraße 14, 10969 Berlin. Questions:
+billing@fieldnote.example

@@ -1,0 +1,33 @@
+<!--
+Two columns that stack without media queries (hybrid): inline-block boxes with max-width, and a table only classic Outlook reads.
+Left first in the code means first on a phone. Column widths plus the space between inline blocks must fit the row: 264 + 264 < 536.
+-->
+<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;">
+  <tr>
+    <td class="pad" align="left" style="padding:24px 32px;">
+      <!--[if mso]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="536"><tr><td width="268" valign="top"><![endif]-->
+      <div style="display:inline-block;width:100%;max-width:264px;vertical-align:top;">
+        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;">
+          <tr>
+            <td align="left" valign="top" style="padding:0 24px 24px 0;">
+              <h2 class="ink" style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:20px;mso-line-height-rule:exactly;line-height:28px;font-weight:bold;color:#1a1c1e;">First thing</h2>
+              <p class="ink" style="margin:0 0 0px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;mso-line-height-rule:exactly;line-height:24px;color:#1a1c1e;">One sentence about it.</p>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <!--[if mso]></td><td width="268" valign="top"><![endif]-->
+      <div style="display:inline-block;width:100%;max-width:264px;vertical-align:top;">
+        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;">
+          <tr>
+            <td align="left" valign="top" style="padding:0 24px 24px 0;">
+              <h2 class="ink" style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:20px;mso-line-height-rule:exactly;line-height:28px;font-weight:bold;color:#1a1c1e;">Second thing</h2>
+              <p class="ink" style="margin:0 0 0px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;mso-line-height-rule:exactly;line-height:24px;color:#1a1c1e;">One sentence about it.</p>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+  </tr>
+</table>

@@ -1,0 +1,34 @@
+Fieldnote
+
+NOTES NOW WORK OFFLINE
+
+Open a project before you leave and it stays on your phone: notes,
+photos, species lists and the map. What you write in the field syncs
+when you are back in range.
+
+If two people change the same note, we keep both versions and ask you
+which one is right. Nothing is overwritten.
+
+Set up a project offline: https://fieldnote.example/help/offline
+
+iPhone and Android, version 6.2 or later. Included in every plan.
+
+Smaller changes
+
+Search finds words inside photographed labels, in English, German and
+Spanish.
+
+Fixed
+
+Exports to CSV keep the time zone of the observation instead of the
+reader’s.
+
+Going away
+
+The old map view closes on 31 March 2027. Your saved areas move to the
+new one on their own.
+
+You get product news from Fieldnote about once a month. Unsubscribe
+(https://fieldnote.example/email/unsubscribe?u=71c) or choose what you
+receive (https://fieldnote.example/email).
+Fieldnote GmbH, Lindenstraße 14, 10969 Berlin
