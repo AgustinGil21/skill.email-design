@@ -23,6 +23,7 @@ export async function loadLexicon(languages) {
 const VISUAL = [
   [/linear-gradient\([^)]*(?:#(?:6366f1|8b5cf6|7c3aed|a855f7|4f46e5|667eea|764ba2|9333ea)|purple|violet|indigo)[^)]*/gi, 'purple-gradient', 'Purple to blue gradient: the default look of generated design'],
   [/-webkit-background-clip:\s*text|background-clip:\s*text/gi, 'gradient-text', 'Gradient text: invisible in clients that drop the gradient, generic in the rest'],
+  [/border(?:Left|Right|InlineStart)['"]?\s*:\s*['"`](?:[2-9]|1\d)px\s+solid/g, 'side-stripe', 'Colored stripe on one side of a block: a hard ban'],
   [/border-(?:left|right|inline-start):\s*(?:[2-9]|1\d)px\s+solid/gi, 'side-stripe', 'Colored stripe on one side of a block: a hard ban'],
 ];
 const EMOJI = /\p{Extended_Pictographic}(?!\uFE0E)/gu;

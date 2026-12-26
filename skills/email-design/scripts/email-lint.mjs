@@ -75,6 +75,9 @@ function checkStyleBlock(css, add, index) {
   if (risky && hasLayout) add(index, 'isolate-style', 'warning', 'Keep @font-face and attribute selectors in their own <style> block, apart from the mobile rules');
 }
 
+// Rules that apply to everybody: what is left after removing media queries and other nested at-rules.
+const baseRules = (css) => css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@(?:media|supports)[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/gi, '');
+
 export function lint(html, { type = null, final = false, fragment = false } = {}) {
   const findings = [];
   const add = (index, rule, level, message, excerpt = '') => findings.push({ index, rule, level, message, excerpt: excerpt.replace(/\s+/g, ' ').trim().slice(0, 140) });
@@ -127,7 +130,16 @@ export function lint(html, { type = null, final = false, fragment = false } = {}
   if (styleChars > GMAIL_STYLE_CHARS) add(styles[0].index, 'gmail-style-limit', 'error', `${styleChars} characters of <style>: Gmail keeps 16,384 in total and discards the rest`);
   for (const s of styles) {
     checkStyleBlock(s.children[0]?.text ?? '', add, s.index);
+    const structural = baseRules(s.children[0]?.text ?? '').match(/display\s*:\s*(?:inline-)?(?:flex|grid)|position\s*:\s*(?:absolute|relative|fixed|sticky)|float\s*:\s*(?:left|right)/i);
+    if (structural) add(s.index, 'structural-css', 'error', `The layout depends on ${structural[0]} in <style>: classic Outlook ignores it. Use tables`);
     for (let p = s.parent; p; p = p.parent) if (p.name === 'body') add(s.index, 'style-in-body', 'error', 'Gmail removes <style> inside <body>');
+  }
+
+  if (!fragment) {
+    if (!byName('table').length) add(first('body')?.index ?? 0, 'no-tables', 'error', 'No tables: classic Outlook needs them for widths, backgrounds and columns');
+    const bare = nodes.find((n) => n.name === '#text' && !n.raw && !isHidden(n) && textOf(n).trim() && !['title', 'style'].includes(n.parent.name) && !inherited(n.parent, 'font-family'));
+    if (bare) add(bare.index, 'not-inlined', 'error', 'Text without an inline font-family: without <style> (Gmail with other accounts, forwards) it falls back to Times', textOf(bare));
+    if (/@font-face/i.test(html) && !/mso-(?:generic-font-family|font-alt)/i.test(html) && !/\[if (?:gte )?mso[^\]]*\][\s\S]*?font-family[\s\S]*?<!\[endif\]/i.test(html)) add(0, 'web-font-mso', 'warning', 'Web font without a fallback for Word: classic Outlook may draw Times New Roman');
   }
 
   // Forbidden elements
@@ -153,6 +165,11 @@ export function lint(html, { type = null, final = false, fragment = false } = {}
   for (const n of elements) {
     const s = n.style;
     for (const [value, property, why] of STRUCTURAL) if (s[property] && s[property] !== 'none' && s[property] !== 'static' && value.test(s[property])) add(n.index, 'structural-css', 'error', `${property}: ${s[property]}. ${why}`, open(n));
+    if (n.name === 'a' && ['padding', 'padding-top', 'padding-left'].some((side) => /[1-9]/.test(s[side] ?? '')) && solidColor(n)) {
+      const cell = [n.parent, n.parent?.parent].find((x) => x?.name === 'td');
+      const drawn = /<!--\[if mso\]>(?:(?!<!\[endif\])[\s\S])*v:roundrect/i.test(html.slice(Math.max(0, n.index - 1500), n.index));
+      if (!drawn && !(cell && solidColor(cell) && cell.style['mso-padding-alt'])) add(n.index, 'button-mso', 'warning', 'Button drawn only on the link: classic Outlook shows bare text. Put bgcolor and mso-padding-alt on its cell, or use VML', open(n));
+    }
     const padding = ['padding', 'padding-top', 'padding-right', 'padding-bottom', 'padding-left'].some((side) => /[1-9]/.test(s[side] ?? ''));
     if (padding && ['div', 'p', 'span', 'section', 'h1', 'h2', 'h3', 'h4'].includes(n.name) && !isHidden(n)) add(n.index, 'padding-box', 'warning', `Padding on <${n.name}>: classic Outlook only respects it on table cells; use margin on text or padding on the cell`, open(n));
     if (/-\d/.test(s.margin ?? '')) add(n.index, 'negative-margin', 'warning', 'Gmail removes negative margins', open(n));
