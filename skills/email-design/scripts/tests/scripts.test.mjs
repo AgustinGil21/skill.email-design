@@ -244,6 +244,7 @@ test('slop: phrases by language, emoji, fake replies and stripes, without touchi
   assert.ok(found('subject: "Re: your order"', en).has('fake-reply'));
   assert.ok(found("style={{ borderLeft: '4px solid #2aa198' }}", en, 'a.tsx').has('side-stripe'));
   assert.ok(found('<td style="border-left: 4px solid #2aa198">a</td>', en, 'a.html').has('side-stripe'));
+  assert.ok(!found('<div style="width:0;border-top:14px solid #ffffff;border-left:14px solid transparent"></div>', en, 'a.html').has('side-stripe'), 'the tail of a bubble is not a stripe');
   assert.equal(found('Your order arrives on Thursday 14 January.', en).size, 0);
   assert.equal(found('Tu pedido llega el jueves 14 de enero.', es).size, 0);
   for (const file of templates) assert.deepEqual(findSlop(read(EMAILS, file), file === 'event-reminder.html' ? es : en, { path: file }), [], file);

@@ -17,15 +17,16 @@ skill.email-design/
 │   ├── cards/                One page per mode: create, review, debug, code, copy
 │   ├── workflows/            start, create, directions, redesign, review, debug, refine, write, sequence, system,
 │   │                         reference, preflight
-│   ├── knowledge/            27 foundations, clients, patterns for 28 kinds of email, slop catalog, cases, sources
+│   ├── knowledge/            28 foundations, clients, patterns for 28 kinds of email, slop catalog, cases, sources
 │   ├── templates/
 │   │   ├── emails/           21 complete emails, HTML and plain text
-│   │   ├── components/       14 blocks, with why they are built that way and what they cost
+│   │   ├── components/       15 blocks, with why they are built that way and what they cost
 │   │   └── *.md              Brief, context, directions, review report, test matrix, sequence plan, system
 │   ├── scripts/              Dependency-free tools (Node ≥ 18) and their tests
 │   ├── WRITING-GUIDE.md      How the knowledge is written
 │   └── RESEARCH-GUIDE.md     How to research and keep it current
 ├── agents/                   16 specialists for Claude Code; role instructions for the others
+├── demos/                    Emails for real brands made with the skill, as design studies
 ├── evals/                    Scenarios, rubric, fixtures and generated cases
 ├── .claude-plugin/  .codex-plugin/  .agents/plugins/     Plugin manifests
 ├── AGENTS.md / CLAUDE.md     Entry point for agents without skills
