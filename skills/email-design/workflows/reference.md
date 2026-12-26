@@ -9,12 +9,19 @@ To learn how others solve it, without copying.
 ## 2. Sources, from better to worse
 
 1. **Received emails**: the person's inbox, if they forward them or save the `.eml`. They contain the real code.
-2. **Web version** of an email ("View in browser"), galleries with HTML.
+2. **Web version** of an email ("View in browser") and galleries of received email: Really Good Emails, Email Love (it
+   has a connector for assistants: use it if it is there). Links by kind in
+   `knowledge/cases/emails-in-public-galleries.md`.
 3. **Mobbin**, if there is a tool connected: search by kind ("order confirmation email", "email in inbox", "email
    template editor") and by moment. Try several phrases and both platforms, web and phone. It has more screens than
    emails: distinguish received email, preview in an editor and screen of the app.
 4. This skill's own collection: `knowledge/cases/README.md`.
-5. Images in articles: without date or context, with caution.
+5. Pinterest: boards kept by people in the trade, not the search, which returns templates and generated pictures.
+   Apply the filter in `knowledge/cases/emails-in-public-galleries.md` before keeping one.
+6. Images in articles: without date or context, with caution.
+
+If a site asks to prove that you are human or to sign in, stop there: say it, and ask the person for a capture or a
+link.
 
 Look at sectors far from yours: a theater can teach a dentist about reminders.
 

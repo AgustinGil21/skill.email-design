@@ -77,6 +77,13 @@ used here as evidence.
 | Limit of 102 KB in Gmail | Tests by the industry; Google does not document it |
 | Shares by client | Third parties, inflated by Apple's privacy |
 
+## References from public galleries
+
+Emails in [Really Good Emails](https://reallygoodemails.com/) and three boards of Pinterest were looked at; those of
+[Email Love](https://emaillove.com/) were read through search excerpts, without seeing the pictures. What was seen of
+each one is in [emails-in-public-galleries](cases/emails-in-public-galleries.md). The comments of a gallery are
+opinions of its editors, not results.
+
 ## References from products
 
 Screens seen on [Mobbin](https://mobbin.com/) and listed in [cases](cases/README.md) with their link. The patterns for

@@ -1,8 +1,8 @@
 # Cases and references
 
 Two kinds of material. **References** are real products seen on Mobbin in December 2026: 338 linked screens of 202
-products, out of more than 700 returned by the searches. **Reasoned cases** are fictional and show how to decide;
-their figures are not evidence.
+products, out of more than 700 returned by the searches, plus emails collected by public galleries. **Reasoned cases**
+are fictional and show how to decide; their figures are not evidence.
 
 | File | What it has |
 | --- | --- |
@@ -12,6 +12,7 @@ their figures are not evidence.
 | [authentication-and-codes](authentication-and-codes.md) | Codes, magic links, resets, expired links, change of address |
 | [invoices-and-money](invoices-and-money.md) | Invoices, reminders, refunds, cancellations, statements |
 | [reports-notices-and-more](reports-notices-and-more.md) | Reports, notices, appointments, files, waiting lists, gifts, hiring, preferences |
+| [emails-in-public-galleries](emails-in-public-galleries.md) | Sent emails in Really Good Emails, Email Love and Pinterest boards; how to leave out generated ones |
 | [01-order-confirmation](01-order-confirmation.md) | Reassure first, prove later |
 | [02-failed-payment-series](02-failed-payment-series.md) | Six alarms reduced to three useful emails |
 | [03-broken-in-outlook](03-broken-in-outlook.md) | Diagnosing a break without having Outlook |
