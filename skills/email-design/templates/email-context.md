@@ -11,7 +11,8 @@
 
 ## Sender
 
-From names and domains, reply-to, authentication (SPF, DKIM, DMARC) as published, streams (transactional and marketing separated?).
+From names and domains, reply-to, authentication (SPF, DKIM, DMARC) as published, streams (transactional and marketing
+separated?).
 
 ## Brand in email
 

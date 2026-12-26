@@ -10,7 +10,8 @@
 
 ## Findings
 
-Ordered by severity: **blocker** (do not send), **high** (fix before sending), **medium** (fix soon), **low** (polish).
+Ordered by severity: **blocker** (do not send), **high** (fix before sending), **medium** (fix soon), **low**
+(polish).
 
 ### 1. [What happens to the reader]
 

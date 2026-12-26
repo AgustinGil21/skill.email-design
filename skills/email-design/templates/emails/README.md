@@ -1,7 +1,7 @@
 # Complete emails
 
-Twelve finished messages for eight fictional senders, each as HTML and as plain text. They are examples of decisions, not themes:
-copy the structure, never the look. The names, addresses and numbers are invented; domains use `.example`.
+Twelve finished messages for eight fictional senders, each as HTML and as plain text. They are examples of decisions,
+not themes: copy the structure, never the look. The names, addresses and numbers are invented; domains use `.example`.
 
 | File | Kind | The decision worth studying |
 | --- | --- | --- |
@@ -18,8 +18,8 @@ copy the structure, never the look. The names, addresses and numbers are invente
 | `event-reminder` | Transactional | In Spanish; the hour at 104 px; what happens after 20:30 |
 | `promotion` | Marketing | A flat color and type instead of a banner image; the price said once, the drawback said too |
 
-None uses images on purpose: they show how far type, color and space go, and they read the same with images blocked. Add
-photography where the subject needs to be seen (`knowledge/09-images.md`).
+None uses images on purpose: they show how far type, color and space go, and they read the same with images blocked.
+Add photography where the subject needs to be seen (`knowledge/09-images.md`).
 
-Checked with this skill's scripts and in Chrome at 680 and 375 px, with simulated Outlook, no styles, images off and dark
-modes. They have **not** been checked in real clients: do that with your own copy before sending.
+Checked with this skill's scripts and in Chrome at 680 and 375 px, with simulated Outlook, no styles, images off and
+dark modes. They have **not** been checked in real clients: do that with your own copy before sending.

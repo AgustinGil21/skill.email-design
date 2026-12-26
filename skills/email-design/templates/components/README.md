@@ -1,7 +1,7 @@
 # Components
 
-Shapes to assemble an email. Copy the block, then replace colors, type and copy with the brand's. Each file
-opens with a note on why it is built that way and what it costs. They share the class names used by the dark-mode rules in
+Shapes to assemble an email. Copy the block, then replace colors, type and copy with the brand's. Each file opens with
+a note on why it is built that way and what it costs. They share the class names used by the dark-mode rules in
 `skeleton.html`: `page`, `sheet`, `ink`, `soft`, `line`, `link`, `btn`, `btn-text`, `pad`, `full`.
 
 | File | Use it for | Watch |

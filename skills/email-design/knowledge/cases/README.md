@@ -1,0 +1,25 @@
+# Cases and references
+
+Two kinds of material. **References** are real products seen on Mobbin in December 2026: 137 annotated screens, out of
+362 returned by the searches. **Reasoned cases** are fictional and show how to decide; their figures are not evidence.
+
+| File | What it has |
+| --- | --- |
+| [real-emails-in-real-inboxes](real-emails-in-real-inboxes.md) | Emails opened in clients, and lists |
+| [templates-and-editors](templates-and-editors.md) | What platforms offer by default |
+| [screens-around-the-email](screens-around-the-email.md) | Waiting, invitation, preferences, receipts, recaps |
+| [01-order-confirmation](01-order-confirmation.md) | Reassure first, prove later |
+| [02-failed-payment-series](02-failed-payment-series.md) | Six alarms reduced to three useful emails |
+| [03-broken-in-outlook](03-broken-in-outlook.md) | Diagnosing a break without having Outlook |
+| [04-welcome-with-a-color-field](04-welcome-with-a-color-field.md) | A strong idea that has to survive inversion |
+
+## How to use them
+
+1. Look for the same **problem**, not the same sector.
+2. Write what it solves and with what means, before copying how it looks.
+3. Take one or two principles. Never the composition, the brand or the texts.
+4. Counterexamples teach as much: say why they fail for the reader.
+5. For new references, `workflows/reference.md`. Note the date: products change.
+
+A preview in an editor is not a received email, and a screenshot does not say if it worked. Do not present one as
+proof of results.
