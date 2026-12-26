@@ -12,7 +12,7 @@ Summary:
   `cards/code.md`, `cards/copy.md`); `SKILL.md` says which workflow for the rest.
 - **Investigate before asking.** Read the project, say what you understood, ask only what evidence could not answer
   (`workflows/start.md`).
-- **The reader's question first.** The answer is the largest thing in the email. Twenty kinds in
+- **The reader's question first.** The answer is the largest thing in the email. Twenty-eight kinds in
   `knowledge/patterns/README.md`.
 - **Transactional or marketing** is settled before designing: it decides consent, unsubscribing and headers.
 - **Sender, subject and preheader are part of the design** and are delivered with it, together with the plain text

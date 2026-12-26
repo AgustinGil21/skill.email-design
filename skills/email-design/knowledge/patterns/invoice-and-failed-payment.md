@@ -13,9 +13,16 @@ service?"
 3. What for, period, number, who issues it.
 4. PDF attached or linked. The person who pays is often another: make forwarding easy.
 
-Mistakes seen: a default [invoice from QuickBooks](https://mobbin.com/screens/ad85eb26-f383-4c60-892e-f4aea79c41ba)
-that is "ready" with 0.00 due; one from [Bonsai](https://mobbin.com/screens/cea975ff-99d1-437a-91eb-fd3b2f0aac61)
-without the amount.
+[Midday](https://mobbin.com/screens/78f098ad-a73b-4383-8130-bb2a88aebc35) has almost everything in six lines: amount,
+date, number, button, "just reply" and the PDF with a clear name.
+[Xero](https://mobbin.com/screens/c9763dbd-e365-4b73-870c-d089e748229f) opens as well, then says "Hi ," and repeats
+all in prose.
+
+Mistakes seen: "Pay invoice" with the label in link blue on green
+([QuickBooks](https://mobbin.com/screens/2c5cbaa4-d741-40c2-abbb-36ff641f9b62)); a subject "Invoice #D2" with a
+heading "Complete your purchase" ([Shopify](https://mobbin.com/screens/3ca24a79-3389-4b3f-820c-1d2a58e5fdb4)); a
+default [invoice from QuickBooks](https://mobbin.com/screens/ad85eb26-f383-4c60-892e-f4aea79c41ba) that is "ready"
+with 0.00 due; one from [Bonsai](https://mobbin.com/screens/cea975ff-99d1-437a-91eb-fd3b2f0aac61) without the amount.
 
 ## Failed payment
 
@@ -36,6 +43,20 @@ with an emoji.
 [Churnkey](https://mobbin.com/screens/4aa47ae7-2e19-4966-a7cc-26e02cbf4b98) proposes days 0, 3, 7 and 15. Rules: stops
 when it is paid; each one adds a fact (new attempt, date of the change, what is kept); do not send if the retry comes
 in minutes; the last says how to return. More in [23-lifecycle](../23-lifecycle-and-sequences.md).
+
+## Reminders of an unpaid invoice
+
+| Moment | Its job |
+| --- | --- |
+| Some days before | Only if they have to act: amount, date, how |
+| The day | Usually unnecessary |
+| Some days after | "It has not arrived. If you have paid, ignore this", and ask if there is a problem |
+| Later | A person writes. Consequence and date, if they are true |
+
+[Programa](https://mobbin.com/screens/1e10cae4-8d15-40b7-a7b0-05bdf8390f24) sends the same "friendly reminder" at the
+three moments: it says nothing new and wears out the relation.
+[Acctual](https://mobbin.com/screens/6c2c6c75-0d76-49c1-960f-3b53bb0d3cac) shows when the last one was sent, which
+avoids two on the same day.
 
 ## Alternatives
 

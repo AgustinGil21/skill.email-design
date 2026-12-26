@@ -38,6 +38,18 @@ Example: `templates/emails/password-reset.html`.
 | Suspended account | The reason and who to talk to; do not send a useless link |
 | Several requests in a row | A limit, and a normal message, not an alarm |
 
+## The screens on both sides
+
+- **After asking**: neutral about whether the account exists, with the address visible and when to worry:
+  [ElevenLabs](https://mobbin.com/screens/faeae2d2-a375-4d6e-bec1-fa15ad253178) says five minutes and then offers
+  three ways. [User Interviews](https://mobbin.com/screens/152893f2-3c01-4103-9e8e-76f3af44abb9) shows neither address
+  nor time.
+- **Expired link**: [Podia](https://mobbin.com/screens/200cca5a-3725-4ad6-93bd-b69d82be9f5b) keeps the address filled
+  in and offers one button to send another. [Jitter](https://mobbin.com/screens/afbfda33-219a-4d01-b1cd-d25b1289c6ca)
+  only says "invalid" and sends people back to the start.
+- **Sign-in link opened on another device**: a code as the second way, as in
+  [Linear](https://mobbin.com/screens/58e57f31-3ff5-4ca3-ac60-a8134e0a40ea).
+
 ## Copy
 
 - Subject: "Reset your Ostra password". Not "Oops, forgot something?".

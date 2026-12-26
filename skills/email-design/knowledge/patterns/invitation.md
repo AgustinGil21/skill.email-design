@@ -34,6 +34,11 @@ It is where invitations fail. Cases:
 Do not take the chance to obtain consent for marketing with a box already ticked, as in [Revolut
 Business](https://mobbin.com/screens/1adfedc9-aab7-4259-9dd4-e99472614fa2).
 
+Do not lose the context at sign-in: [Retool](https://mobbin.com/screens/81434227-c536-402a-b0cd-e684a2f3c95d) repeats
+who invites and to which address; [Slack](https://mobbin.com/screens/d6387b62-7064-440a-8f14-3b87661c1347) also shows
+who has joined, and spoils it with a box for advertising already ticked.
+[Midday](https://mobbin.com/screens/f738f969-f191-47de-85d4-d3493118ea47) shows a generic sign-in.
+
 ## Event invitations
 
 Date, hour with zone, place, who else, cost, until when to answer; attached calendar only after saying yes. Yes and no

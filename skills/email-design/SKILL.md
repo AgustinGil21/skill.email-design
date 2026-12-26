@@ -135,7 +135,7 @@ If a task mixes modes, follow the workflows in order. If the interface around th
 | The last 10% | `knowledge/polish.md` |
 | What to avoid | `knowledge/slop/README.md` |
 | Each client; symptom to cause | `knowledge/clients/README.md` · `knowledge/clients/bugs.md` |
-| Twenty kinds of email | `knowledge/patterns/README.md` |
+| Twenty-eight kinds of email | `knowledge/patterns/README.md` |
 | Real references and reasoned cases | `knowledge/cases/README.md` |
 | What was read and what was not | `knowledge/sources.md` |
 

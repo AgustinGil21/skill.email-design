@@ -27,7 +27,11 @@ currencies and events that arrive late.
    onboarding](https://mobbin.com/screens/f685c5fe-2a39-4a9e-a873-10daed32e45d). Calendly [warns before
    sending](https://mobbin.com/screens/c4bd319b-6a11-40d1-b226-e58e5f7b8b1f). `scripts/email-lint.mjs --final` catches
    the usual syntaxes.
-7. **Check that it is still true at the time of sending**: the cart was not bought, the event was not cancelled, the
+7. **Before a bulk send, count the gaps**: how many people would receive the alternative sentence, and who. Calendly
+   [shows it](https://mobbin.com/screens/7dc3324a-098a-43c1-b160-a3b0cc7782fb) before the button.
+8. **Text typed by a person keeps its line breaks**, converted to `<br>` after escaping. [This
+   invoice](https://mobbin.com/screens/4a1d40e2-0783-4f20-a0f7-c27c52338cad) turns a list into one centered paragraph.
+9. **Check that it is still true at the time of sending**: the cart was not bought, the event was not cancelled, the
    payment did not arrive in the meantime. [This
    workflow](https://mobbin.com/screens/eb8701f9-5248-45dd-9316-d4ec7f263c75) sends "Reminder" ten minutes after the
    event ends.

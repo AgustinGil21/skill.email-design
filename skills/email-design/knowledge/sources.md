@@ -79,4 +79,6 @@ used here as evidence.
 
 ## References from products
 
-Screens seen on [Mobbin](https://mobbin.com/) and listed in [cases](cases/README.md) with their link.
+Screens seen on [Mobbin](https://mobbin.com/) and listed in [cases](cases/README.md) with their link. The patterns for
+reports, notices, refunds, files, documents to sign, availability, gifts and hiring come from those screens and from
+professional practice, not from studies: their legal remarks were not checked country by country.

@@ -34,6 +34,9 @@ background.
 - At least 44 px high; a full-width button on phones is easy to hit and to see.
 - 16 px or larger, bold, contrast 4.5:1 with its fill in light **and** dark.
 - Keep 16 px between two links that are not in the same sentence.
+- **Write `color` on the link itself**, not only on the cell or a span: clients and editors paint links blue. [This
+  invoice](https://mobbin.com/screens/2c5cbaa4-d741-40c2-abbb-36ff641f9b62) has a blue label on a green button. In a
+  system, the color of the button and of its text are chosen together.
 - No `role="button"`: it navigates, it is a link.
 
 ## Links in text

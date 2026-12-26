@@ -33,6 +33,9 @@ Example: `templates/emails/event-reminder.html`, in Spanish.
   sends each.
 - [Air New Zealand](https://mobbin.com/screens/3f4a0309-3ff3-419d-8dae-f566a786ad0e) prepares for the day, with or
   without luggage.
+- [Fresha](https://mobbin.com/screens/830644ed-86a7-42e4-b815-cb00abb372ec) puts day and hour in the subject and one
+  action below. [Maze](https://mobbin.com/screens/f272f024-22d5-40f2-858e-d3f863a38de3) puts hour, zone and day in
+  bold, but writes the zone as `America/New_York` and answers from a `no-reply`.
 - To avoid: the side stripe on the card of
   [Time2book](https://mobbin.com/screens/9db418a8-b527-4c2f-9e24-57e482844c58).
 

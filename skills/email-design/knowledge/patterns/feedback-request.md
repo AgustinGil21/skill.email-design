@@ -21,6 +21,9 @@
 [Superhuman](https://mobbin.com/screens/6326bc94-6a92-4966-8ecb-f6b73f71c482) uses five labelled options. The answer
 is confirmed on the page: security scanners open all the links ([25-interactive](../25-interactive-and-amp.md)).
 
+[HubSpot](https://mobbin.com/screens/04a6c23d-d898-4ac0-9a52-1500ee6c6b13) writes what each end of the 0 to 10 scale
+means; [Klaviyo](https://mobbin.com/screens/bf6ebaae-1f0b-400b-a4e8-63b5ecbdb12b) waits three days after delivery.
+
 ## Copy
 
 - Subject: "How did the chain fit?".

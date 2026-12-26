@@ -17,7 +17,7 @@ skill.email-design/
 │   ├── cards/                One page per mode: create, review, debug, code, copy
 │   ├── workflows/            start, create, directions, redesign, review, debug, refine, write, sequence, system,
 │   │                         reference, preflight
-│   ├── knowledge/            27 foundations, clients, patterns for 20 kinds of email, slop catalog, cases, sources
+│   ├── knowledge/            27 foundations, clients, patterns for 28 kinds of email, slop catalog, cases, sources
 │   ├── templates/
 │   │   ├── emails/           12 complete emails, HTML and plain text
 │   │   ├── components/       14 blocks, with why they are built that way and what they cost

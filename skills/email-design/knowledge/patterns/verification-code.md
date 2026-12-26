@@ -37,6 +37,9 @@ No button, menu, promotion or social links. Example: `templates/emails/verificat
 ## Copy
 
 - Subject: "482913 is your Larkfield code". If the code cannot be seen on a locked screen: "Your code to sign in".
+- [A real list of codes](https://mobbin.com/screens/cd8eeeff-06ec-4160-b823-5a7991a68210) shows the difference:
+  Spotify starts the subject with the number and Copy.ai puts code and limit in the preview; "Your verification code
+  is ready" obliges people to open.
 - Preheader: "Valid for ten minutes. We never ask for it by phone."
 - Not "Verify your account to unlock all the benefits".
 
@@ -48,6 +51,9 @@ tracking does not help: test, and do not insert spaces that break copying.
 ## Frequent mistakes
 
 - A code in an image, or one box per digit: cannot be copied.
+- Letters and digits together ([Attio](https://mobbin.com/screens/fa524f92-c28d-421d-b09f-c460e1b1f505)): O and 0 are
+  confused. Twenty characters ([Kraken](https://mobbin.com/screens/386a5dfe-b921-42e0-9f26-308a83da6eb0)): only
+  copying works, and the email may be on another device.
 - "123 456" with a space: some forms reject it. The form must accept it anyway.
 - Without what for, somebody who gives the code to a fraudster has no warning.
 - Hero illustration of an envelope, and the code below the first screen.
@@ -60,6 +66,13 @@ It is half of the experience. Compare [Wise](https://mobbin.com/screens/2aed58f4
 [Slack](https://mobbin.com/screens/e26248bb-a084-4345-bde8-65dbfbb3b442) and
 [Proton](https://mobbin.com/screens/2d92005e-c9d4-4403-826e-e63c0b1f7220): look at whether they show the address, how
 to change it, and what they offer when the message does not come.
+
+It needs: the complete address and "Change" beside it
+([Klook](https://mobbin.com/screens/115632c3-9f91-4c7b-ad52-f2ec93ddf2a8)), validity
+([sweetgreen](https://mobbin.com/screens/d94cc630-510f-4e22-89d8-740f849826a9)), when to send again with a short
+count, spam hint, another way ([Amazon](https://mobbin.com/screens/3e17a161-92e5-48d2-8245-3856c1659cc7)). Naming the
+**exact subject** to look for, as [Customer.io](https://mobbin.com/screens/b02d60c4-1f83-4422-ae5c-cf56136893a3) does,
+helps more than "check your spam". More in [authentication-and-codes](../cases/authentication-and-codes.md).
 
 ## How to know
 

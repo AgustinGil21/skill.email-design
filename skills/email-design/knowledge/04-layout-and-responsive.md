@@ -49,6 +49,13 @@ One axis. Left-aligned text, left-aligned button, left-aligned footer. Centered 
 centering a paragraph makes every line start in a new place. The mix of centered heading, left paragraph and centered
 button is the most common sign of an email nobody designed.
 
+## When somebody replies or forwards
+
+The quoted copy is moved to the right, may lose `<style>`, and a fixed width no longer fits: [an Artsy email inside a
+reply](https://mobbin.com/screens/3d5927f2-dac4-44d5-b51d-a701a7e574bb) is cut at the edge of the phone. For messages
+that people forward (receipts, tickets, invoices, invitations), use `width:100%` with `max-width`, and send yourself a
+reply and a forward as part of the test.
+
 ## Reordering and hiding
 
 - `dir="rtl"` on a row to swap columns also changes how text and punctuation behave; reset `dir` inside, and do not

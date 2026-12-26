@@ -25,6 +25,11 @@ has ended (to an address that you will afterwards delete).
 - "Thank you for these two years", if true. Not "We're sad to see you go 😢".
 - A question on why, optional, one, at the end: replying to the email.
 
+[Loom](https://mobbin.com/screens/16285626-cdb7-4fb6-8a91-a01d43dbdc72) gives the exact day, says who else will be
+told and lets them undo. [Hulu](https://mobbin.com/screens/afc76838-247f-48d9-b42e-7e920f6e14c7) confirms without a
+date, and [Spotify](https://mobbin.com/screens/2d3ae858-7071-4b6c-b244-f7218754e321) writes `12/19/24`, which half the
+world reads badly.
+
 ## States
 
 Cancelled by failed payment (link to solve); by a request to delete data (legal term); a team that closes with several

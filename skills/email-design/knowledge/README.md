@@ -39,7 +39,7 @@ Open only what a decision needs. `SKILL.md` and the workflows say when.
 - [polish](polish.md): the last pass, with the images in front.
 - [slop](slop/README.md): catalog of what to avoid. Mandatory.
 - [clients](clients/README.md): what each client does, and [from symptom to cause](clients/bugs.md).
-- [patterns](patterns/README.md): twenty kinds of email.
+- [patterns](patterns/README.md): twenty-eight kinds of email.
 - [cases](cases/README.md): real references and reasoned cases.
 - [sources](sources.md): what was read, what was not.
 

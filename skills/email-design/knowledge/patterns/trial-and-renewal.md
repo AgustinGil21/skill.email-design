@@ -27,6 +27,10 @@
 [Deezer](https://mobbin.com/screens/c3e7dc18-dae8-457c-a9bd-8a2562dd64ae) says until when and what remains.
 [PlanetScale](https://mobbin.com/screens/039ce8a7-2a54-4b47-995b-8d2ebcc47dd8) puts the amount with the action to pay.
 
+[Duolingo](https://mobbin.com/screens/fba51285-c58f-4e44-8c5d-3a12a4f577f6) lets people choose when to be told, with
+the dates. [Teachable](https://mobbin.com/screens/02878a6d-9494-49f4-9450-264b7a6acf2a) notifies 30 days before a
+yearly charge and says that nothing has to be done.
+
 ## States
 
 Trial without a card; with a card; extended; annual with a price increase; discount that ends ("From €48 to €96");

@@ -11,6 +11,11 @@ ignore you.
 | Interests them, without hurry | Digest |
 | Happened | Inside the product only |
 
+[Frame.io](https://mobbin.com/screens/230bc5a7-5dbf-473f-ba1a-062c38231c19) groups every 15 minutes and says which
+emails always arrive; in [Behance](https://mobbin.com/screens/aabb6249-6003-480c-b146-ef2b78e973d1) the summary
+**replaces** the separate emails, which is what people understand by "summary". For reports by the calendar, see
+[report-and-statement](report-and-statement.md).
+
 Group: ten comments in an hour are one email. Do not send if they have already seen it in the product. Let them choose
 from the email itself: "Fewer like this".
 

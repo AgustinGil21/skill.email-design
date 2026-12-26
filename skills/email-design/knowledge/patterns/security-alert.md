@@ -27,6 +27,16 @@ Example: `templates/emails/security-alert.html`.
 - The hour in the person's zone, with the zone.
 - Do not reveal data in the notice: last characters, not the complete number.
 
+## When the address itself changes
+
+Three messages: to the new address, a confirmation (code or link); to the **old one**, a notice with how to stop it,
+without showing the new one in full; and nothing changes until it is confirmed.
+[Skillshare](https://mobbin.com/screens/a8a23064-653e-42d1-9024-58e2eef97899) confirms from the current address and
+explains what to do without access to it; [AWS](https://mobbin.com/screens/36aad6be-2e2a-4e92-a8c5-5f4f23824d6f) shows
+both addresses on the screen; [Kraken](https://mobbin.com/screens/386a5dfe-b921-42e0-9f26-308a83da6eb0) asks for a
+code from each. For a new device, [Kraken](https://mobbin.com/screens/a78ed891-ceb0-488e-8757-acc103c5d9b5) says
+afterwards where to see the list.
+
 ## Copy
 
 - Subject: "New sign-in from Leeds". Not "⚠️ URGENT: suspicious activity".
