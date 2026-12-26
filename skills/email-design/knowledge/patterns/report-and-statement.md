@@ -50,6 +50,19 @@ If it was written by a machine, say it, and let the organizer read it before it 
 steps; [Manus](https://mobbin.com/screens/bc6560ae-1760-4f43-91b3-df76a61939de) turns an empty recording into a
 complete report. The first is honest; the second should not be sent.
 
+## The year in review
+
+- A figure that says something about the person or the group: "34% of you travelled solo"
+  ([Exodus](https://emaillove.com/email-inspiration-from-exodus-adventure-travels-34)). One per field, and how it was
+  worked out.
+- **Decide what is sent to whoever has little.** [Loom](https://emaillove.com/loom-review-email-design) celebrates "1
+  meeting" and "0 videos". Under a minimum: another message, or none.
+- The form comes from the subject: digits made of dogs
+  ([Embark](https://emaillove.com/email-inspiration-from-embark-107)), side A and side B
+  ([Seatrees](https://emaillove.com/email-inspiration-from-seatrees-11)). Not the look of a music app.
+- A letter is also an answer: [Granola](https://emaillove.com/email-inspiration-from-granola).
+- It is marketing: with a way out. Nothing intimate, and no figure that somebody would not want on a shared screen.
+
 ## Data
 
 - Division by zero: from 0 to 5 is not "+∞%". Write "5, none last week".

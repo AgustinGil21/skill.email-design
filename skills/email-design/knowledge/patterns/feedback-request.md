@@ -24,6 +24,13 @@ is confirmed on the page: security scanners open all the links ([25-interactive]
 [HubSpot](https://mobbin.com/screens/04a6c23d-d898-4ac0-9a52-1500ee6c6b13) writes what each end of the 0 to 10 scale
 means; [Klaviyo](https://mobbin.com/screens/bf6ebaae-1f0b-400b-a4e8-63b5ecbdb12b) waits three days after delivery.
 
+A scale has to be neutral and fit a thumb ([email-love](../cases/email-love.md)):
+
+- Each answer, a whole row, as [Loom](https://emaillove.com/loom-survey-email-design) does. Eleven boxes in one line,
+  as in [Care.com](https://emaillove.com/email-inspiration-from-naaz-care-com), cannot be tapped on a phone.
+- No answer selected beforehand and none suggested. [Five olives](https://emaillove.com/graza-email-design-20) instead
+  of stars is a good idea; "We think we're 5 olives" is not.
+
 ## Copy
 
 - Subject: "How did the chain fit?".

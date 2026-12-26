@@ -29,6 +29,12 @@ Example: `templates/emails/welcome.html`.
 | **Editorial, with a field of color** | Culture, food, fashion, sport | Needs good material |
 | **List of three steps** | Setup that requires all three | Easily becomes the grid of icons |
 
+- **A series that shows its place.** In BBC Earth, a caterpillar, a cocoon and a butterfly mark the part; the first
+  [asks for a topic](https://emaillove.com/email-inspiration-from-bbc-earth) and the second [uses the
+  answer](https://emaillove.com/email-inspiration-from-bbc-earth-2).
+- **One real problem.** [Zight](https://emaillove.com/content-powered-onboarding) solves a doubt that support already
+  knew, with a numbered capture.
+
 ## Copy
 
 - Subject: about the person: "Your first session is Tuesday". Not "Welcome to Mornington Swim! 🎉".

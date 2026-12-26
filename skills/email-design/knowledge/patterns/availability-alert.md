@@ -22,6 +22,9 @@ least commercial of the commercial ones, if you do not spoil it.
 
 Example: `templates/emails/back-in-stock.html`.
 
+Say what changed compared with the previous one ([Atoms](https://emaillove.com/atoms-email-design-2)) and show the
+sizes or colors that exist ([notNeutral](https://emaillove.com/notneutral-email-design)).
+
 ## The two emails of a waiting list
 
 **On joining**: that they are on it, for what, what decides the order, and when they will know something, even if it

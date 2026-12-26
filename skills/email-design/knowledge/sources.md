@@ -79,10 +79,10 @@ used here as evidence.
 
 ## References from public galleries
 
-Emails in [Really Good Emails](https://reallygoodemails.com/) and three boards of Pinterest were looked at; those of
-[Email Love](https://emaillove.com/) were read through search excerpts, without seeing the pictures. What was seen of
-each one is in [emails-in-public-galleries](cases/emails-in-public-galleries.md). The comments of a gallery are
-opinions of its editors, not results.
+Emails in [Really Good Emails](https://reallygoodemails.com/), in three boards of Pinterest and in [Email
+Love](https://emaillove.com/), the last through its connector, were looked at as captures. What was seen of each one,
+and what is known only through comments, is in [emails-in-public-galleries](cases/emails-in-public-galleries.md) and
+[email-love](cases/email-love.md). The comments of a gallery are opinions of its editors, not results.
 
 ## References from products
 

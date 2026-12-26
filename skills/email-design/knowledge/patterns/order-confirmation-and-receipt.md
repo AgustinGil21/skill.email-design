@@ -25,6 +25,10 @@ first screen is for the first; everything else, for the second.
 
 Example: `templates/emails/order-confirmation.html`.
 
+Until when something can be corrected, with a figure: [TUSHY](https://emaillove.com/email-inspiration-from-tushy)
+gives one hour for the address. If it cannot be changed, why
+([Vuori](https://emaillove.com/vuori-order-confirmation-email-design)).
+
 ## Alternatives
 
 | Structure | When | Cost |

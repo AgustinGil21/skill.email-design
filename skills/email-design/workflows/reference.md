@@ -10,7 +10,7 @@ To learn how others solve it, without copying.
 
 1. **Received emails**: the person's inbox, if they forward them or save the `.eml`. They contain the real code.
 2. **Web version** of an email ("View in browser") and galleries of received email: Really Good Emails, Email Love (it
-   has a connector for assistants: use it if it is there). Links by kind in
+   has a connector for assistants: use it if it is there). Links by kind in `knowledge/cases/email-love.md` and
    `knowledge/cases/emails-in-public-galleries.md`.
 3. **Mobbin**, if there is a tool connected: search by kind ("order confirmation email", "email in inbox", "email
    template editor") and by moment. Try several phrases and both platforms, web and phone. It has more screens than

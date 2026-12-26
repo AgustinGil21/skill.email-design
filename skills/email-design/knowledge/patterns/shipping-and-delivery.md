@@ -24,6 +24,13 @@
 
 Example: `templates/emails/shipping-update.html`.
 
+- If the date changes, also when it is sooner: the new one in a box and in the preheader
+  ([REI](https://emaillove.com/email-inspiration-from-rei-co-op-3)).
+- If what arrives needs care, say it: how to open it, the first day, by when to complain. A [plant
+  nursery](https://emaillove.com/the-most-useful-shipping-notification-email) does it better than any big brand.
+- A block that updates on opening may contradict the fixed headline
+  ([Patagonia](https://emaillove.com/patagonia-shipping-confirmation)): write the headline so that it is still true.
+
 ## States
 
 | State | What changes |

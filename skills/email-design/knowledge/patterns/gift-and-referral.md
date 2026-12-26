@@ -40,6 +40,8 @@ notice on delivery. Do not tell them whether it was opened.
   person lends their name and must see what it says.
 - A limit only if it is real, like the five invitations of
   [mymind](https://mobbin.com/screens/a1c417bb-b868-46be-ae42-2308f1358730).
+- Tell whoever recommended that it worked and when they receive it ([Handmade
+  Heifer](https://emaillove.com/email-inspiration-from-the-handmade-heifer-44)).
 
 ## Copy
 

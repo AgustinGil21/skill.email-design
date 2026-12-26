@@ -10,12 +10,8 @@ and somebody's description of a picture are not the same evidence. Nothing here 
 | Gallery | What it has | How it was read here |
 | --- | --- | --- |
 | [Really Good Emails](https://reallygoodemails.com/) | Received emails by category, each on its own page | Seen: category pages and six whole emails |
-| [Email Love](https://emaillove.com/inspiration) | Received emails by kind, industry and trait, with a short comment by its editors | **Not seen**: the site asks automated visitors to prove they are human. Read through search excerpts |
+| [Email Love](https://emaillove.com/inspiration) | Received emails by kind, industry and trait, with a short comment by its editors | Seen through its connector. The site itself asks automated visitors to prove they are human |
 | Pinterest | Boards kept by people; a mixture of everything | Seen in part: a sign-in window covers the page |
-
-Email Love also offers a [connector for assistants](https://help.emaillove.com/plugin/ai/email-inspiration-mcp) that
-searches its library, with a free account according to its help pages. If the person has it connected, use it before
-the search engine. Do not create the account or connect it for them.
 
 ## Leaving out what was generated
 
@@ -77,44 +73,10 @@ Three boards kept by people in the trade, with real brands and pins several year
 
 A search on Pinterest, as opposed to a board, returned mostly templates for sale and mockups. Go to boards.
 
-## Email Love, read through excerpts
+## Email Love
 
-The descriptions are those of its editors, summarized. **Open the page and look before citing one as a model.**
-
-### By kind of email
-
-| Kind | Page | Idea that its editors point out |
-| --- | --- | --- |
-| Transactional | [Gallery](https://emaillove.com/inspiration/transactional) | Open with the one fact the reader wants, and add a single touch of the brand |
-| Order | [Graza](https://emaillove.com/graza-email-design-17), [Everlane](https://emaillove.com/everlane-email-design), [Vans](https://emaillove.com/vans-email-design), [Nike](https://emaillove.com/email-inspiration-from-nike-35) | Status in the button; how many days until it leaves; changes and returns at hand |
-| Shipping | [Patagonia](https://emaillove.com/patagonia-shipping-confirmation), [Etsy](https://emaillove.com/etsy-shipping-notifications-email-design), [Hims](https://emaillove.com/hims-shipping-email), [DoorDash](https://emaillove.com/doordash-order-email-design) | Tracking first; humor in the photograph and not in the data; a bar with the step reached |
-| Receipt | [Creative Market](https://emaillove.com/receipt-for-your-creative-market-purchase) | Similar products under the receipt: check the law before adding them (`knowledge/17-law-and-consent.md`) |
-| Welcome | [Gallery](https://emaillove.com/inspiration/welcome), [Navan](https://emaillove.com/the-navan-team-email-design), [Tubi](https://emaillove.com/tubi-email-design) | Say what will arrive; steps in order; show the catalog moving instead of describing it |
-| Onboarding | [Gallery](https://emaillove.com/inspiration/onboarding) | One action per email, with a picture of that action |
-| Product update | [Calendly](https://emaillove.com/product-updates-calendly-email-design), [ClickUp](https://emaillove.com/clickup-email-design-3), [SaaS gallery](https://emaillove.com/inspiration/saas) | Section headings that can be read alone; short recordings of the feature; do not write for every small release |
-| Launch | [Gallery](https://emaillove.com/inspiration/product-launch), [OUAI](https://emaillove.com/email-inspiration-from-ouai-127) | One product, one picture, one button |
-| Newsletter | [Gallery](https://emaillove.com/inspiration/newsletter), [Bethesda](https://emaillove.com/email-inspiration-from-bethesda-33), [SFMOMA](https://emaillove.com/email-inspiration-from-sfmoma-9), [GQ Recommends](https://emaillove.com/email-inspiration-from-gq-recommends-45) | A fixed structure with one story in front; frames of black line that organize the products |
-| Event | [Gallery](https://emaillove.com/inspiration/event), [Notion](https://emaillove.com/notion-team-email-design), [Webflow](https://emaillove.com/webflow-conf-email-design), [Lucid](https://emaillove.com/lucid-email-design-4) | What, why, when and where at the top; the agenda with hours; add to any calendar |
-| Abandoned cart | [CALPAK](https://emaillove.com/calpak-email-design), [Mint Velvet](https://emaillove.com/email-inspiration-from-mint-velvet-2), [Max Mara](https://emaillove.com/email-inspiration-from-max-mara-4) | Help to decide instead of insisting; one filled button and one outlined |
-| Winning back | [eBay](https://emaillove.com/email-inspiration-from-ebay-19), [Reebok](https://emaillove.com/reebok-email-design) | Asking what went wrong is worth more than another offer |
-| Back in stock | [Gallery](https://emaillove.com/inspiration/back-in-stock), [Kulfi Beauty](https://emaillove.com/kulfi-beauty-email-design-5) | Product, "it's back", price, button; sent at once; no invented countdown |
-| Referral | [Gallery](https://emaillove.com/inspiration/referral), [WeWork](https://emaillove.com/wework-email-design), [Huel](https://emaillove.com/huel-email-design-20) | What each of the two gets, in one line; sharing with one tap |
-| Points | [Gallery](https://emaillove.com/inspiration/loyalty), [Chipotle](https://emaillove.com/chipotle-rewards-email-design-4) | The points are the largest thing |
-| Survey and review | [Gallery](https://emaillove.com/inspiration/survey), [Zoom](https://emaillove.com/journeys/zoom), [Graza](https://emaillove.com/graza-email-design-20) | First question inside the email; how long it takes; a product joke ("5 olives") in place of the stars |
-| Year in review | [Gallery](https://emaillove.com/inspiration/yearly-review), [Waymo](https://emaillove.com/email-inspiration-from-waymo-team-3), [Customer.io](https://emaillove.com/customer-io-wrapped-email-design) | Personal figures first, one per screen; the figure can be the subject |
-
-### By way of designing
-
-| Trait | Page | What to look for |
-| --- | --- | --- |
-| Only text | [Craighill](https://emaillove.com/email-inspiration-from-craighill-64), [Cuts](https://emaillove.com/email-inspiration-from-cuts-158) | A letter from the founder: when a voice is worth more than a layout |
-| Hierarchy by type | [MAAP](https://emaillove.com/email-inspiration-from-maap-13), [Dosaze](https://emaillove.com/email-inspiration-from-dosaze-168) | Space and size carry the order |
-| Rows of data | [maude](https://emaillove.com/email-inspiration-from-maude-198) | Label and value as in a ticket: an identity made of structure |
-| Fields of color | [Yellowpop](https://emaillove.com/email-inspiration-from-yellowpop-161) | Warm and cold alternate; test it inverted |
-| Dark by design | [Ferrari](https://emaillove.com/ferrari-north-america-email-design), [gallery](https://emaillove.com/inspiration/dark-mode-optimized) | See what the clients that invert do with it (`knowledge/08-dark-mode.md`) |
-| Choosing a path | [Magic Spoon](https://emaillove.com/magic-spoon-email-design-8) | A question whose answers are links: works in every client |
-| Interactive | [Gallery](https://emaillove.com/inspiration/interactive) | Look for the version that everyone else receives |
-| Footers | [Nine examples](https://emaillove.com/email-footer-design-9-examples-that-actually-work) | Sonos: large links in a column. Herman Miller: live text with air. Two of the nine are pictures, and the article itself marks the drawback |
+It has its own file: [email-love](email-love.md), with the emails seen through its connector and what each one
+teaches.
 
 ## What repeats
 
@@ -129,5 +91,6 @@ The descriptions are those of its editors, summarized. **Open the page and look 
 
 ## Not found
 
-Real emails for signing a document, for an export that is ready or for refusing a candidate: these galleries live on
-marketing. For those kinds, [reports-notices-and-more](reports-notices-and-more.md) and the person's own inbox.
+Real emails for signing a document, for an export that is ready or for refusing a candidate, neither here nor in Email
+Love: these galleries live on marketing. For those kinds, [reports-notices-and-more](reports-notices-and-more.md) and
+the person's own inbox.
