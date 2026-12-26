@@ -45,6 +45,8 @@ function resolves(path, from) {
     join(ROOT, path),
     join(ROOT, 'knowledge', path),
     join(ROOT, 'knowledge', 'patterns', path),
+    join(ROOT, 'knowledge', 'cases', path),
+    join(ROOT, 'scripts', path),
     join(ROOT, 'templates', 'components', path),
     join(REPO, path),
     join(ROOT, dirname(from), path),
@@ -56,14 +58,15 @@ function resolves(path, from) {
 const PROJECT_FILES = new Set(['EMAIL-BRAND.md', 'EMAIL-CONTEXT.md', 'DESIGN-CONTEXT.md', 'DESIGN.md', 'PRODUCT.md', 'AGENTS.md', 'design-reports/emails-YYYY-MM-DD.md']);
 
 test('every path cited in SKILL.md, AGENTS.md, workflows, agents and templates exists', () => {
+  const PLACEHOLDERS = /NN-name|^email\.html$/;
   // Paths are cited relative to the skill folder, wherever the citing file lives.
   const dirFiles = (base, dir) => readdirSync(join(base, dir)).map((f) => join(base, dir, f));
-  const files = [join(ROOT, 'SKILL.md'), join(REPO, 'AGENTS.md'), ...dirFiles(ROOT, 'workflows'), ...dirFiles(ROOT, 'cards'), ...dirFiles(REPO, 'agents'), ...dirFiles(ROOT, 'templates').filter((f) => f.endsWith('.md'))];
+  const files = [join(ROOT, 'SKILL.md'), join(REPO, 'AGENTS.md'), join(REPO, 'CONTRIBUTING.md'), ...dirFiles(ROOT, 'workflows'), ...dirFiles(ROOT, 'cards'), ...dirFiles(REPO, 'agents'), ...dirFiles(ROOT, 'templates').filter((f) => f.endsWith('.md'))];
   const missing = [];
   for (const absolute of files) {
     const file = absolute.startsWith(ROOT) ? absolute.slice(ROOT.length + 1) : absolute.slice(REPO.length + 1);
     for (const path of citedPaths(readFileSync(absolute, 'utf8'))) {
-      if (path.includes('<') || path.startsWith('*') || PROJECT_FILES.has(path)) continue;
+      if (path.includes('<') || path.startsWith('*') || PROJECT_FILES.has(path) || PLACEHOLDERS.test(path)) continue;
       if (!resolves(path, file)) missing.push(`${file} → ${path}`);
     }
   }
@@ -128,6 +131,12 @@ test('the Codex plugin and marketplace expose the skill from skills/', () => {
   assert.equal(plugin.skills, './skills/');
   assert.ok(existsSync(join(REPO, 'skills', 'email-design', 'SKILL.md')), 'Codex reads skills/<name>/SKILL.md');
   assert.deepEqual(marketplace.plugins, [{ name: 'email-design', source: { source: 'local', path: './' } }]);
+});
+
+test('whoever edits the skill is sent to CONTRIBUTING.md, and it covers the whole process', () => {
+  for (const file of ['AGENTS.md', 'README.md']) assert.ok(readRepo(file).includes('(CONTRIBUTING.md)'), file);
+  const guide = readRepo('CONTRIBUTING.md');
+  for (const part of ['repo-check.mjs', 'build-cases.mjs', 'reference-index.md', 'Without co-author', 'do not run them', 'Push only if']) assert.ok(guide.includes(part), part);
 });
 
 test('every mode card is listed in SKILL.md', () => {

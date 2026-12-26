@@ -196,6 +196,7 @@ If a task mixes modes, follow the workflows in order. If the interface around th
 | `scripts/client-support.mjs <feature>` or `--file email.html` | Support by client, from Can I email |
 | `scripts/simulate.mjs <file> --shots [--out dir]` | Six versions with images: original, Word's limits, no styles, images off, dark in part and in full |
 | `scripts/shots.mjs <files> [--dark]` | Images at 680 and 375 px, and overflow (uses the installed Chrome) |
+| `scripts/contact-sheet.mjs <images or folders> [--out dir]` | Many images side by side: a sender's emails, or references |
 | `scripts/plain-text.mjs <file> [--out file]` | Draft of the text part |
 | `scripts/email-size.mjs <files> [--overhead 25]` | Weight against the Gmail limit |
 | `scripts/eml-check.mjs <message.eml> [--type …]` | Headers and parts of a received message |
@@ -203,6 +204,7 @@ If a task mixes modes, follow the workflows in order. If the interface around th
 | `scripts/slop.mjs <paths> [--lang en,es,pt,fr,de]` | Hollow copy, gradients, emoji, side stripes |
 | `scripts/freshness.mjs` | Knowledge past its review date |
 | `scripts/update-support-data.mjs` | Refreshes the support data (uses the network) |
+| `scripts/repo-check.mjs` | Only to edit this skill, from a clone: dead links and paths (`CONTRIBUTING.md`) |
 
 They find known mistakes. They do not say that an email is good, and simulations are not clients.
 

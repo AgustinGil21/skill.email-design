@@ -120,6 +120,6 @@ Only then: `workflows/create.md` or `workflows/directions.md`.
 node scripts/brand-check.mjs EMAIL-BRAND.md <folder of the emails of this sender>
 ```
 
-Look at the last three together, as images at the same size. Add the email to "Family", with its idea in one sentence.
+Look at the last three together, as images at the same size (`scripts/contact-sheet.mjs`). Add the email to "Family", with its idea in one sentence.
 What the person corrected and will be valid next time goes to "Constant" with its reason. If a value has to change,
 it changes in the sheet and in all the emails, or it does not change.

@@ -4,7 +4,10 @@ This file is for agents that do not load skills automatically (Codex, Cursor, Ge
 lives in [skills/email-design/](skills/email-design/SKILL.md): read its `SKILL.md` first and follow its router. Every
 path below (`workflows/…`, `knowledge/…`, `scripts/…`, `templates/…`) is relative to that folder.
 
-Summary:
+**Going to change this repository** (rules, references, agents, scripts, demos)? Read [CONTRIBUTING.md](CONTRIBUTING.md)
+whole before editing: what must not be broken, what to update together, how to check and how to commit.
+
+Summary, to use it:
 
 - Use this skill for anything about emails: HTML emails and newsletters, transactional and marketing, subjects and
   copy, dark mode, breaks in Outlook or Gmail, reviews, sequences, preparing a send. In any language.
@@ -47,6 +50,7 @@ Summary:
   - `node scripts/simulate.mjs email.html --shots` (six versions: original, Word's limits, no styles, images off, dark
     in part and in full)
   - `node scripts/shots.mjs <files>` (680 and 375 px; uses the installed Chrome)
+  - `node scripts/contact-sheet.mjs <images>` (many emails side by side, to compare a family or references)
   - `node scripts/plain-text.mjs email.html --out email.txt`
   - `node scripts/email-size.mjs <files>` · `node scripts/eml-check.mjs message.eml` · `node scripts/contrast.mjs
     <text> <background>`

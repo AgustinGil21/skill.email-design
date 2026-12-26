@@ -39,7 +39,7 @@ addEventListener('load',()=>{let h=0;for(const f of document.querySelectorAll('i
 document.documentElement.dataset.height=h;document.documentElement.dataset.overflow=[...document.querySelectorAll('iframe')].map(f=>f.contentDocument.documentElement.scrollWidth-f.clientWidth).join(',')})</script>`;
 }
 
-function run(chrome, args, done, timeoutMs = 25_000) {
+export function run(chrome, args, done, timeoutMs = 25_000) {
   return new Promise((ok, fail) => {
     const child = spawn(chrome, args, { stdio: ['ignore', 'pipe', 'ignore'], detached: process.platform !== 'win32' });
     let out = '';
@@ -65,6 +65,12 @@ function run(chrome, args, done, timeoutMs = 25_000) {
   });
 }
 
+// The name of each image: that of the file, with its folder in front when several files are called the same.
+export function imageName(file, files) {
+  const name = (f) => basename(f).replace(/\.html?$/i, '');
+  return files.filter((f) => name(f) === name(file)).length > 1 ? `${basename(dirname(resolve(file)))}-${name(file)}` : name(file);
+}
+
 const WORKERS = 4;
 
 export async function shoot(files, { dark = false, darkToo = () => false, desktopOnly = () => false, height = null, out = null } = {}) {
@@ -82,7 +88,7 @@ export async function shoot(files, { dark = false, darkToo = () => false, deskto
       writeFileSync(page, sheet(localImages(readFileSync(file, 'utf8'), dirname(file)), isDark));
       const url = pathToFileURL(page).href;
       const common = ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run', '--no-default-browser-check', `--user-data-dir=${join(work, `profile-${worker}`)}`, `--blink-settings=preferredColorScheme=${isDark ? 0 : 1}`];
-      const target = resolve(join(out ?? dirname(file), `${basename(file).replace(/\.html?$/i, '')}${isDark ? '-dark-system' : ''}.png`));
+      const target = resolve(join(out ?? dirname(file), `${out ? imageName(file, files) : basename(file).replace(/\.html?$/i, '')}${isDark ? '-dark-system' : ''}.png`));
       mkdirSync(dirname(target), { recursive: true });
       try {
         const width = WIDE + NARROW + GAP * 3;

@@ -31,6 +31,7 @@ skill.email-design/
 ├── evals/                    Scenarios, rubric, fixtures and generated cases
 ├── .claude-plugin/  .codex-plugin/  .agents/plugins/     Plugin manifests
 ├── AGENTS.md / CLAUDE.md     Entry point for agents without skills
+├── CONTRIBUTING.md           How to improve the skill, and what is pending
 └── install.sh / install.ps1  Install from a clone
 ```
 
@@ -109,6 +110,9 @@ node scripts/eml-check.mjs message.eml --type marketing
 
 ## Maintain
 
+- **To improve it, start at [CONTRIBUTING.md](CONTRIBUTING.md)**, person or agent: rules, steps by kind of change, checks,
+  how to commit, and what is pending.
+- Links, paths and eval cases: `node skills/email-design/scripts/repo-check.mjs`.
 - Tests, from `skills/email-design/`: `node --test scripts/tests/*.test.mjs`.
 - Every few months: `node scripts/freshness.mjs` and `node scripts/update-support-data.mjs`.
 - After editing `evals/scenarios.md` or a fixture: `node evals/build-cases.mjs`. How to run them:

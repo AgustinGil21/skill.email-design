@@ -1,6 +1,6 @@
 # Writing guide for the knowledge base
 
-For people and agents that extend this skill. Research first with [RESEARCH-GUIDE.md](RESEARCH-GUIDE.md).
+For people and agents that extend this skill. The whole process is in `CONTRIBUTING.md`, at the root of the repository. Research first with [RESEARCH-GUIDE.md](RESEARCH-GUIDE.md).
 
 ## The goal
 

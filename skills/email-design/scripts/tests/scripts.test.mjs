@@ -18,6 +18,9 @@ import { checkMessage, parseMessage } from '../eml-check.mjs';
 import { isEmailTemplate, scan } from '../email-scan.mjs';
 import { findSlop, loadLexicon } from '../slop.mjs';
 import { buttonsOf, checkEmail, checkSheet, readValues } from '../brand-check.mjs';
+import { imageName } from '../shots.mjs';
+import { groups, sheetHtml } from '../contact-sheet.mjs';
+import { deadLinks, personalPaths } from '../repo-check.mjs';
 import { checkFreshness, readStamp } from '../freshness.mjs';
 import { isHidden, parse, parseStyle, textOf, walk } from '../lib/html.mjs';
 
@@ -302,6 +305,26 @@ test('brand family: a button is a block link with a background, its own or that 
   assert.deepEqual(buttons('<td bgcolor="#112233" style="border-radius:4px"><a style="display:block;padding:12px">Pay</a></td>'), [['#112233', 4, 'Pay']]);
   assert.deepEqual(buttons('<td><a style="display:inline-block;background-color:#112233;border-radius:26px">Pay</a></td>'), [['#112233', 26, 'Pay']]);
   assert.deepEqual(buttons('<td bgcolor="#112233"><a style="color:#ffffff">Terms</a></td>'), []);
+});
+
+test('shots: files with the same name in different folders do not overwrite each other', () => {
+  const files = ['demos/welcome/email.html', 'demos/invoice/email.html', 'demos/other.html'];
+  assert.deepEqual(files.map((f) => imageName(f, files)), ['welcome-email', 'invoice-email', 'other']);
+});
+
+test('contact sheet: groups in order, with names that cannot break the page', () => {
+  assert.deepEqual(groups([1, 2, 3, 4, 5], 2), [[1, 2], [3, 4], [5]]);
+  const html = sheetHtml(['/tmp/a<b>.png'], { width: 300, height: 900 });
+  assert.match(html, /a&lt;b&gt;\.png/);
+  assert.match(html, /width:300px;height:900px/);
+});
+
+test('repository check: dead links and paths, names of other projects, and personal paths', () => {
+  const none = () => false;
+  assert.deepEqual(deadLinks('a.md', '[x](gone.md) and `scripts/gone.mjs`', none).map((f) => f.rule), ['link', 'path']);
+  assert.deepEqual(deadLinks('a.md', '[x](https://example.com) `EMAIL-BRAND.md` `knowledge/NN-name.md`\n```\n[x](gone.md)\n```', none), []);
+  assert.equal(personalPaths(['', 'Users', 'somebody', 'file'].join('/')).length, 1);
+  assert.equal(personalPaths('~/skills/email-design').length, 0);
 });
 
 test('command line: exit codes and usage', () => {

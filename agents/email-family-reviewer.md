@@ -28,7 +28,7 @@ say so: it is the first finding, and `workflows/brand.md` the fix.
 ## Method
 
 1. `node scripts/brand-check.mjs <sheet> <folder of emails>`. Confirm each finding by looking.
-2. Images of all at the same size, light and dark, 375 and 680 px. See them together before one by one.
+2. Images of all at the same size, light and dark, 375 and 680 px. See them together (`scripts/contact-sheet.mjs`) before one by one.
 3. Compare row by row: logo (file, size, place), headline, text, button, links, spaces, corners, ending, legal
    identity.
 4. Read them aloud in a row: form of address, how it greets, how it names the same things, how it signs. The same
