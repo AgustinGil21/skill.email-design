@@ -1,0 +1,22 @@
+Fieldnote
+
+YOUR LOWER MEADOW EXPORT IS READY
+
+All 2,314 observations from 2026, with place, time and species. Photos
+are not inside: the file has a link to each one.
+
+Download the CSV, 4 MB: https://fieldnote.example/exports/lm-2026
+
+You will be asked to sign in. The link works until Tuesday 26 January at
+16:20 (Berlin time); after that you can prepare it again in a minute.
+
+File: lower-meadow-2026.csv
+Data up to: 19 January 2027, 16:04
+Asked for by: You, from Firefox on a Mac
+
+Was it not you? Cancel the link
+(https://fieldnote.example/exports/lm-2026/cancel) and change your
+password: an export has everything in the project.
+
+You get this because you asked for an export.
+Fieldnote GmbH, Lindenstraße 14, 10969 Berlin

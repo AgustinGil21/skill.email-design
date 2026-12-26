@@ -19,7 +19,7 @@ skill.email-design/
 │   │                         reference, preflight
 │   ├── knowledge/            27 foundations, clients, patterns for 28 kinds of email, slop catalog, cases, sources
 │   ├── templates/
-│   │   ├── emails/           12 complete emails, HTML and plain text
+│   │   ├── emails/           21 complete emails, HTML and plain text
 │   │   ├── components/       14 blocks, with why they are built that way and what they cost
 │   │   └── *.md              Brief, context, directions, review report, test matrix, sequence plan, system
 │   ├── scripts/              Dependency-free tools (Node ≥ 18) and their tests

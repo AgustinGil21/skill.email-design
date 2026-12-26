@@ -190,7 +190,7 @@ return open questions.
 
 Templates in `templates/`: `templates/brief.md`, `templates/email-context.md` (saved as `EMAIL-CONTEXT.md` if the
 person agrees), `templates/directions.md`, `templates/review-report.md`, `templates/test-matrix.md`,
-`templates/sequence-plan.md`, `templates/email-system.md`. Twelve complete emails in `templates/emails/README.md` and
+`templates/sequence-plan.md`, `templates/email-system.md`. Twenty-one complete emails in `templates/emails/README.md` and
 blocks in `templates/components/README.md`: study decisions, do not reuse the look.
 
 An email is delivered with: HTML, text part, sender, subject, preheader, variables with their alternatives, and what

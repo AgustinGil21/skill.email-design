@@ -20,6 +20,8 @@
 4. What does **not** change, if they may worry.
 5. Where to follow it; who to ask.
 
+Example: `templates/emails/service-notice.html`.
+
 ## A change to something they have booked
 
 Before and after, both visible, the new one first and larger. [Air

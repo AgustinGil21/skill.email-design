@@ -1,7 +1,7 @@
 # Art direction for emails
 
 Constraints do not explain why most emails look the same; defaults do. With one column, system type, flat color and
-space it is possible to make something nobody confuses. The twelve files in `templates/emails/` try to show it.
+space it is possible to make something nobody confuses. The files in `templates/emails/` try to show it.
 
 ## Find the idea
 

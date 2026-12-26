@@ -20,6 +20,8 @@ least commercial of the commercial ones, if you do not spoil it.
 4. What was true and when: "In stock at 9:40 today".
 5. Why it arrives: "You asked us on 3 December". How to delete the alert.
 
+Example: `templates/emails/back-in-stock.html`.
+
 ## The two emails of a waiting list
 
 **On joining**: that they are on it, for what, what decides the order, and when they will know something, even if it

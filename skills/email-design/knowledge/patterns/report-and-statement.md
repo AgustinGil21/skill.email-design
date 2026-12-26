@@ -29,6 +29,8 @@ because something happened: it has to earn its place each time.
 4. What stands out, with a link to its detail.
 5. Who set it up, how to change the frequency, how to leave.
 
+Example: `templates/emails/weekly-report.html`.
+
 ## A statement
 
 "Your December statement is ready", with account by its last digits, period, closing balance only if the person chose

@@ -24,6 +24,8 @@ Times change with the method: [SHEIN](https://mobbin.com/screens/45d909bd-8da0-4
 [eBay](https://mobbin.com/screens/13757be8-e55e-491b-88c9-4f18efe644a5) give the days of each. Calculate the date with
 working days in the country of the reader.
 
+Example: `templates/emails/refund.html`.
+
 ## If the answer is no, or not yet
 
 Say it in the first sentence, with the concrete reason, the rule with its link, and what they can still do. [Meta

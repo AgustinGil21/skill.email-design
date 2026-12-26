@@ -22,6 +22,8 @@ else.
    long it takes, how long the link lasts and how to cancel.
 5. Who asked for it and when. "Not you? Tell us": an export is a way to steal data.
 
+Example: `templates/emails/file-ready.html`.
+
 ## On the page
 
 Who made it, when, one button ([Basecamp](https://mobbin.com/screens/c334a050-aa15-48d4-8381-9f2f2dddadc5)). If it

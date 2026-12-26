@@ -23,6 +23,8 @@ Two readers, two emails.
    where, and if it can be spent in parts. Many countries limit how a voucher may expire: check.
 5. How to know that it is real: name of the buyer, and the way to enter the code by hand.
 
+Example: `templates/emails/gift-received.html`.
+
 ## For whoever pays
 
 Receipt with amount, to which address, when it goes out, how to correct it until then, copy of the message, and a

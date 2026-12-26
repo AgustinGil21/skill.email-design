@@ -20,6 +20,8 @@ imitated messages in fraud.
 5. Who else signs and in which order. What happens after signing.
 6. How to ask or to say no. How to check that it is real, without the link.
 
+Example: `templates/emails/quote-to-approve.html`.
+
 ## Compare
 
 - [Upwork](https://mobbin.com/screens/cceb112e-9f27-46b0-9310-ae9204e50627) puts who, for what, price and weekly limit

@@ -197,7 +197,7 @@ test('every complete email has HTML, plain text and a row in the index', () => {
   const folder = join(ROOT, 'templates', 'emails');
   const index = read('templates/emails/README.md');
   const html = readdirSync(folder).filter((f) => f.endsWith('.html'));
-  assert.ok(html.length >= 12);
+  assert.ok(html.length >= 21);
   for (const file of html) {
     const name = file.replace('.html', '');
     assert.ok(existsSync(join(folder, `${name}.txt`)), `${name}.txt is missing`);

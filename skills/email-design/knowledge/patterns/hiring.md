@@ -27,6 +27,8 @@ For whoever is contacted without having applied: who, why them, position, pay an
 left alone. [Mercor](https://mobbin.com/screens/9d6a885d-b0bc-4b77-ba7b-0dd2b83a17c3) opens with the person who
 recommended them and shows the pay.
 
+Examples: `templates/emails/interview-invitation.html` and `templates/emails/application-declined.html`.
+
 ## A refusal
 
 1. The answer in the first sentence: "We will not go ahead with your application for product designer".
