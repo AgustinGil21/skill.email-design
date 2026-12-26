@@ -1,0 +1,15 @@
+{
+  "name": "skill-email-design",
+  "description": "Agustin Gil's email design skill for Claude Code.",
+  "owner": {
+    "name": "Agustin Gil",
+    "url": "https://github.com/AgustinGil21"
+  },
+  "plugins": [
+    {
+      "name": "email-design",
+      "source": "./",
+      "description": "HTML email design that survives every client, in any language."
+    }
+  ]
+}
