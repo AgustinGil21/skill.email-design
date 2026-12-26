@@ -39,6 +39,10 @@ the same, one of the two is wrong.
 `templates/email-system.md` documents it. A good system for a team of three has six to ten components, one page of
 rules and an example for each kind of email.
 
+**The second email of a brand** repeats the signature and not the scene. Keep type, roles of color, button, voice and
+ending; look again for the idea in the question of that email. If the first one drew an object, the second can keep
+only its material: the box of a welcome becomes the cardboard and tape of a delivery strip.
+
 ## When there is no brand
 
 Do not fill the gap with a trend. Take the subject: the material, tools, places, printed papers and words of that

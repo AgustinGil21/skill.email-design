@@ -35,18 +35,18 @@ skill.email-design/
 
 ## Install
 
-Choose **one** way per agent: installing the same skill twice makes it load twice. The commands with
-`AgustinGil21/skill.email-design` need the repository to be published under that name.
+Choose **one** way per agent: installing the same skill twice makes it load twice.
 
-### Claude Code (plugin)
+### Claude Code (plugin, updates itself)
 
 ```
 /plugin marketplace add AgustinGil21/skill.email-design
 /plugin install email-design@skill-email-design
 ```
 
-Turn on updates once: `/plugin` → **Marketplaces** → `skill-email-design` → **Enable auto-update**. A local folder
-also works as a marketplace: `/plugin marketplace add /path/to/email-design`.
+Turn on updates once: `/plugin` → **Marketplaces** → `skill-email-design` → **Enable auto-update**. Without it, run
+`/plugin marketplace update skill-email-design`. The skill shows up as `/email-design:email-design` and the agents as
+`email-design:email-art-director`, `email-design:email-builder` and so on.
 
 ### Codex (plugin)
 
@@ -55,10 +55,14 @@ codex plugin marketplace add AgustinGil21/skill.email-design
 codex plugin add email-design@skill-email-design
 ```
 
+To update: `codex plugin marketplace upgrade skill-email-design`. Codex has no subagent files; the skill and `AGENTS.md`
+describe each agent's role so Codex can follow them itself.
+
 ### From a clone (any agent, or to edit the skill)
 
 ```bash
-cd /path/to/email-design
+git clone https://github.com/AgustinGil21/skill.email-design.git ~/skills/email-design
+cd ~/skills/email-design
 ./install.sh            # ./install.sh --remove to uninstall
 ```
 

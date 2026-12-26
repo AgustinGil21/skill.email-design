@@ -31,6 +31,10 @@ Example: `templates/emails/shipping-update.html`.
 - A block that updates on opening may contradict the fixed headline
   ([Patagonia](https://emaillove.com/patagonia-shipping-confirmation)): write the headline so that it is still true.
 
+**A window is read faster as a piece of the day**: a strip from 8 to 20 with the stretch marked, made of cells with
+background and hours below. The same goes in words, for who does not see it. And say what the window allows: "We do not
+come before 14:00, so you can go out". Write the date next to "today".
+
 ## States
 
 | State | What changes |
