@@ -20,7 +20,9 @@ all in prose.
 
 **Already charged by direct debit** is another email: the question is no longer "how do I pay?" but "why this amount?".
 Say that there is nothing to pay, and compare with the previous period when it changes: what was added, whether it
-repeats, what stays the same. Two columns, before and now, avoid a call.
+repeats, what stays the same. Put the explanation
+under each charge ("Same as in November", "You asked for it on 9 December. Charged once") with a single column of
+amounts: it has more room and is read faster than a table that compares two months.
 
 **From a bank**, or from any sender that is often imitated: consider an email without links or attachments, that sends
 people to the app they already have, with the telephone written out. It costs clicks and it teaches to distrust the

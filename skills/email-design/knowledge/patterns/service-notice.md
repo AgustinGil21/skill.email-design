@@ -34,6 +34,20 @@ colored side block is banned here).
 Then the options with their cost and limit: accept (nothing to do), change, refund. If they have a legal right, name
 it. When the delay is long, the way to a person goes above the options.
 
+## Cancelled by you, today
+
+The person is angry, in a hurry and perhaps already there. The question is "What do I do now?", then "How do I arrive?".
+
+1. The fact, the cause in one sentence, the apology in one, and the solution that is **already booked**, with its hour.
+2. What happens from now until it is solved, in order of time. It answers together what would be five sections: where
+   to go, food, hotel, luggage, new hour.
+3. "If it suits you, there is nothing to do". Then the other ways out, at the same level: change, money back, a person.
+4. The right that covers it, by its name. **Read the rule in force**: much of what is published quotes repealed ones.
+   In Argentina, Decree 809/2024 replaced Resolution 1532/98; weather and force majeure change what is owed.
+
+Dates with weekday and number: "today" is read tomorrow. No promotion, no networks, no survey. If there is no solution
+yet, say when the next message comes, and keep it.
+
 ## Alternatives
 
 | | Cost |

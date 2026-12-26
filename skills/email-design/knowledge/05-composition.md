@@ -44,6 +44,10 @@ whole, which also avoids hairlines between rows.
   like a form.
 - Space before lines, lines before boxes, boxes before backgrounds. Each step adds ink that must be worth it.
 
+**Crowded is not always lack of padding.** If the text is squeezed into part of the width (a column of labels at the
+left, a table with one column too many), more air between rows does not solve it. Give the content the whole width,
+remove a column, or put the explanation under its fact.
+
 ## Dividers and boxes
 
 A hairline separates rows of the same kind. A tint groups something that is not part of the main text. A box with a
