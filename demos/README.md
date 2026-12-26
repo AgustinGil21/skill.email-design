@@ -1,10 +1,19 @@
 # Demos
 
+Open the hub, grouped by brand, with desktop, phone, light, dark and plain text views:
+
+```bash
+python3 -m http.server 4173 --bind 127.0.0.1 --directory demos
+```
+
+Then go to <http://127.0.0.1:4173/>. Opened as a file it also works, without the dark view.
+
 Emails made with this skill for real brands, to see how far it goes with an open request. They are in Spanish from
 Argentina, with sample data.
 
 | Demo | Idea | Subject | Preheader |
 | --- | --- | --- | --- |
+| [Amazon, account created](amazon-account-created/email.html) | Opening the account is opening a box: the sheet with the data comes out, and the label says what is left to fill in | Sofía, tu cuenta de Amazon ya está abierta | Guardá una dirección y tu primera compra va a ser más rápida. |
 | [Starbucks, sign-in code](starbucks-sign-in-code/email.html) | The email is the cup: the code on the sleeve, the data in the boxes a barista fills in | 482913 es tu código de Starbucks | Vence a las 10:42 y sirve una sola vez. No lo compartas con nadie. |
 | [WhatsApp, sign-in code](whatsapp-sign-in-code/email.html) | "This message is not forwarded": a chat with the code, and the scam to recognize, with its answer | 730416 es tu código de WhatsApp | Vence a las 10:42 y sirve una sola vez. No se lo pases a nadie. |
 
@@ -12,4 +21,8 @@ Argentina, with sample data.
   other people: they would look like real messages.
 - Images are local files. To send yourself a test, upload them and put their `https://` addresses in `src`.
 - Seen only in a browser and in the simulations of `scripts/simulate.mjs`, not in real clients.
+- Adding a demo: a folder `<brand>-<type>/` with `email.html`, `email.txt` and `img/`, a row here, and an entry under its
+  brand in `index.html`.
+- Amazon: the promise of never asking for the password is a proposal of copy, and the passkey link goes to the account
+  page.
 - Starbucks: the registered address is still `[data: …]`, because no current official source was found.

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos de emails, por marca</title>
+<style>
+  :root { color-scheme: light; --ink: #17191c; --soft: #5d636b; --line: #dcdfe3; --ground: #e8eaed; --on: #17191c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.45 system-ui, sans-serif; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid #2f6fed; outline-offset: 2px; }
+  .hub { display: grid; grid-template-columns: 372px minmax(0, 1fr); height: 100dvh; }
+  .list { overflow-y: auto; border-right: 1px solid var(--line); padding: 32px 16px 40px; }
+  .list h1 { margin: 0 12px 4px; font-size: 26px; line-height: 1.2; letter-spacing: -.01em; }
+  .list > p { margin: 0 12px; color: var(--soft); font-size: 15px; }
+  .brand { margin-top: 36px; }
+  .brand h2 { display: flex; align-items: center; gap: 10px; margin: 0 12px 8px; font-size: 17px; line-height: 28px; }
+  .brand h2 img { display: block; height: 28px; width: auto; }
+  .brand ul { list-style: none; margin: 0; padding: 0; }
+  .mail { display: block; padding: 14px 12px; border-radius: 10px; text-decoration: none; }
+  .mail strong, .mail span { display: block; }
+  .mail strong { font-size: 16px; font-weight: 650; }
+  .mail span { color: var(--soft); font-size: 14px; }
+  .mail .kind { color: var(--ink); margin-bottom: 2px; }
+  .mail:hover { background: #f3f4f6; }
+  .mail[aria-current] { background: var(--on); color: #fff; }
+  .mail[aria-current] span, .mail[aria-current] .kind { color: #d3d7dc; }
+  .view { display: flex; flex-direction: column; min-width: 0; background: var(--ground); }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 16px 24px; background: #fff; border-bottom: 1px solid var(--line); }
+  .bar p { flex: 1 1 280px; margin: 0; font-size: 15px; }
+  .choice { display: inline-flex; margin: 0; padding: 3px; border: 0; border-radius: 10px; background: var(--ground); }
+  .choice label { position: relative; }
+  .choice input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .choice span { display: block; padding: 7px 13px; border-radius: 7px; font-size: 14px; line-height: 20px; }
+  .choice input:checked + span { background: #fff; font-weight: 600; box-shadow: 0 1px 2px rgb(0 0 0 / .16); }
+  .choice input:focus-visible + span { outline: 3px solid #2f6fed; }
+  .open { font-size: 15px; line-height: 40px; text-underline-offset: 3px; }
+  .stage { flex: 1; min-height: 0; overflow: hidden; display: flex; justify-content: center; }
+  .stage iframe { width: 100%; height: 100%; border: 0; background: #fff; }
+  .stage.phone { padding: 28px; }
+  .stage.phone iframe { width: 375px; max-height: 812px; border-radius: 20px; box-shadow: 0 0 0 1px var(--line); }
+  @media (max-width: 860px) {
+    .hub { display: block; height: auto; }
+    .list { border: 0; }
+    .view { display: none; }
+    .mail, .mail[aria-current] { border: 1px solid var(--line); margin-top: 8px; background: #fff; color: var(--ink); }
+    .mail[aria-current] span { color: var(--soft); }
+    .mail[aria-current] .kind { color: var(--ink); }
+  }
+</style>
+</head>
+<body>
+<div class="hub">
+  <main class="list">
+    <h1>Demos de emails</h1>
+    <p>Estudios de diseño, sin relación con las marcas.</p>
+
+    <section class="brand">
+      <h2><img src="amazon-account-created/img/logo.png" alt="Amazon"></h2>
+      <ul>
+        <li><a class="mail" href="amazon-account-created/email.html" data-idea="Abrir la cuenta es abrir una caja: sale la hoja con tus datos, y la etiqueta dice qué falta cargar.">
+          <span class="kind">Cuenta creada</span><strong>Sofía, tu cuenta de Amazon ya está abierta</strong><span>Guardá una dirección y tu primera compra va a ser más rápida.</span></a></li>
+      </ul>
+    </section>
+
+    <section class="brand">
+      <h2><img src="starbucks-sign-in-code/img/logo.png" alt="">Starbucks</h2>
+      <ul>
+        <li><a class="mail" href="starbucks-sign-in-code/email.html" data-idea="El email es el vaso: el código va en la funda y los datos en los casilleros del barista.">
+          <span class="kind">Código de inicio de sesión</span><strong>482913 es tu código de Starbucks</strong><span>Vence a las 10:42 y sirve una sola vez. No lo compartas con nadie.</span></a></li>
+      </ul>
+    </section>
+
+    <section class="brand">
+      <h2><img src="whatsapp-sign-in-code/img/logo.png" alt="WhatsApp"></h2>
+      <ul>
+        <li><a class="mail" href="whatsapp-sign-in-code/email.html" data-idea="Este mensaje no se reenvía: un chat con el código, y la estafa típica con su respuesta.">
+          <span class="kind">Código de inicio de sesión</span><strong>730416 es tu código de WhatsApp</strong><span>Vence a las 10:42 y sirve una sola vez. No se lo pases a nadie.</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="view" aria-label="Vista previa">
+    <div class="bar">
+      <p id="idea" aria-live="polite"></p>
+      <fieldset class="choice" aria-label="Ancho">
+        <label><input type="radio" name="width" value="wide" checked><span>Computadora</span></label>
+        <label><input type="radio" name="width" value="phone"><span>Teléfono</span></label>
+      </fieldset>
+      <fieldset class="choice" aria-label="Versión" id="versions">
+        <label><input type="radio" name="version" value="light" checked><span>Claro</span></label>
+        <label><input type="radio" name="version" value="dark"><span>Oscuro</span></label>
+        <label><input type="radio" name="version" value="text"><span>Solo texto</span></label>
+      </fieldset>
+      <a class="open" id="open" target="_blank" rel="noopener">Abrir aparte</a>
+    </div>
+    <div class="stage" id="stage"><iframe id="frame" title="Email elegido"></iframe></div>
+  </section>
+</div>
+<script>
+  const links = [...document.querySelectorAll('.mail')];
+  const frame = document.getElementById('frame');
+  const stage = document.getElementById('stage');
+  const chosen = (name) => document.querySelector(`input[name="${name}"]:checked`).value;
+  const slug = (link) => link.getAttribute('href').split('/')[0];
+  const small = matchMedia('(max-width: 860px)');
+  let current;
+  let darkRules = [];
+
+  // Forces the email's own light or dark rules, whatever the system uses. Browsers do not allow it on file://.
+  function applyScheme() {
+    let doc;
+    try { doc = frame.contentDocument; } catch { doc = null; }
+    if (!doc?.head) return;
+    const dark = chosen('version') === 'dark';
+    for (const rule of darkRules) rule.media.mediaText = dark ? 'all' : 'not all';
+    doc.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+  }
+
+  function onLoad() {
+    let doc;
+    try { doc = frame.contentDocument; } catch { doc = null; }
+    darkRules = [...(doc?.styleSheets ?? [])].flatMap((sheet) => [...sheet.cssRules])
+      .filter((rule) => rule.media && /prefers-color-scheme:\s*dark/.test(rule.media.mediaText));
+    applyScheme();
+  }
+
+  function show(link) {
+    current = link;
+    for (const l of links) l === link ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current');
+    const page = link.getAttribute('href');
+    const target = chosen('version') === 'text' ? page.replace(/html$/, 'txt') : page;
+    if (frame.getAttribute('src') === target) applyScheme();
+    else frame.src = target;
+    document.getElementById('idea').textContent = link.dataset.idea;
+    document.getElementById('open').href = target;
+  }
+
+  frame.addEventListener('load', onLoad);
+  for (const link of links) link.addEventListener('click', (event) => {
+    if (small.matches || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    history.replaceState(null, '', `#${slug(link)}`);
+    show(link);
+  });
+  document.querySelector('.bar').addEventListener('change', () => {
+    stage.classList.toggle('phone', chosen('width') === 'phone');
+    show(current);
+  });
+  if (location.protocol === 'file:') document.querySelector('input[value="dark"]').closest('label').hidden = true;
+  show(links.find((l) => `#${slug(l)}` === location.hash) ?? links[0]);
+</script>
+</body>
+</html>
