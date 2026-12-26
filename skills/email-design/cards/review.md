@@ -30,6 +30,7 @@ The compact version of `workflows/review.md`. A review does not edit files unles
 - Empty name, long name, zero, forty.
 - Who answers, how to leave, is it honest?
 - With the logo covered, whose is it?
+- Next to the other emails of this sender, are they one family? With a sheet, `scripts/brand-check.mjs`.
 
 ## Non-negotiables
 

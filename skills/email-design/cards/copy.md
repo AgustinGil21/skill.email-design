@@ -4,7 +4,8 @@ The compact version of `workflows/write.md`.
 
 ## Sequence
 
-1. What happened, to whom, what they fear, what they have to do.
+1. Voice, form of address and reader from `EMAIL-BRAND.md`; without it, read what the sender publishes today. Then: what
+   happened, to whom, what they fear, what they have to do.
 2. Language, form of address and voice of what exists. Not the language of whoever asks, unless told.
 3. The news in one sentence, with fact, date or amount. That is the heading.
 4. Consequence, action, doubt, reference. In that order.

@@ -53,7 +53,7 @@ function resolves(path, from) {
 }
 
 // Files that live in the user's project or are written by the scripts, not in the skill.
-const PROJECT_FILES = new Set(['EMAIL-CONTEXT.md', 'DESIGN-CONTEXT.md', 'DESIGN.md', 'PRODUCT.md', 'AGENTS.md', 'design-reports/emails-YYYY-MM-DD.md']);
+const PROJECT_FILES = new Set(['EMAIL-BRAND.md', 'EMAIL-CONTEXT.md', 'DESIGN-CONTEXT.md', 'DESIGN.md', 'PRODUCT.md', 'AGENTS.md', 'design-reports/emails-YYYY-MM-DD.md']);
 
 test('every path cited in SKILL.md, AGENTS.md, workflows, agents and templates exists', () => {
   // Paths are cited relative to the skill folder, wherever the citing file lives.

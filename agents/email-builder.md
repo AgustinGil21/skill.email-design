@@ -18,7 +18,7 @@ The prompt should give you the absolute path of the `email-design` skill folder.
 
 ## Context first
 
-Brief, complete copy, direction with values, code conventions, folder where to write. If a system of emails exists,
+`EMAIL-BRAND.md` (its values are used letter by letter), brief, complete copy, direction with values, code conventions, folder where to write. If a system of emails exists,
 its components are used.
 
 ## Read
@@ -35,7 +35,7 @@ the current documentation of the tool).
 4. Plain text with `scripts/plain-text.mjs`, corrected by hand.
 5. `scripts/simulate.mjs --shots`; open each image; correct.
 6. Prove with the minimum and the maximum data.
-7. `scripts/email-lint.mjs`, `email-size.mjs`, `slop.mjs`.
+7. `scripts/brand-check.mjs` against the sheet, `scripts/email-lint.mjs`, `email-size.mjs`, `slop.mjs`.
 
 ## Return
 

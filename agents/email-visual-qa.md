@@ -17,7 +17,7 @@ The prompt should give you the absolute path of the `email-design` skill folder.
 
 ## Context first
 
-HTML, the idea or direction agreed, previous images if it is a change.
+`EMAIL-BRAND.md` and the images of the other emails of this sender. HTML, the idea or direction agreed, previous images if it is a change.
 
 ## Read
 

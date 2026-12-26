@@ -9,7 +9,7 @@ to hand over a questionnaire.
 node scripts/email-scan.mjs <project>
 ```
 
-Then read, in this order: `EMAIL-CONTEXT.md`, `DESIGN-CONTEXT.md`, `PRODUCT.md`, `DESIGN.md`, README; the email
+Then read, in this order: `EMAIL-BRAND.md`, `EMAIL-CONTEXT.md`, `DESIGN-CONTEXT.md`, `PRODUCT.md`, `DESIGN.md`, README; the email
 templates and where they are sent from; the product's texts and tokens; translations.
 
 | Find out | Where |
@@ -54,4 +54,7 @@ Recommend one with a reason. Normally: fix the most sent email first, then extra
 
 ## 6. Save what was learned
 
-Offer to save `EMAIL-CONTEXT.md` with `templates/email-context.md`. Without personal data or keys.
+- Before designing anything, the sender's sheet: `workflows/brand.md`. What you learned here fills half of it.
+- Offer to save `EMAIL-CONTEXT.md` with `templates/email-context.md`: how the emails are built and sent.
+
+Both without personal data or keys.

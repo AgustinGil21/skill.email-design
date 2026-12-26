@@ -31,8 +31,9 @@ the one who cancels between two. What does each receive, and when? Something abs
 
 ## 7. Design
 
-The first email complete (`workflows/create.md`). The others share system, not the same text. See them together: is
-each one different in the list?
+The first email complete (`workflows/create.md`). The others share the constants of `EMAIL-BRAND.md`, not the text nor
+the drawing. See them together: one sender, and each one different in the list? `email-family-reviewer` closes the
+series.
 
 ## 8. Measure and end
 

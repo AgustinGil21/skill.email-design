@@ -16,7 +16,7 @@ separated?).
 
 ## Brand in email
 
-Colors with roles in light and dark, type stack and fallback, logo files, voice, form of address.
+See `EMAIL-BRAND.md`: evidence, reader, constants and values. Do not repeat them here.
 
 ## How emails are built
 

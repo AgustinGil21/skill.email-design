@@ -36,12 +36,41 @@ Transactional: the signature in small, the information large. Relationship: a fi
 full expression. They share roles, type and voice; they differ in how loud they are. If promotions and receipts look
 the same, one of the two is wrong.
 
-`templates/email-system.md` documents it. A good system for a team of three has six to ten components, one page of
+`EMAIL-BRAND.md` keeps who the sender is; `templates/email-system.md`, the components. A good system for a team of three has six to ten components, one page of
 rules and an example for each kind of email.
 
 **The second email of a brand** repeats the signature and not the scene. Keep type, roles of color, button, voice and
 ending; look again for the idea in the question of that email. If the first one drew an object, the second can keep
 only its material: the box of a welcome becomes the cardboard and tape of a delivery strip.
+
+## Coherence
+
+A reader sees one email a week, in a list full of others. What makes them say "it is them" is what does not change;
+what makes them open it is what does.
+
+| | Constant in every email | Free in each one |
+| --- | --- | --- |
+| **Logo** | File, size, place, space around it | |
+| **Color** | Each role, always the same value: ink, action, background, in light and dark | One color or scene of the idea, written in the sheet |
+| **Type** | Stack, two or three sizes of headline, text size | Which of those sizes |
+| **Button** | Color, shape, height, type | The verb |
+| **Voice** | Form of address, how it names things, how it admits a mistake | How much humor the moment allows |
+| **Ending** | Legal identity, help, order of the links | How it joins the idea |
+| **Structure** | Margins, width | Order, picture, what dominates |
+
+Two faults, and both are common:
+
+- **Strays**: another blue, almost the same; a button with other corners; "you" formal on Monday and informal on Friday;
+  "order" here and "purchase" there. Nobody decides them: they come from designing each email from zero.
+- **Twins**: the same scene with other text. It is coherent and nobody looks at it.
+
+Test: the last five in a row with the logo covered. One company? And can you tell at a glance which one is which?
+
+The decisions are kept in `EMAIL-BRAND.md` (`templates/email-brand.md`), and `scripts/brand-check.mjs` compares each email
+with it. It catches strays by value. Twins, voice and proportion are seen with the images together.
+
+If the brand itself has changed: the new one in the most sent emails first, all in a short period, and with a date in
+the sheet. Months with two identities look like fraud.
 
 ## When there is no brand
 

@@ -2,6 +2,7 @@
 
 ## 1. What it has today
 
+- The brand sheet, or write it now from what exists (`workflows/brand.md`).
 - Images of the current one in all the simulations, and dated: they are the "before".
 - Data if there are: clicks, tickets, complaints. Not openings.
 - What people recognize, what they use, which texts are legal.

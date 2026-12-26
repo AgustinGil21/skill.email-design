@@ -42,7 +42,7 @@ export function scan(project) {
     const path = join(project, file);
     if (existsSync(path) && pattern.test(readFileSync(path, 'utf8'))) result.builders.push(label);
   }
-  for (const name of ['EMAIL-CONTEXT.md', 'DESIGN-CONTEXT.md', 'DESIGN.md', 'PRODUCT.md', 'README.md']) if (existsSync(join(project, name))) result.docs.push(name);
+  for (const name of ['EMAIL-BRAND.md', 'EMAIL-CONTEXT.md', 'DESIGN-CONTEXT.md', 'DESIGN.md', 'PRODUCT.md', 'README.md']) if (existsSync(join(project, name))) result.docs.push(name);
 
   const count = (bag, key) => (bag[key] = (bag[key] ?? 0) + 1);
   const syntax = new Set();

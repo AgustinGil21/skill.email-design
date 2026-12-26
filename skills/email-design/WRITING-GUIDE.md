@@ -49,6 +49,8 @@ because it harms the reader or says nothing.
 **Agents** (`agents/`): frontmatter with `name`, `description` (with "Use when" or "Use for", without colon followed
 by space) and `tools`; role, where the skill is, context, what to read, method, return, limits.
 
+**Brand sheets** (`templates/email-brand.md`): each finding with an address or a file; inferred is said.
+
 **Scripts**: Node ≥ 18, without dependencies, exported functions and a `main`; each rule with a message that says what
 to do; a test for each behavior.
 

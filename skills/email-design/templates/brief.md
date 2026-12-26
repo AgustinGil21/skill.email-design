@@ -11,7 +11,7 @@
 | **Data available** | Fields, which can be empty, the longest and shortest real values |
 | **Sender** | From name, address, reply-to and who reads the replies |
 | **Languages** | Locales, form of address, right-to-left |
-| **Brand** | Colors, type, logo files, voice; what must not change |
+| **Brand** | `EMAIL-BRAND.md`, and what this email adds or needs to change in it |
 | **Built and sent with** | Raw HTML, MJML, React Email, ESP; who edits it later |
 | **Clients that matter** | From real data, or the default matrix in `test-matrix.md` |
 | **How we will know** | The behavior that changes, measured where, and the limit that stops it |

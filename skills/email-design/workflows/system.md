@@ -16,7 +16,8 @@ Ask once, with recommendation. If nobody answers, components.
 ## 2. Inventory
 
 `node scripts/email-scan.mjs <project>`; all rendered on one sheet; list of colors, fonts and buttons that really
-exist (there are usually seven greys and four buttons).
+exist (there are usually seven greys and four buttons). `EMAIL-BRAND.md` says which of them are the brand; without it,
+`workflows/brand.md` first.
 
 ## 3. Foundations
 

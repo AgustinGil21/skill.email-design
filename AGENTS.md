@@ -10,6 +10,11 @@ Summary:
   copy, dark mode, breaks in Outlook or Gmail, reviews, sequences, preparing a send. In any language.
 - Do not load everything: read the card for your mode (`cards/create.md`, `cards/review.md`, `cards/debug.md`,
   `cards/code.md`, `cards/copy.md`); `SKILL.md` says which workflow for the rest.
+- **The gate: no design before knowing the sender** (`workflows/brand.md`). Research the brand today, understand the
+  reader, open at least three references, ask and wait, and write `EMAIL-BRAND.md` from `templates/email-brand.md`, until
+  `scripts/brand-check.mjs` gives no errors. Demos, tests and famous brands too.
+- **One sender, one family**: logo, roles of color, type, button, voice and ending do not change; the idea and the
+  structure do. Compare each new email with the others.
 - **Investigate before asking.** Read the project, say what you understood, ask only what evidence could not answer
   (`workflows/start.md`).
 - **The reader's question first.** The answer is the largest thing in the email. Twenty-eight kinds in
@@ -35,6 +40,7 @@ Summary:
 - **Say what was checked and what was not.** A simulation is not a client. Never send an email or publish a template
   without explicit permission.
 - Dependency-free tools (Node ≥ 18):
+  - `node scripts/brand-check.mjs EMAIL-BRAND.md [emails]` (is the research complete?, do the emails match it?)
   - `node scripts/email-scan.mjs <project>` (templates, framework, ESP, colors, subjects)
   - `node scripts/email-lint.mjs <files> [--type marketing|transactional] [--final]`
   - `node scripts/client-support.mjs <feature>` or `--file email.html` (Can I email data)
@@ -46,8 +52,8 @@ Summary:
     <text> <background>`
   - `node scripts/slop.mjs <paths> [--lang en,es,pt,fr,de]` · `node scripts/freshness.mjs`
 - Role definitions in `agents/` (researcher, brand analyst, reference analyst, art director, copywriter, sequence
-  planner, builder, client engineer, dark mode, accessibility, data, localization, deliverability, visual QA, critic,
-  refiner): without subagents, take each role in turn and write its findings before fixing.
+  planner, builder, client engineer, dark mode, accessibility, data, localization, deliverability, visual QA, family,
+  critic, refiner): without subagents, take each role in turn and write its findings before fixing.
 
 To use it from a project, add a line like this to the project's `AGENTS.md`:
 

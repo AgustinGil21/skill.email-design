@@ -20,11 +20,14 @@ Argentina, with sample data.
 | [Starbucks, sign-in code](starbucks-sign-in-code/email.html) | The email is the cup: the code on the sleeve, the data in the boxes a barista fills in | 482913 es tu código de Starbucks | Vence a las 10:42 y sirve una sola vez. No lo compartas con nadie. |
 | [WhatsApp, sign-in code](whatsapp-sign-in-code/email.html) | "This message is not forwarded": a chat with the code, and the scam to recognize, with its answer | 730416 es tu código de WhatsApp | Vence a las 21:24 y sirve una sola vez. No se lo pases a nadie. |
 
+- Brand sheets, one per sender, in `email-brands/`: [Amazon](email-brands/amazon.md), written after its two emails, with what
+  could not be confirmed. The others were made before the skill required a sheet and do not have one. Check a family:
+  `node ../skills/email-design/scripts/brand-check.mjs email-brands/amazon.md amazon-account-created amazon-arriving-today`
 - **Design studies, without any relation with the brands.** Names and logos belong to their owners. Do not send them to
   other people: they would look like real messages.
 - Images are local files. To send yourself a test, upload them and put their `https://` addresses in `src`.
 - Seen only in a browser and in the simulations of `scripts/simulate.mjs`, not in real clients.
-- Adding a demo: a folder `<brand>-<type>/` with `email.html`, `email.txt` and `img/`, a row here, and an entry under its
+- Adding a demo: first the sheet of the brand (`workflows/brand.md`), then a folder `<brand>-<type>/` with `email.html`, `email.txt` and `img/`, a row here, and an entry under its
   brand in `index.html`.
 - Aerolíneas Argentinas: flights, times, booking, desk and hotel procedure are samples. Free change and refund follow
   from the offer in the email, not from a confirmed policy; the refund button goes to "Mi reserva". Rights read in

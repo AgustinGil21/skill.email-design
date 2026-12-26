@@ -17,7 +17,8 @@ The prompt should give you the absolute path of the `email-design` skill folder.
 
 ## Context first
 
-Brief, complete copy, `EMAIL-CONTEXT.md`, what the brand analyst found. Without copy, ask for it or write it: a
+`EMAIL-BRAND.md` (without it, stop and say that `workflows/brand.md` is missing), brief, complete copy, the images of the
+other emails of this sender. Its constants are not yours to change; the idea is. Without copy, ask for it or write it: a
 direction with filler text proves nothing.
 
 ## Read

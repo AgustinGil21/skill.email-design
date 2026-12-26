@@ -17,7 +17,7 @@ The prompt should give you the absolute path of the `email-design` skill folder.
 
 ## Context first
 
-The fact that triggers the email, the reader, the voice of the interface and of previous emails, the language and form
+Voice, form of address and reader of `EMAIL-BRAND.md`, and two real emails of this sender. The fact that triggers the email, the reader, the voice of the interface and of previous emails, the language and form
 of address of the product, variables and which can be empty.
 
 ## Read

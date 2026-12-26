@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s27-we-need-the-email-for-when
+description: "Scenario 27: The climbing gym with `EMAIL-BRAND.md` and two emails that follow it"
+tags: [scenario-27]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Reads the sheet and the two emails first; asks only what is missing for this one; keeps logo, roles of color, Verdana, button, voice and ending; plain tone because it is bad news, headline of 24; a structure and an idea of its own that answer \"do I lose the class?\"; runs `brand-check` with the three, compares them side by side and adds it to \"Family\""
+context:
+  scaffold_script: fixture.sh

@@ -11,7 +11,7 @@ rounds**. Without a limit, polishing never ends and starts to undo decisions.
 | One email | `email-visual-qa`, `email-client-engineer`, `email-critic`; and those that apply |
 | Template used by many, launch, new system | All that apply, in parallel |
 
-Those that apply: `email-dark-mode-specialist` (there is own color), `email-accessibility-auditor` (new template),
+Those that apply: `email-family-reviewer` (the sender has other emails), `email-dark-mode-specialist` (there is own color), `email-accessibility-auditor` (new template),
 `email-data-qa` (variables), `email-localization-reviewer` (languages), `email-deliverability-auditor` (is going to be
 sent), `email-copywriter` (new copy).
 
@@ -22,6 +22,7 @@ fixing**: judging and correcting at the same time makes one defend what was done
 
 1. **Measure.**
    ```
+   node scripts/brand-check.mjs EMAIL-BRAND.md <emails of this sender>
    node scripts/email-lint.mjs email.html --type transactional
    node scripts/client-support.mjs --file email.html
    node scripts/email-size.mjs email.html
@@ -48,6 +49,7 @@ If after the second round there remains a blocker, it is a design problem, not o
 
 - What would I remove? What is missing: logo, support, networks, legal identity, air?
 - Can the idea be seen, or only read in my report?
+- Side by side with the other emails of **this** sender: one family? What breaks it? Is any one the same email again?
 - Side by side with my last emails for other senders: same skeleton, same ending, same sentences?
 - What will the reader remember tomorrow?
 - Would I be proud of receiving it?

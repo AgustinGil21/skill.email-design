@@ -1,7 +1,8 @@
 # Email design skill
 
 Senior email design and development for any AI agent (Claude Code, Codex, Cursor and others), any product and any
-language. It studies the project, says the news first, gives the email a look that belongs to its sender, builds it
+language. Before drawing it researches the brand, understands the reader, looks for references and asks; it writes down
+what makes that sender recognizable, so that all its emails look like one family. It says the news first, gives the email a look that belongs to its sender, builds it
 with tables and inline CSS so that it holds in Gmail, Apple Mail, classic Outlook, Outlook.com, Yahoo and Samsung,
 looks at the result in simulated clients, refines it with specialist agents, and says what nobody has checked yet.
 
@@ -15,17 +16,17 @@ skill.email-design/
 ├── skills/email-design/      The skill (the folder agents load)
 │   ├── SKILL.md              Entry point: rules, router by task, knowledge map
 │   ├── cards/                One page per mode: create, review, debug, code, copy
-│   ├── workflows/            start, create, directions, redesign, review, debug, refine, write, sequence, system,
+│   ├── workflows/            start, brand, create, directions, redesign, review, debug, refine, write, sequence, system,
 │   │                         reference, preflight
 │   ├── knowledge/            28 foundations, clients, patterns for 28 kinds of email, slop catalog, cases, sources
 │   ├── templates/
 │   │   ├── emails/           21 complete emails, HTML and plain text
 │   │   ├── components/       15 blocks, with why they are built that way and what they cost
-│   │   └── *.md              Brief, context, directions, review report, test matrix, sequence plan, system
+│   │   └── *.md              Brand sheet, brief, context, directions, review report, test matrix, sequence plan, system
 │   ├── scripts/              Dependency-free tools (Node ≥ 18) and their tests
 │   ├── WRITING-GUIDE.md      How the knowledge is written
 │   └── RESEARCH-GUIDE.md     How to research and keep it current
-├── agents/                   16 specialists for Claude Code; role instructions for the others
+├── agents/                   17 specialists for Claude Code; role instructions for the others
 ├── demos/                    Emails for real brands made with the skill, as design studies
 ├── evals/                    Scenarios, rubric, fixtures and generated cases
 ├── .claude-plugin/  .codex-plugin/  .agents/plugins/     Plugin manifests
@@ -79,6 +80,7 @@ For any work on emails, follow the skill at ~/skills/email-design/skills/email-d
 
 - "Look at the emails this project sends and tell me what you would fix first."
 - "Design the order confirmation. The brand is in `src/styles`."
+- "Do all our emails look like the same brand?"
 - "This newsletter looks broken in Outlook: here is the .eml."
 - "Give me three directions for the launch campaign, with subject lines."
 - "Plan the emails for failed payments."
@@ -87,6 +89,7 @@ For any work on emails, follow the skill at ~/skills/email-design/skills/email-d
 Tools, from `skills/email-design/`:
 
 ```bash
+node scripts/brand-check.mjs EMAIL-BRAND.md emails/
 node scripts/email-lint.mjs email.html --type transactional
 node scripts/simulate.mjs email.html --shots --out email-previews
 node scripts/client-support.mjs css-border-radius

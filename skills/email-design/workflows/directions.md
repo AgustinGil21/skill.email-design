@@ -2,6 +2,8 @@
 
 To choose a look before building everything. The person sees options that are really different, with a recommendation.
 
+> First the gate: `EMAIL-BRAND.md` without errors (`workflows/brand.md`). A direction without research is decoration.
+
 ## 1. Material
 
 - What is known: reader, moment, brand, limits. What cannot change.
@@ -14,7 +16,8 @@ To choose a look before building everything. The person sees options that are re
 Write six ideas in one sentence each; discard those that would serve any company, those that need something email
 cannot do, and those that resemble another. Two or three remain.
 
-They must differ in **what dominates and the structure**, not in color. At least one goes further than the person
+They must differ in **what dominates and the structure**, not in color. All of them respect "Constant" in the sheet: they
+are three emails of the same sender. Only a new identity, asked for by the person, changes the constants. At least one goes further than the person
 expects, and at least one is the calm one.
 
 ## 3. Draw

@@ -1,6 +1,8 @@
 # Workflow: create an email
 
-> Without context, first the evidence steps of `workflows/start.md`.
+> **Stop.** Is there a brand sheet (`EMAIL-BRAND.md`) and does `node scripts/brand-check.mjs EMAIL-BRAND.md` pass? If
+> not, `workflows/brand.md` comes first: research, reader, questions, references. Without context of the project, also
+> the evidence steps of `workflows/start.md`.
 
 ## 1. Frame
 
@@ -16,8 +18,9 @@ assumption and go on.
 
 ## 2. Ask
 
-You are a designer with a client. Before drawing, ask what changes the result and is not in the message, in the
-project or in the brand's emails. One round, two to four questions, options with their consequence, your
+You are a designer with a client. For a new sender, this is the round of `workflows/brand.md`, step 3: a single one for
+both, not two. For a known sender, only what this email adds. Ask what changes the result and is not in the message, in
+the project, in the sheet or in the brand's emails. One round, two to four questions, options with their consequence, your
 recommendation first. With a tool for questions, use it.
 
 | Open | Question | Options, as an example |
@@ -29,16 +32,19 @@ recommendation first. With a tool for questions, use it.
 | Voice | How do you speak to people? | Country, form of address, humor |
 | Limit | What must not change, or what do you dislike? | |
 
-- A request with everything decided needs no questions: do it.
-- "Surprise me", or nobody to answer: choose the option with character, say what you assumed.
-- A quick test ("let us see how it works"): make a complete piece with an idea, not a skeleton, and finish by asking
+- Everything decided, and a sender you know: do it. A new sender: confirm your reading and ask the two things with most
+  risk, in one short message.
+- "Surprise me": choose the look with character. Facts, reader and limits are still asked.
+- Nobody to answer: write the questions, what you assumed, and go on.
+- A quick test ("let us see how it works"): the same gate, in short. Then make a complete piece with an idea, not a skeleton, and finish by asking
   what they would change.
-- The answers go to `templates/brief.md`, and what they say wins over any pattern.
+- **Wait for the answers.** Sending questions and an email in the same message is not asking.
+- The answers go to the sheet and to `templates/brief.md`, and what they say wins over any pattern.
 
 ## 3. Pattern and references
 
-Read the pattern of its kind in `knowledge/patterns/`. For an unfamiliar kind or a new look, two or three references
-that disagree with each other, from `knowledge/cases/reference-index.md` or `workflows/reference.md`. Read the core list
+Read the pattern of its kind in `knowledge/patterns/`. References: those of the sheet if they are
+of this situation; if not, look for them (`workflows/reference.md`), and `knowledge/cases/reference-index.md`. Read the core list
 of `knowledge/slop/README.md` now.
 
 ## 4. Inbox
@@ -53,6 +59,8 @@ All the text, in the product's language, with believable content, and the table 
 
 ## 6. Idea, parts and composition
 
+- **Copy the constants of the sheet first**: logo, roles of color, type, button, voice, ending. Open the images of the
+  last three emails of this sender and keep them in front. The idea is new; the sender is the same.
 - With an existing system: use it and improve within it. With a brand but no system: its color, type, voice and
   objects are material for an idea of your own.
 - Without it, or a campaign: `workflows/directions.md`.
@@ -87,11 +95,18 @@ node scripts/simulate.mjs email.html --shots --out email-previews
 
 Open **every** image. Note what fails with location, before correcting. Also render with the minimum and maximum data.
 
+If the sender has other emails, put this one next to them, at the same size:
+
+```
+node scripts/brand-check.mjs EMAIL-BRAND.md <folder of the emails of this sender>
+```
+
 ## 10. Refine
 
 `workflows/refine.md`. Required, also when it already looks good.
 
 ## 11. Deliver
 
-According to the report of `cards/create.md`. Images, if they help. Ask what they would change, and offer the next
+Add the email to "Family" in the sheet, with its colors in `scenes` if it has its own. According to the report of
+`cards/create.md`. Images, if they help. Ask what they would change, and offer the next
 step: send a test, prepare the sending (`workflows/preflight.md`), do the next email of the family.

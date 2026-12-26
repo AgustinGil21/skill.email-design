@@ -17,6 +17,7 @@ import { VARIANTS, invert, simulate } from '../simulate.mjs';
 import { checkMessage, parseMessage } from '../eml-check.mjs';
 import { isEmailTemplate, scan } from '../email-scan.mjs';
 import { findSlop, loadLexicon } from '../slop.mjs';
+import { buttonsOf, checkEmail, checkSheet, readValues } from '../brand-check.mjs';
 import { checkFreshness, readStamp } from '../freshness.mjs';
 import { isHidden, parse, parseStyle, textOf, walk } from '../lib/html.mjs';
 
@@ -258,6 +259,51 @@ test('freshness: valid, malformed and expired stamps', () => {
   assert.equal(checkFreshness([['a.md', '> Verified: yesterday']], '2027-01-01')[0].rule, 'stamp-format');
 });
 
+test('brand sheet: a complete one opens the gate and the empty template does not', () => {
+  const sheet = read(FIXTURES, 'gym-family', 'EMAIL-BRAND.md');
+  const errors = (text) => checkSheet(text).filter((f) => f.level === 'error').map((f) => f.rule);
+  assert.deepEqual(checkSheet(sheet), []);
+  const template = new Set(errors(read(SKILL, 'templates', 'email-brand.md')));
+  for (const rule of ['cell-empty', 'section-thin', 'values']) assert.ok(template.has(rule), rule);
+  assert.ok(errors(sheet.replace(/^## Reader$/m, '## Audience')).includes('section-missing'));
+  assert.ok(errors(sheet.replace('| logo.png | High |', '| I remember it | High |')).includes('source-missing'));
+  assert.ok(errors(sheet.replace(/^\| How far with the tape.*\n/m, '')).includes('section-thin'));
+  assert.ok(errors(sheet.replace('"width": 560,', '"width": 560,,')).includes('values'));
+  const gap = checkSheet(sheet.replace('Name with a pebble', '[data: logo file] Name with a pebble'));
+  assert.deepEqual(gap.map((f) => [f.level, f.rule]), [['warning', 'gap']]);
+});
+
+test('brand sheet: evidence from a single source is not research', () => {
+  const sheet = read(FIXTURES, 'gym-family', 'EMAIL-BRAND.md');
+  const { start, end } = { start: sheet.indexOf('## Evidence'), end: sheet.indexOf('## Reader') };
+  const single = sheet.slice(start, end).replace(/^(\|[^|]+\|[^|]+\|)[^|]+(\| High \|)$/gm, '$1 `README.md` $2');
+  assert.ok(checkSheet(sheet.slice(0, start) + single + sheet.slice(end)).some((f) => f.rule === 'one-source'));
+});
+
+test('brand family: emails that follow the sheet pass, and each stray is named', () => {
+  const { values } = readValues(read(FIXTURES, 'gym-family', 'EMAIL-BRAND.md'));
+  const session = read(FIXTURES, 'gym-family', 'emails', 'first-session.html');
+  const found = (html, options, v = values) => checkEmail(html, v, options).map((f) => f.rule);
+  assert.deepEqual(found(session), []);
+  assert.deepEqual(found(read(FIXTURES, 'gym-family', 'emails', 'payment-received.html')), []);
+  assert.deepEqual(found(session.replaceAll('#22302a', '#22302b')), ['color-drift']);
+  assert.deepEqual(found(session.replaceAll('#e0b23a', '#ff00ff')), ['color-new']);
+  assert.deepEqual(found(session.replaceAll('#e0b23a', '#ff00ff'), { file: 'emails/first-session.html' }, { ...values, scenes: { 'first-session.html': ['#FF00FF'] } }), []);
+  assert.deepEqual(found(session.replace('font-family:Verdana', 'font-family:Georgia')), ['font']);
+  assert.deepEqual(found(session.replace('border-radius:0', 'border-radius:8px')), ['button']);
+  assert.deepEqual(found(session.replace('alt="Canto Rodado"', 'alt="Logo"')), ['logo']);
+  assert.deepEqual(found(session.replace('Calle de la Teja 14', 'Bilbao')), ['fixed-text']);
+  assert.deepEqual(found(session.replace('max-width:560px', 'max-width:640px')), ['width']);
+  assert.deepEqual(found(session.replace('font-size:32px', 'font-size:40px')), ['heading-size']);
+});
+
+test('brand family: a button is a block link with a background, its own or that of its cell', () => {
+  const buttons = (html) => buttonsOf([...walk(parse(html).root)]).map(({ background, radius, text }) => [background, radius, text]);
+  assert.deepEqual(buttons('<td bgcolor="#112233" style="border-radius:4px"><a style="display:block;padding:12px">Pay</a></td>'), [['#112233', 4, 'Pay']]);
+  assert.deepEqual(buttons('<td><a style="display:inline-block;background-color:#112233;border-radius:26px">Pay</a></td>'), [['#112233', 26, 'Pay']]);
+  assert.deepEqual(buttons('<td bgcolor="#112233"><a style="color:#ffffff">Terms</a></td>'), []);
+});
+
 test('command line: exit codes and usage', () => {
   const run = (...args) => {
     try {
@@ -271,5 +317,8 @@ test('command line: exit codes and usage', () => {
   assert.equal(run(script('email-lint.mjs'), join(FIXTURES, 'outlook-newsletter', 'newsletter.html')).code, 1);
   assert.equal(run(script('eml-check.mjs'), join(FIXTURES, 'campaign-eml', 'campaign.eml'), '--type', 'marketing').code, 1);
   assert.equal(run(script('eml-check.mjs')).code, 2);
+  assert.equal(run(script('brand-check.mjs')).code, 2);
+  assert.equal(run(script('brand-check.mjs'), join(FIXTURES, 'climbing-gym', 'EMAIL-BRAND.md')).code, 1);
+  assert.equal(run(script('brand-check.mjs'), join(FIXTURES, 'gym-family', 'EMAIL-BRAND.md'), join(FIXTURES, 'gym-family', 'emails')).code, 0);
   assert.match(run(script('contrast.mjs'), '#000000', '#ffffff').out, /21/);
 });

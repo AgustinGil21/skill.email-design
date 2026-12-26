@@ -78,7 +78,8 @@ A catalog only knows the habits of others. Yours appear when the emails are side
 4. Compare also the sentences: same formula of headline ("Name, your X is ready"), same question, same joke in two
    halves, same sample name and hour.
 
-It does not apply inside one brand, where repeating is a system, nor to what conventions ask for: subject with the
+It does not apply inside one brand, where repeating the constants is a system (`knowledge/22-brand-in-email.md`,
+"Coherence"), nor to what conventions ask for: subject with the
 code, visible unsubscribing, legal identity. What changes there is the form.
 
 ## Final pass
@@ -89,4 +90,5 @@ code, visible unsubscribing, legal identity. What changes there is the form.
 - [ ] Every sentence would be said to a person in front of me
 - [ ] Declining, leaving and complaining are as easy as accepting
 - [ ] Next to my last emails for other senders, the skeleton is different from top to bottom
+- [ ] Next to the other emails of this sender, it is the same family and another email
 - [ ] No hard ban
