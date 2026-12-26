@@ -1,13 +1,17 @@
 # Cases and references
 
-Two kinds of material. **References** are real products seen on Mobbin in December 2026: 137 annotated screens, out of
-362 returned by the searches. **Reasoned cases** are fictional and show how to decide; their figures are not evidence.
+Two kinds of material. **References** are real products seen on Mobbin in December 2026: 338 linked screens of 202
+products, out of more than 700 returned by the searches. **Reasoned cases** are fictional and show how to decide;
+their figures are not evidence.
 
 | File | What it has |
 | --- | --- |
 | [real-emails-in-real-inboxes](real-emails-in-real-inboxes.md) | Emails opened in clients, and lists |
 | [templates-and-editors](templates-and-editors.md) | What platforms offer by default |
 | [screens-around-the-email](screens-around-the-email.md) | Waiting, invitation, preferences, receipts, recaps |
+| [authentication-and-codes](authentication-and-codes.md) | Codes, magic links, resets, expired links, change of address |
+| [invoices-and-money](invoices-and-money.md) | Invoices, reminders, refunds, cancellations, statements |
+| [reports-notices-and-more](reports-notices-and-more.md) | Reports, notices, appointments, files, waiting lists, gifts, hiring, preferences |
 | [01-order-confirmation](01-order-confirmation.md) | Reassure first, prove later |
 | [02-failed-payment-series](02-failed-payment-series.md) | Six alarms reduced to three useful emails |
 | [03-broken-in-outlook](03-broken-in-outlook.md) | Diagnosing a break without having Outlook |
