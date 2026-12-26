@@ -14,7 +14,9 @@ found at once. That does not oblige the email to be bare.
 Six digits are enough with few attempts and a short life. If security depends on this, offer passkeys and leave the
 email for recovery.
 
-## Anatomy
+## What it has to say
+
+Content, not sections. Points 4 and 5 are often a few words, and can be on the object, in the chat or beside the code.
 
 1. Sender, small.
 2. One line: what the code is for ("To sign in to Larkfield").
@@ -33,6 +35,9 @@ Ask. Both are right:
 | --- | --- | --- |
 | **Bare** | Bank, tool that is used ten times a day | `templates/emails/verification-code.html` |
 | **An object that holds the code** | Brand with a world of its own: a coffee cup whose sleeve carries the code, a boarding pass, a coat-check ticket, a key tag | [26-art-direction](../26-art-direction.md), "An object made of slices" |
+
+A heading for "never share it" and another for "was it not you?" are the mold of this kind. Most of the time one
+sentence does both.
 
 In both, the code is live text, one second away, and above the fold on a phone.
 

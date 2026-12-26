@@ -59,7 +59,9 @@ All the text, in the product's language, with believable content, and the table 
   dominates.
 - Write six ideas and discard the first ones: they are everybody's. The idea has to be **seen**, not only explained in
   the report. If the drawing would be the same without it, it is not there.
-- Decide the parts around the content: `knowledge/27-the-complete-email.md`.
+- Decide the parts around the content, and where each one lives in the idea: `knowledge/27-the-complete-email.md`.
+- Write the skeleton in one line and compare it with your last emails for other senders (`knowledge/slop/README.md`,
+  "Your own patterns"). If it coincides, change it now, before building.
 - Draw the order in boxes, with a width of 375 px first.
 - Roles of color in light and dark; type with its fallback; steps of space. Values, before the code.
 

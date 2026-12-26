@@ -63,6 +63,8 @@ say what each option costs, and then make **theirs** excellent.
 6. **Real content.** What is missing goes as `[data: …]`, never invented. No Acme, no lorem ipsum.
 7. **An idea that belongs to this sender**, stated in one sentence and **visible in the drawing**, also in small
    service emails (`knowledge/26-art-direction.md`). A grey page with a white card and a centered logo is not an idea.
+   It reaches the last line, and it is not the mold of your previous email (`knowledge/slop/README.md`, "Your own
+   patterns").
 8. **One reason, one main action**, or none. **And a complete email**: real logo, support, networks if they have them,
    links, legal identity, and air (`knowledge/27-the-complete-email.md`).
 9. **No slop.** Core list in `knowledge/slop/README.md` before making, area files before finishing. Every item is

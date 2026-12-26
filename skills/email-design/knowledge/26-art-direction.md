@@ -77,7 +77,9 @@ Take the principle, never the drawing. The whole collection, with what works and
 2. Change the name of the company for a competitor's. Does it still hold? Then it is not specific.
 3. Remove the pictures. Is there still an idea?
 4. Put it next to three real emails from the sector. Is it the one you would remember, for a good reason?
-5. Look at it in Word's rendering. Is the idea still there, even if the finish is not?
+5. Cover the top half. Does the bottom still belong to this email, or could it close any other?
+6. Put it next to your last emails for other senders (`slop/README.md`, "Your own patterns").
+7. Look at it in Word's rendering. Is the idea still there, even if the finish is not?
 
 ## Restraint by moment
 

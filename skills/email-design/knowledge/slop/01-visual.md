@@ -24,3 +24,5 @@
 | Fake interface with "Acme" and "$12,345" | Mockup, not a product | Real capture with believable data, or words |
 | Progress bar "you are 80% there" without a real process | Gamified pressure | The step that is missing |
 | Networks, app badges and awards, all at once in the footer | Nobody decided | Ask; the networks they keep alive, small |
+| Dark band at the end with centered logo, round icons, links and grey text | The automatic ending, whatever comes before | The ending comes from the idea ([the-complete-email](../27-the-complete-email.md)) |
+| Colored field above, plain ground with two headings and paragraphs, dark band below | The mold of three blocks; only the first one was designed | Fewer sections; each thing where the idea has a place for it |

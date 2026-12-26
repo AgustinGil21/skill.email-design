@@ -1,9 +1,10 @@
 amazon
 
-Sofía, tu cuenta ya está abierta
-Lo demás también viene en cajas.
+Abriste tu primera caja
+Tu cuenta de Amazon ya está creada.
 
 Email: so•••@example.com
+Nombre: Sofía
 Alta: 26 de diciembre de 2026
 
 Para que la primera llegue bien
@@ -15,18 +16,11 @@ Para que la primera llegue bien
 3. Entrar sin contraseña. Con tu huella, tu cara o el PIN del teléfono.
    https://www.amazon.com/gp/css/homepage.html
 
-Cómo saber que somos nosotros
-Nunca te vamos a pedir la contraseña por teléfono, por mensaje ni por
-email. Si tenés dudas con un mensaje, no toques el enlace: entrá a Amazon
-desde la app.
-
-¿No la creaste vos?
-Alguien usó tu dirección de email, quizá por error. Avisanos y lo
-revisamos: https://www.amazon.com/gp/help/customer/contact-us
+¿No creaste esta cuenta? Devolvela:
+https://www.amazon.com/gp/help/customer/contact-us
 
 Condiciones: https://www.amazon.com/conditionsofuse
 Privacidad: https://www.amazon.com/privacy
 
-Este es un email de servicio: confirma que se creó una cuenta con esta
-dirección.
+Va una sola vez, al crear la cuenta.
 Amazon.com, Inc., P.O. Box 81226, Seattle, WA 98108-1226, Estados Unidos

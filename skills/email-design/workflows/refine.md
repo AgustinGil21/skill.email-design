@@ -48,6 +48,7 @@ If after the second round there remains a blocker, it is a design problem, not o
 
 - What would I remove? What is missing: logo, support, networks, legal identity, air?
 - Can the idea be seen, or only read in my report?
+- Side by side with my last emails for other senders: same skeleton, same ending, same sentences?
 - What will the reader remember tomorrow?
 - Would I be proud of receiving it?
 - What have I not seen?

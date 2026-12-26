@@ -46,6 +46,9 @@ Three or more of these and the email is not designed yet.
 20. Lines, boxes and tints around each paragraph because there was space.
 21. "It's not just X, it's Y"; three adjectives in a row; a dash in each sentence.
 22. A `noreply` sender that signs "with love, the team".
+23. **Your own mold**: the sections, order, axis and ending of the last email you made, with other colors and logo.
+24. A clever top and a generic bottom: the idea ends at the first fold and the rest is headings with paragraphs.
+25. The same warning said three times in different places.
 
 The list describes habits, not sins. What the person asks for, or what the brand really is, wins: do it well and say
 it in the report.
@@ -61,6 +64,22 @@ it in the report.
 
 A colored band across the full width, a quotation rule in long text and a timeline are not side stripes.
 
+## Your own patterns
+
+A catalog only knows the habits of others. Yours appear when the emails are side by side.
+
+1. Write the skeleton of this email in one line, without brand or colors: "colored field with object · heading and
+   paragraph · question and paragraph · dark band with logo, icons, links, address".
+2. Do the same with the last three you made for other senders: the ones in this conversation, `demos/`, the previews
+   of the project. Open the images, not the memory.
+3. **Two or more rows in common, in the same order: redesign those rows** from the idea of this email. Changing color,
+   type or alignment does not count.
+4. Compare also the sentences: same formula of headline ("Name, your X is ready"), same question, same joke in two
+   halves, same sample name and hour.
+
+It does not apply inside one brand, where repeating is a system, nor to what conventions ask for: subject with the
+code, visible unsubscribing, legal identity. What changes there is the form.
+
 ## Final pass
 
 - [ ] Logo covered: could it be from another company?
@@ -68,4 +87,5 @@ A colored band across the full width, a quotation rule in long text and a timeli
 - [ ] Every color, size and image was decided, and I can say why
 - [ ] Every sentence would be said to a person in front of me
 - [ ] Declining, leaving and complaining are as easy as accepting
+- [ ] Next to my last emails for other senders, the skeleton is different from top to bottom
 - [ ] No hard ban

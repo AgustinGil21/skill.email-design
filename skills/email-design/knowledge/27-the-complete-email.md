@@ -18,6 +18,29 @@ parts around the content are design too. Decide each one; do not forget it, and 
 
 Networks and links in a footer are not promotion. A banner, a discount or products in a service message are.
 
+## The parts are a list, not a layout
+
+The table says what has to be there. It does not say how many blocks, in what order or with what look. The mistake is
+to design the top and let the bottom fill itself: security heading and paragraph, "Didn't ask for this?" and
+paragraph, dark band with centered logo, round icons, links, service sentence, address. Each email is correct and all
+are the same email.
+
+**Carry the idea to the last line.** For each part, ask where it would live in this world:
+
+| Part | Places it can live |
+| --- | --- |
+| Logo | On the object, once. A second one in the footer needs a reason |
+| "It was not me" | A reply under the message, a line next to the account data, one sentence under the object, a return label |
+| Safety warning | A field of the object ("Share with: nobody"), an example, a sentence. If the email already says it, not again |
+| Networks | Marks, names in a sentence, a printed column |
+| Legal and links | On the same ground as the text, on the object, on the surface where it stands. A band of another color only if it means something |
+
+Three endings of the same parts, in `demos/` of the repository: the cup stands on a counter, and the counter is the
+footer; the chat ends in the chat, with plain text below; the box has everything printed on its side.
+
+A brand that sends many emails does want one ending in all of them: that is consistency, and it is decided once for
+that brand. Repeating it in another brand is habit.
+
 ## Real assets, never drawn from memory
 
 1. Files of the project or that the person gives.
@@ -48,4 +71,5 @@ If two sections can be confused when the screenshot is blurred, there is not eno
 
 ## Pieces
 
-`templates/components/footer-complete.html` has logo, networks, links, reason and legal identity.
+`templates/components/footer-complete.html` has logo, networks, links, reason and legal identity. It is a
+starting point for the code; its order and its centered axis are not a recommendation.

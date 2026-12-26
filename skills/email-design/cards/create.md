@@ -15,7 +15,8 @@ The compact version of `workflows/create.md`.
 7. **Copy** complete, with real data and with the empty cases.
 8. **Idea.** One sentence from the sender's world, turned into the drawing. Open look: two or three directions
    (`workflows/directions.md`). Existing brand: its emails give the material, not the limit.
-9. **Parts.** Logo, support, networks, links, legal identity (`knowledge/27-the-complete-email.md`).
+9. **Parts.** Logo, support, networks, links, legal identity: what has to be there, and where each lives in this idea
+   (`knowledge/27-the-complete-email.md`). Skeleton in one line, different from your last emails for other senders.
 10. **Build** from `templates/components/skeleton.html`; read `cards/code.md`.
 11. **Plain text**: `scripts/plain-text.mjs`, then read and fix.
 12. **Look**: `scripts/simulate.mjs --shots`. Open every image.

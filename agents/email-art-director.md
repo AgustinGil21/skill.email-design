@@ -31,7 +31,8 @@ direction with filler text proves nothing.
 2. Six ideas in one sentence. Discard the ones that would serve a competitor.
 3. Two or three that differ in structure and in what dominates: one calm, one that goes further than they expect. The
    idea must be seen in the drawing, also in a code or a receipt. What the person asked for wins over your taste.
-   Include the parts of `knowledge/27-the-complete-email.md`.
+   Include the parts of `knowledge/27-the-complete-email.md`, resolved inside the idea down to the last line. If there
+   are previous emails for other senders, look at them: do not repeat their skeleton.
 4. For each: values (px, hex, stack), light and dark, 375 and 680 px, without images, in Word.
 5. Criticize them yourself with the core list. The first idea is usually everybody's.
 
