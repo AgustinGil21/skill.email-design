@@ -32,6 +32,16 @@ does not beg.
 - Subject: "Shall we keep writing to you?".
 - Not "We miss you 💔", "Is it something we said?", "It's not you, it's us".
 
+## Seen in real emails
+
+- [Ruth's Chris](https://emaillove.com/email-inspiration-from-ruths-chris-steak-house-62): stay and leave, two buttons of the same size.
+- [Tradlands](https://emaillove.com/email-inspiration-from-tradlands-17): fewer emails, other topics or another channel, before the catalog.
+- [L'ovedbaby](https://emaillove.com/email-inspiration-from-lovedbaby-14): the way out in the second paragraph.
+- [Duolingo](https://emaillove.com/email-inspiration-from-duolingo-7) uses guilt with humor. It belongs to that mascot; in any other mouth it is a reproach.
+- To avoid: [Lane Bryant](https://emaillove.com/email-inspiration-from-lane-bryant-766), "we miss you" over an ordinary sale. Most of those seen do this.
+
+More in [emails-by-situation](../cases/emails-by-situation.md).
+
 ## Frequent mistakes
 
 - A series of five "last" emails.

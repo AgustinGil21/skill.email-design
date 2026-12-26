@@ -37,6 +37,19 @@ notice.
 
 Initial, update, resolved, later analysis. Same subject with the state at the front so they form a thread.
 
+## Seen in real notices
+
+- [Makedo](https://emaillove.com/email-inspiration-from-makedo-59) gives a timeline with hours and admits what its records cannot tell.
+- [Bunny.net](https://emaillove.com/email-inspiration-from-bunny-net-%f0%9f%90%b0-2) separates "we found no evidence" from "we cannot rule it out", and who must act
+  from who must not. Copy that distinction: the first alone sounds like the second does not exist.
+- [Halo](https://emaillove.com/email-inspiration-from-halo-100) puts in bold what was **not** taken.
+- [Breakdance](https://emaillove.com/email-inspiration-from-breakdance-team-4) had to send a third fix and said plainly that the first two were partial.
+- [Mixpanel](https://emaillove.com/email-inspiration-from-jen-taylor) does what to avoid: no date, and the facts on another page.
+- On a public page, [incident.io](https://mobbin.com/screens/b8214c34-ab42-423d-8ca5-3a5989e4ed37) keeps state, parts affected and updates with
+  their hour. The email can link it, but must be understood alone.
+
+More in [emails-by-situation](../cases/emails-by-situation.md).
+
 ## Frequent mistakes
 
 - To begin with how seriously you take security.

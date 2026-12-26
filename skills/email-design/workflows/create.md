@@ -38,7 +38,8 @@ recommendation first. With a tool for questions, use it.
 ## 3. Pattern and references
 
 Read the pattern of its kind in `knowledge/patterns/`. For an unfamiliar kind or a new look, two or three references
-from `knowledge/cases/` or `workflows/reference.md`. Read the core list of `knowledge/slop/README.md` now.
+that disagree with each other, from `knowledge/cases/reference-index.md` or `workflows/reference.md`. Read the core list
+of `knowledge/slop/README.md` now.
 
 ## 4. Inbox
 

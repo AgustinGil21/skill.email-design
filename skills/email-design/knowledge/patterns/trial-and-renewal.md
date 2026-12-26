@@ -31,6 +31,11 @@
 the dates. [Teachable](https://mobbin.com/screens/02878a6d-9494-49f4-9450-264b7a6acf2a) notifies 30 days before a
 yearly charge and says that nothing has to be done.
 
+n8n says what will happen day by day [before](https://emaillove.com/email-inspiration-from-n8n-io-5), [on the day](https://emaillove.com/email-inspiration-from-n8n-io-6) and [after](https://emaillove.com/email-inspiration-from-n8n-io-7), and accepts
+that the product may not be for them. [MailerLite](https://emaillove.com/email-inspiration-from-mailerlite-7) separates what goes from what stays, but
+[four days before](https://emaillove.com/email-inspiration-from-mailerlite-6) hides in small text that the account goes on for free: the best news of the email.
+[Paperform](https://emaillove.com/email-inspiration-from-paperform-4) says "a couple of days", without a date or a price.
+
 ## States
 
 Trial without a card; with a card; extended; annual with a price increase; discount that ends ("From €48 to €96");

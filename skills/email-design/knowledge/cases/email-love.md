@@ -6,6 +6,9 @@ Real emails from the library of [Email Love](https://emaillove.com/inspiration),
 2026-12-26. They are models of a **decision**, not of a look. What works in one brand was not measured by anybody
 here.
 
+More than 200 others: [emails-by-situation](emails-by-situation.md) and [emails-by-campaign](emails-by-campaign.md). By
+sector or visual idea: [reference-index](reference-index.md).
+
 ## Searching it with the connector
 
 If tools called `search_emails` and `fetch_email` are available:
@@ -14,12 +17,16 @@ If tools called `search_emails` and `fetch_email` are available:
 - **Better by category**: `transactional`, `onboarding`, `welcome`, `event`, `survey`, `newsletter`, `interactive`,
   `back-in-stock`, `yearly-review`, `referral`, `loyalty`, `product-launch`, `saas`, `dark-mode-optimized`. Not every
   page of the website is a category here (`abandoned-cart` is not).
+- **Words that worked**: `statement`, `refer`, `price increase`, `we miss you`, `trial`, `privacy policy`, `sorry`,
+  `outage`, `exhibition`. **That did not**: `payment failed`, `scheduled maintenance`, `refund`, `receipt`, `verify
+  email`: they return sales or nothing.
+- **By brand** (`brand`) it finds what the subject does not say, such as codes and links to sign in.
 - `get_journey` gives the emails of one brand by stage: the best way to see **a system** instead of an isolated piece.
   Ask for `list_journeys` first.
 - `preview_url` is the whole capture. Look at it: the comment of the editors praises almost everything.
 - `get_email_html` gives the code, 30 to 100 KB. Only when the question is how it is built; it spends a monthly quota.
 - Its `builder_*` tools create and send things in the person's account. This skill does not need them.
-- It leans towards shops. A search about refunds returns sales.
+- It leans towards shops and towards English.
 
 Without the connector: [the public gallery](https://emaillove.com/inspiration), by hand. How to discard generated
 images: [emails-in-public-galleries](emails-in-public-galleries.md).
@@ -132,14 +139,13 @@ Not looked at: open them before citing one.
 | Kind or trait | Page | Idea |
 | --- | --- | --- |
 | Transactional | [Gallery](https://emaillove.com/inspiration/transactional) | Open with the one fact the reader wants, and add a single touch of the brand |
-| Shipping | [Etsy](https://emaillove.com/etsy-shipping-notifications-email-design), [Hims](https://emaillove.com/hims-shipping-email), [DoorDash](https://emaillove.com/doordash-order-email-design) | Tracking first; humor in the photograph and not in the data; a bar with the step reached |
-| Receipt | [Creative Market](https://emaillove.com/receipt-for-your-creative-market-purchase) | Similar products under the receipt: check the law before adding them (`knowledge/17-law-and-consent.md`) |
+| Shipping | [Hims](https://emaillove.com/hims-shipping-email), [DoorDash](https://emaillove.com/doordash-order-email-design) | Tracking first; humor in the photograph and not in the data; a bar with the step reached |
 | Welcome | [Gallery](https://emaillove.com/inspiration/welcome), [Navan](https://emaillove.com/the-navan-team-email-design), [Tubi](https://emaillove.com/tubi-email-design) | Say what will arrive; steps in order; show the catalog moving instead of describing it |
 | Onboarding | [Gallery](https://emaillove.com/inspiration/onboarding) | One action per email, with a picture of that action |
 | Product update | [Calendly](https://emaillove.com/product-updates-calendly-email-design), [ClickUp](https://emaillove.com/clickup-email-design-3), [SaaS gallery](https://emaillove.com/inspiration/saas) | Section headings that can be read alone; short recordings of the feature; do not write for every small release |
 | Launch | [Gallery](https://emaillove.com/inspiration/product-launch), [OUAI](https://emaillove.com/email-inspiration-from-ouai-127) | One product, one picture, one button |
 | Newsletter | [Gallery](https://emaillove.com/inspiration/newsletter), [Bethesda](https://emaillove.com/email-inspiration-from-bethesda-33), [SFMOMA](https://emaillove.com/email-inspiration-from-sfmoma-9), [GQ Recommends](https://emaillove.com/email-inspiration-from-gq-recommends-45) | A fixed structure with one story in front; frames of black line that organize the products |
-| Event | [Gallery](https://emaillove.com/inspiration/event), [Notion](https://emaillove.com/notion-team-email-design), [Webflow](https://emaillove.com/webflow-conf-email-design), [Lucid](https://emaillove.com/lucid-email-design-4) | What, why, when and where at the top; the agenda with hours; add to any calendar |
+| Event | [Gallery](https://emaillove.com/inspiration/event), [Webflow](https://emaillove.com/webflow-conf-email-design), [Lucid](https://emaillove.com/lucid-email-design-4) | What, why, when and where at the top; the agenda with hours; add to any calendar |
 | Abandoned cart | [CALPAK](https://emaillove.com/calpak-email-design), [Mint Velvet](https://emaillove.com/email-inspiration-from-mint-velvet-2), [Max Mara](https://emaillove.com/email-inspiration-from-max-mara-4) | Help to decide instead of insisting; one filled button and one outlined |
 | Winning back | [eBay](https://emaillove.com/email-inspiration-from-ebay-19), [Reebok](https://emaillove.com/reebok-email-design) | Asking what went wrong is worth more than another offer |
 | Referral | [Gallery](https://emaillove.com/inspiration/referral), [WeWork](https://emaillove.com/wework-email-design), [Huel](https://emaillove.com/huel-email-design-20) | What each of the two gets, in one line; sharing with one tap |

@@ -30,6 +30,9 @@ told and lets them undo. [Hulu](https://mobbin.com/screens/afc76838-247f-48d9-b4
 date, and [Spotify](https://mobbin.com/screens/2d3ae858-7071-4b6c-b244-f7218754e321) writes `12/19/24`, which half the
 world reads badly.
 
+Basecamp warns of a closure in three emails with the same structure: [30 days before](https://emaillove.com/email-inspiration-from-basecamp), with its four ways
+out; [7 days before](https://emaillove.com/email-inspiration-from-basecamp-2); and [done](https://emaillove.com/email-inspiration-from-basecamp-3), with 30 more days to recover it.
+
 ## States
 
 Cancelled by failed payment (link to solve); by a request to delete data (legal term); a team that closes with several

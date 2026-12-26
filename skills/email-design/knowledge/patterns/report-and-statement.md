@@ -84,6 +84,9 @@ complete report. The first is honest; the second should not be sent.
 - Different from what the product shows, because it was calculated at another hour.
 - No sign of who scheduled it, so people mark it as spam.
 
+Statements seen: Kraken [names the month](https://emaillove.com/email-inspiration-from-kraken-16) in one and [not in the other](https://emaillove.com/email-inspiration-from-kraken-17). The month and the account
+cost nothing in privacy and tell which one it is.
+
 ## How to know
 
 Clicks towards the detail, people who leave it, decisions that mention it, and what happens if it stops one month.

@@ -160,7 +160,8 @@ If a task mixes modes, follow the workflows in order. If the interface around th
 | What to avoid | `knowledge/slop/README.md` |
 | Each client; symptom to cause | `knowledge/clients/README.md` · `knowledge/clients/bugs.md` |
 | Twenty-eight kinds of email | `knowledge/patterns/README.md` |
-| Real references and reasoned cases | `knowledge/cases/README.md` |
+| Real references: by situation, sector, visual idea | `knowledge/cases/reference-index.md` |
+| Reasoned cases, and what each file has | `knowledge/cases/README.md` |
 | What was read and what was not | `knowledge/sources.md` |
 
 ## 4. Included tools (`scripts/`, Node ≥ 18, no dependencies)

@@ -32,6 +32,21 @@
 - [Resend's sample](https://mobbin.com/screens/be970124-2aea-4c5e-aa8f-b280a44c3482) is vague about what changes, but
   says clearly that no action is needed.
 
+## Seen in real emails
+
+- Privacy: [Lorex](https://emaillove.com/email-inspiration-from-lorex-7) lists six changes with what each one means and which is off by default.
+  [Dropbox](https://emaillove.com/email-inspiration-from-dropbox-13) goes document by document and links the previous version. [Airbnb](https://emaillove.com/email-inspiration-from-airbnb-11) has the
+  date and the consequence, and does not say what changes.
+- Price: [Pique](https://emaillove.com/email-inspiration-from-pique-life-289) puts both amounts and the date in one sentence, then the reason.
+  [GoFast Campers](https://emaillove.com/email-inspiration-from-gofastcampers-47) uses a table: today, from January. [Chuffed Gifts](https://emaillove.com/email-inspiration-from-chuffed-gifts-27) gives
+  the hour of the limit and never the new price.
+- A loyalty program: Starbucks sends [the explanation](https://emaillove.com/email-inspiration-from-starbucks-27) and [the legal notice](https://emaillove.com/email-inspiration-from-starbucks-29) apart.
+  Good, if both say also what gets worse.
+- Before asking for consent on screen, [TikTok](https://mobbin.com/screens/436956d8-06e3-44f2-8085-4251e43236e0) says what and from when;
+  [Rover](https://mobbin.com/screens/6a686c8d-2b08-4be2-bea7-795acdedc7f8) only asks to agree.
+
+More in [emails-by-situation](../cases/emails-by-situation.md).
+
 ## Feature that closes
 
 Last day, what happens with the data, how to export (and until when), the real alternative, also if it is of another

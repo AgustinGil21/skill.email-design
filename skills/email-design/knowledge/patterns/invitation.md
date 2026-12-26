@@ -55,6 +55,10 @@ product ([User Interviews](https://mobbin.com/screens/c4bd4a59-0d4e-4447-a526-97
   never the exact address of Marta.
 - Not "You've been invited to collaborate!".
 
+For events: [Notion](https://emaillove.com/notion-team-email-design) (hour, session, who speaks, and how to follow it from
+home), [Stripe](https://emaillove.com/email-inspiration-from-stripe-9) (date and place as in a program), [University of
+Michigan](https://emaillove.com/email-inspiration-from-umsi-master-of-applied-data-science) (one hour before, with the link written out).
+
 ## Frequent mistakes
 
 - Without the inviter's address: with common names, nobody knows who it is.

@@ -63,6 +63,13 @@ their hour.
 - Repeating the complete order with prices: it may be a gift, and somebody may be looking.
 - Date without weekday.
 
+## Seen in real emails
+
+[REI, late](https://emaillove.com/email-inspiration-from-rei-co-op-5): new date in a box, carrier named, only the affected item. [Nike](https://emaillove.com/email-inspiration-from-nike-37): what has left first,
+what remains apart. [Athletic Brewing](https://emaillove.com/athletic-brewing-delivery-notification-email-design): what to do
+if it says delivered and it is not there. [Crate & Barrel](https://emaillove.com/crate-barrel-email-designs) shows a bar that
+contradicts its text: both must read the same data. More in [emails-by-situation](../cases/emails-by-situation.md).
+
 ## How to know
 
 Tickets about delivery, failed attempts, difference between promised and real date.

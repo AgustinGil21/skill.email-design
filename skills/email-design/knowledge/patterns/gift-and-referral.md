@@ -53,6 +53,12 @@ notice on delivery. Do not tell them whether it was opened.
 Wrong address, sent twice, returned, used in part, about to expire (one reminder), scheduled and then cancelled, death
 of one of the two: a person has to be able to stop it.
 
+## Seen in real emails
+
+[Handmade Heifer](https://emaillove.com/email-inspiration-from-the-handmade-heifer-42) tells that it worked and what the payment depends on.
+[Pimsleur](https://emaillove.com/email-inspiration-from-pimsleur-13) has three clear steps and two notes that nobody would finish: if the conditions are longer than the
+offer, the offer is not simple. More in [emails-by-campaign](../cases/emails-by-campaign.md).
+
 ## Frequent mistakes
 
 - The code only in an image.

@@ -59,6 +59,17 @@ By topic and frequency, in clear words ([The New York
 Times](https://mobbin.com/screens/05a443fb-e46a-49e4-9a6f-9465d77aecfc) says for each one what it is about and how
 often).
 
+## Seen in real newsletters
+
+- The news complete in one paragraph, the click optional: [Quartz](https://emaillove.com/email-inspiration-from-quartz-news-140).
+- Label, headline, one sentence, also from others: [Hotel Dive](https://emaillove.com/email-inspiration-from-hotel-dive-338).
+- Index at the top: [British Museum](https://emaillove.com/email-inspiration-from-british-museum-friends-9). Labels that help to decide: [The
+  Met](https://emaillove.com/email-inspiration-from-the-metropolitan-museum-of-art-41).
+- A craft of its own: [Turo](https://emaillove.com/email-inspiration-from-turo-7), [Loisa](https://emaillove.com/email-inspiration-from-loisa-141), [Hagerty](https://emaillove.com/email-inspiration-from-hagerty-news-34).
+- Changing to weekly, next to unsubscribing: [Product Hunt](https://emaillove.com/email-inspiration-from-product-hunt-daily-84).
+
+More in [emails-by-campaign](../cases/emails-by-campaign.md).
+
 ## How to know
 
 Clicks per person over three months, replies, net growth, complaints. Ask once a year.

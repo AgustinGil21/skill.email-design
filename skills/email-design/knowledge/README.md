@@ -41,7 +41,8 @@ Open only what a decision needs. `SKILL.md` and the workflows say when.
 - [slop](slop/README.md): catalog of what to avoid. Mandatory.
 - [clients](clients/README.md): what each client does, and [from symptom to cause](clients/bugs.md).
 - [patterns](patterns/README.md): twenty-eight kinds of email.
-- [cases](cases/README.md): real references and reasoned cases.
+- [cases](cases/README.md): real references and reasoned cases; find one in the
+  [reference index](cases/reference-index.md).
 - [sources](sources.md): what was read, what was not.
 
 Files with a line `Verified … Review by …` expire. `node scripts/freshness.mjs` lists the late ones.

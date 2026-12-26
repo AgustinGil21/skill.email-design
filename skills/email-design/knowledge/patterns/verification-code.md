@@ -92,6 +92,9 @@ count, spam hint, another way ([Amazon](https://mobbin.com/screens/3e17a161-92e5
 **exact subject** to look for, as [Customer.io](https://mobbin.com/screens/b02d60c4-1f83-4422-ae5c-cf56136893a3) does,
 helps more than "check your spam". More in [authentication-and-codes](../cases/authentication-and-codes.md).
 
+Emails seen: [IKEA](https://emaillove.com/email-inspiration-from-ikea) (the code is seen first), [Apple](https://emaillove.com/email-inspiration-from-apple) (why it arrives and what happens if you ignore it),
+[Amazon](https://emaillove.com/email-inspiration-from-amazon-2) (what it will never ask for), [Claude](https://emaillove.com/email-inspiration-from-anthropic-3) (a link; it does not say how long it lasts).
+
 ## How to know
 
 Time from request to code entered (median and worst 5%), requests for a second code, tickets "it does not arrive".

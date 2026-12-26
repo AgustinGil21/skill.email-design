@@ -15,7 +15,8 @@ To learn how others solve it, without copying.
 3. **Mobbin**, if there is a tool connected: search by kind ("order confirmation email", "email in inbox", "email
    template editor") and by moment. Try several phrases and both platforms, web and phone. It has more screens than
    emails: distinguish received email, preview in an editor and screen of the app.
-4. This skill's own collection: `knowledge/cases/README.md`.
+4. This skill's own collection, by situation, sector and visual idea: `knowledge/cases/reference-index.md`. Look here
+   first when there is no connector.
 5. Pinterest: boards kept by people in the trade, not the search, which returns templates and generated pictures.
    Apply the filter in `knowledge/cases/emails-in-public-galleries.md` before keeping one.
 6. Images in articles: without date or context, with caution.

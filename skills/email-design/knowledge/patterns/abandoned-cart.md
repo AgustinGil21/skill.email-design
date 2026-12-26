@@ -31,6 +31,10 @@ it is kept.
 shows what to avoid. [Teachable's](https://mobbin.com/screens/8d7b07ec-89c6-4c16-933f-427366a58359) is a starting
 point: it still lacks the answer to the doubt.
 
+Better ones: [Feetures](https://emaillove.com/email-inspiration-from-feetures-521) shows quantity and total of each item; [melin](https://emaillove.com/email-inspiration-from-melin-167) answers the doubt
+about size; [Tecovas](https://emaillove.com/email-inspiration-from-tecovas-5) asks why, at the same level as returning. Worse: [DIFF](https://emaillove.com/email-inspiration-from-diff-eyewear-1143), without
+prices and with the whole shop below; [Casper](https://emaillove.com/email-inspiration-from-casper-350), which calls "favorites" what was only visited.
+
 ## Data
 
 Out of stock; new price (say it); intimate or gift products (do not name them in subject or preheader); ten items;

@@ -48,6 +48,12 @@ about. [Mailchimp](https://mobbin.com/screens/9ae5873a-e38a-43b5-ab28-2415cdb015
 - Hiding the removal of something in the last paragraph.
 - Nothing for whoever cannot use it, except upgrading.
 
+## Seen in real emails
+
+[ClickUp](https://emaillove.com/email-inspiration-from-clickup-team-62) is understood by its headings alone. [Make](https://emaillove.com/email-inspiration-from-make-11) gives size to the launch and rows to
+the rest. [Programa](https://emaillove.com/email-inspiration-from-programa-107) says what happens if you touch nothing. [Figma](https://emaillove.com/email-inspiration-from-figma-17) changes the world of each
+edition and keeps the structure. More in [emails-by-campaign](../cases/emails-by-campaign.md).
+
 ## It is marketing
 
 In most countries: consent, way out and headers. A mandatory service change is not, but then without promotion

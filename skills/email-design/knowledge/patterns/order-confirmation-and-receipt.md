@@ -63,6 +63,10 @@ gives one hour for the address. If it cannot be changed, why
 - Survey in the receipt before arrival ([Setel](https://mobbin.com/screens/04020309-c2eb-4e19-ad07-2bd1458f2883) puts
   it at the end of the purchase, where the experience has ended).
 
+Orders seen: [Madewell](https://emaillove.com/madewell-email-design) answers how to change it before the summary;
+[Hims](https://emaillove.com/hims-transactional-email-design) says when the next charge will be, but in tiny grey;
+[Everlane](https://emaillove.com/everlane-email-design) orders it with lines. More in [emails-by-situation](../cases/emails-by-situation.md).
+
 ## How to know
 
 "Where is my order?" tickets, changes made in time, returns by misunderstanding, invoices requested by hand.

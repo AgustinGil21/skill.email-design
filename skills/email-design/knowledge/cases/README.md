@@ -1,7 +1,9 @@
 # Cases and references
 
 Two kinds of material. **References** are real products seen on Mobbin in December 2026: 338 linked screens of 202
-products, out of more than 700 returned by the searches, plus emails collected by public galleries. **Reasoned cases**
+products, out of more than 700 returned by the searches, and some 270 received emails looked at one by one in Email
+Love, plus others from public galleries. **Start at [reference-index](reference-index.md)**: by situation, sector and
+visual idea. **Reasoned cases**
 are fictional and show how to decide; their figures are not evidence.
 
 | File | What it has |
@@ -13,6 +15,9 @@ are fictional and show how to decide; their figures are not evidence.
 | [invoices-and-money](invoices-and-money.md) | Invoices, reminders, refunds, cancellations, statements |
 | [reports-notices-and-more](reports-notices-and-more.md) | Reports, notices, appointments, files, waiting lists, gifts, hiring, preferences |
 | [emails-in-public-galleries](emails-in-public-galleries.md) | Sent emails in Really Good Emails and Pinterest boards; how to leave out generated ones |
+| [reference-index](reference-index.md) | Where to find each one; how to use them without repeating them; what is not looked at yet |
+| [emails-by-situation](emails-by-situation.md) | 103 service emails: incidents, orders, terms, prices, apologies, trials, carts, codes |
+| [emails-by-campaign](emails-by-campaign.md) | 115 more: welcomes, launches, events, newsletters, recaps, causes, games, other languages |
 | [email-love](email-love.md) | Some 50 emails seen in Email Love: what to learn from each and what not to take; how to search its connector |
 | [01-order-confirmation](01-order-confirmation.md) | Reassure first, prove later |
 | [02-failed-payment-series](02-failed-payment-series.md) | Six alarms reduced to three useful emails |
