@@ -19,6 +19,7 @@ a note on why it is built that way and what it costs. They share the class names
 | `notice.html` | One condition the reader must know | No stripe on one side |
 | `code.html` | One-time codes | No separators in the source |
 | `divider.html` | A hairline | Space first; a line only when space is not enough |
-| `footer.html` | Reason, way out, sender | Transactional variant in the note |
+| `footer.html` | Reason, way out, sender: the short ending | Transactional variant in the note |
+| `footer-complete.html` | Logo, networks, links, reason, legal identity | Real files and addresses, opened one by one |
 
 The comments at the top of each file are for you: remove them when you paste, because they travel with the message.

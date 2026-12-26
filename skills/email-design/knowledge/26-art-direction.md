@@ -42,6 +42,22 @@ They are points of departure to look for differences, not styles to apply.
 Two directions are different if they change the structure and what dominates. Same layout with other colors is one
 direction. Use `templates/directions.md`.
 
+## An object made of slices
+
+An object can hold live text: a cup, a ticket, a jar, a box, a door.
+
+1. Image on top, **live cell** in the middle, image below. The data goes in the cell, with its real background color.
+2. Each image is **transparent** where it touches a color of the email. When a client inverts the cell, no seam shows.
+   Curved edge: a thin image with only the shape of the neighbor, over the color of the cell.
+3. All to the same width, in a table with `max-width`; images fluid, with `display:block` and `font-size:0` in their
+   cells. Look at 320, 375 and 680 px for hairlines between slices.
+4. Labels of the real object carry the data: the boxes that a barista ticks can say name, hour and "share with:
+   nobody".
+5. With images off, the cell alone must still work. The logo inside the object needs its alt.
+6. Handwriting with a system stack that ends in `cursive`: it changes with the system, so only for short values.
+
+Draw it for that brand. Do not repeat the same object in another one.
+
 ## References, and what to take
 
 - [Nike Run Club](https://mobbin.com/screens/b689bdd6-045d-4e4d-8785-ef053793b835) (an app screen): one giant figure
@@ -65,6 +81,6 @@ Take the principle, never the drawing. The whole collection, with what works and
 
 ## Restraint by moment
 
-A code, a security alert or a failed payment have little room for expression: character there is precision, order and
-a good sentence. Save the volume for the welcome, the event, the launch. A quiet receipt and a loud launch can belong
-to the same brand.
+Bad news, security and money that failed ask for calm: there, character is precision and a good sentence. A code, a
+receipt or a shipping notice are not bad news: they are the emails people open most, and they admit an idea if the
+fact is still found first. How far to go is a question for the person, not a rule.

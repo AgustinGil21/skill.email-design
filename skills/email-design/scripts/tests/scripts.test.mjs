@@ -12,6 +12,7 @@ import { lint } from '../email-lint.mjs';
 import { weigh } from '../email-size.mjs';
 import { DATA, featuresUsed, find, report, support } from '../client-support.mjs';
 import { toPlainText } from '../plain-text.mjs';
+import { localImages } from '../lib/local-images.mjs';
 import { VARIANTS, invert, simulate } from '../simulate.mjs';
 import { checkMessage, parseMessage } from '../eml-check.mjs';
 import { isEmailTemplate, scan } from '../email-scan.mjs';
@@ -100,6 +101,17 @@ test('lint: inline traps', () => {
     ['<!--[if mso]><table><tr><td><![endif]-->', 'ghost-table'],
   ];
   for (const [html, rule] of cases) assert.ok(fragment(html).has(rule), `${rule}: ${html}`);
+});
+
+test('lint: a handwritten stack may end in cursive', () => {
+  assert.ok(!fragment(`<p style="font-family:'Bradley Hand',cursive">a</p>`).has('font-stack'));
+});
+
+test('previews find the images next to the email, and leave the rest alone', () => {
+  assert.match(localImages('<img alt="" src="img/a.png">', '/mail'), /src="file:\/\/\/(?:[A-Z]:\/)?mail\/img\/a\.png"/);
+  for (const src of ['https://a.example/b.png', 'cid:logo', 'data:image/png;base64,x', '{{logo}}', 'about:blank#blocked']) {
+    assert.equal(localImages(`<img src="${src}">`, '/mail'), `<img src="${src}">`);
+  }
 });
 
 test('lint: a data table keeps its semantics', () => {

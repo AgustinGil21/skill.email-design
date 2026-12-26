@@ -23,4 +23,4 @@
 | Confetti on a receipt | Celebrates that they paid | When it arrives |
 | Fake interface with "Acme" and "$12,345" | Mockup, not a product | Real capture with believable data, or words |
 | Progress bar "you are 80% there" without a real process | Gamified pressure | The step that is missing |
-| Social icons, app badges, awards, all in the footer | Nobody decided | What this reader could use now |
+| Networks, app badges and awards, all at once in the footer | Nobody decided | Ask; the networks they keep alive, small |

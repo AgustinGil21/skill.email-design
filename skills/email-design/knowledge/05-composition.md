@@ -8,9 +8,9 @@ On a phone, the client's own header takes a third of the screen. Below it, 350 t
 contain, in this order: who (small), the news (large), and either the action or the fact that makes an action
 unnecessary. A decorative picture there pushes the news out.
 
-A logo is a signature, not a title. The client already shows the sender's name and picture; 24 to 32 px high is
-enough. In [a Webflow order email](https://mobbin.com/screens/23187e9f-0f44-4f2c-9908-f73e1fa1dfff) the logo is larger
-than the message.
+A logo is a signature, not a title, unless it is part of the idea. The client already shows the sender's name and
+picture; 24 to 32 px high is enough. In [a Webflow order
+email](https://mobbin.com/screens/23187e9f-0f44-4f2c-9908-f73e1fa1dfff) the logo is larger than the message.
 
 ## One thing dominates
 

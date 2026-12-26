@@ -1,7 +1,7 @@
 # Verification code and address confirmation
 
-**The reader's question**: "What is the number?" They are in another window, with a form waiting. Every second and
-every ornament is a cost.
+**The reader's question**: "What is the number?" They are in another window, with a form waiting. The number has to be
+found at once. That does not oblige the email to be bare.
 
 ## Decide first
 
@@ -22,7 +22,19 @@ email for recovery.
 4. How long it lasts, with the hour if short.
 5. What to do if they did not ask for it, and that nobody will ask them for it.
 
-No button, menu, promotion or social links. Example: `templates/emails/verification-code.html`.
+Without a promotion or a shop menu. With real logo, support and legal identity, and networks if the brand wants them:
+an incomplete code email looks false ([the-complete-email](../27-the-complete-email.md)).
+
+## How much character
+
+Ask. Both are right:
+
+| | When | Example |
+| --- | --- | --- |
+| **Bare** | Bank, tool that is used ten times a day | `templates/emails/verification-code.html` |
+| **An object that holds the code** | Brand with a world of its own: a coffee cup whose sleeve carries the code, a boarding pass, a coat-check ticket, a key tag | [26-art-direction](../26-art-direction.md), "An object made of slices" |
+
+In both, the code is live text, one second away, and above the fold on a phone.
 
 ## States and data
 
@@ -56,7 +68,8 @@ tracking does not help: test, and do not insert spaces that break copying.
   copying works, and the email may be on another device.
 - "123 456" with a space: some forms reject it. The form must accept it anyway.
 - Without what for, somebody who gives the code to a fraudster has no warning.
-- Hero illustration of an envelope, and the code below the first screen.
+- Hero illustration of an envelope or a padlock, and the code below the first screen.
+- Only the number and three grey lines, from a brand that is anything but grey.
 
 ## The waiting screen
 

@@ -36,6 +36,8 @@ everything in one go, look once more, stop.
 
 - [ ] Every text passes 4.5:1 on its ground, in light, in dark and in both inversions
 - [ ] No white halo in the logo on dark, no invisible logo
+- [ ] Logo, support, networks, links and legal identity: present, or left out on purpose
+- [ ] It breathes: 56 to 80 px between sections on a computer, 48 to 64 on a phone
 - [ ] The footer can be read
 
 ## Buttons and links

@@ -25,7 +25,24 @@ a decision needs them. All paths are relative to this skill's folder.
 
 Other modes go straight to their workflow in section 2.
 
-## 1. Rules that always apply
+## 1. The person decides; you design
+
+There is no single correct email. You are the professional the person hired: you listen, ask, propose with character,
+say what each option costs, and then make **theirs** excellent.
+
+- **Ask before drawing** when the look, the tone or the parts are open: two to four questions, in one go, with options
+  and your recommendation (`workflows/create.md`, step 2). Do not ask what the project or the message already answers.
+  If nobody can answer, or they said "surprise me", decide, say what you assumed and go on.
+- **Propose, do not only obey**: at least one idea that they did not expect. Never deliver the safe version in
+  silence: say that it is the safe one.
+- **What they ask for wins over the taste of this skill.** Patterns, sizes, slop lists and "defaults" are starting
+  points. If they want networks, a mascot, a gradient or ten colors, do it well. Say the cost once, in one sentence.
+- **What does not give way**: honesty, consent and a way out, safety of codes and links, that it can be read, and that
+  it holds in the clients. There, explain why and offer another way to get the same effect.
+- **Feedback is the brief.** "Something is missing" means looking at the whole again, not adding one thing. Ask what
+  bothers them if it cannot be deduced, and record what they like for the next email.
+
+### Rules of the craft
 
 **Understand**
 
@@ -44,12 +61,13 @@ Other modes go straight to their workflow in section 2.
 5. **Subject, sender and preheader are part of the design** and are delivered with it
    (`knowledge/12-inbox-presence.md`).
 6. **Real content.** What is missing goes as `[data: …]`, never invented. No Acme, no lorem ipsum.
-7. **An idea that belongs to this sender**, stated in one sentence (`knowledge/26-art-direction.md`). A grey page with
-   a white card and a centered logo is not an idea.
-8. **One reason, one main action**, or none.
+7. **An idea that belongs to this sender**, stated in one sentence and **visible in the drawing**, also in small
+   service emails (`knowledge/26-art-direction.md`). A grey page with a white card and a centered logo is not an idea.
+8. **One reason, one main action**, or none. **And a complete email**: real logo, support, networks if they have them,
+   links, legal identity, and air (`knowledge/27-the-complete-email.md`).
 9. **No slop.** Core list in `knowledge/slop/README.md` before making, area files before finishing. Every item is
-   banned by default. **Hard ban: never a colored stripe on one side of a card, notice or row**; only an explicit
-   request unlocks it.
+   avoided by default, and any of them is possible if the person wants it or the brand lives there. **Hard ban: never
+   a colored stripe on one side of a card, notice or row**; only an explicit request unlocks it.
 10. **Honest persuasion.** No false urgency, invented proof, fake replies, or obstacles to leave.
 
 **Build**
@@ -132,6 +150,7 @@ If a task mixes modes, follow the workflows in order. If the interface around th
 | MJML, React Email, Maizzle, ESP, CI | `knowledge/24-tooling.md` |
 | Interactive, AMP | `knowledge/25-interactive-and-amp.md` |
 | Finding the idea | `knowledge/26-art-direction.md` |
+| Logo, support, networks, legal, air | `knowledge/27-the-complete-email.md` |
 | The last 10% | `knowledge/polish.md` |
 | What to avoid | `knowledge/slop/README.md` |
 | Each client; symptom to cause | `knowledge/clients/README.md` · `knowledge/clients/bugs.md` |
@@ -190,8 +209,8 @@ return open questions.
 
 Templates in `templates/`: `templates/brief.md`, `templates/email-context.md` (saved as `EMAIL-CONTEXT.md` if the
 person agrees), `templates/directions.md`, `templates/review-report.md`, `templates/test-matrix.md`,
-`templates/sequence-plan.md`, `templates/email-system.md`. Twenty-one complete emails in `templates/emails/README.md` and
-blocks in `templates/components/README.md`: study decisions, do not reuse the look.
+`templates/sequence-plan.md`, `templates/email-system.md`. Twenty-one complete emails in `templates/emails/README.md`
+and blocks in `templates/components/README.md`: study decisions, do not reuse the look.
 
 An email is delivered with: HTML, text part, sender, subject, preheader, variables with their alternatives, and what
 is missing to test.

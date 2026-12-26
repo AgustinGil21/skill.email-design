@@ -2,7 +2,8 @@
 
 An email is a document that a stranger's software opens, edits and draws, in a place where it competes with other
 people's messages, read in seconds by somebody who was doing something else. Every rule in this skill comes from one
-of these ten principles. When two collide, the order below says which gives way: the lower one.
+of these ten principles. When two collide, the order below says which gives way: the lower one. They serve what the
+person wants to achieve: within them there are many good emails, and which one is their decision.
 
 1. **It must arrive, and it must be wanted.** The best layout in a spam folder is not a design. Consent,
    authentication and a recognizable sender come before pixels ([16-deliverability](16-deliverability.md),

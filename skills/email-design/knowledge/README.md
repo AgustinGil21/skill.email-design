@@ -33,6 +33,7 @@ Open only what a decision needs. `SKILL.md` and the workflows say when.
 | 24 | [tooling](24-tooling.md) | MJML, React Email, Maizzle, ESP, CI |
 | 25 | [interactive and AMP](25-interactive-and-amp.md) | Whether it is worth it |
 | 26 | [art direction](26-art-direction.md) | Finding an idea that belongs to someone |
+| 27 | [the complete email](27-the-complete-email.md) | Logo, support, networks, legal identity, air |
 
 ## The rest
 

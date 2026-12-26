@@ -249,7 +249,7 @@ export function lint(html, { type = null, final = false, fragment = false } = {}
   }
   for (const n of elements) {
     const family = n.style['font-family'];
-    if (family && !/(?:sans-serif|serif|monospace)\s*$/.test(family)) add(n.index, 'font-stack', 'warning', 'Font stack without a generic family at the end', family);
+    if (family && !/(?:sans-serif|serif|monospace|cursive)\s*$/.test(family)) add(n.index, 'font-stack', 'warning', 'Font stack without a generic family at the end', family);
     if (px(n.style['line-height']) && !n.style['mso-line-height-rule'] && inherited(n, 'mso-line-height-rule') !== 'exactly') add(n.index, 'mso-line-height', 'info', 'Pixel line-height: add mso-line-height-rule:exactly before it for classic Outlook', open(n));
   }
 

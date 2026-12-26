@@ -29,7 +29,9 @@ direction with filler text proves nothing.
 
 1. What the reader feels before and after. Ten concrete things of the subject.
 2. Six ideas in one sentence. Discard the ones that would serve a competitor.
-3. Two or three that differ in structure and in what dominates: one calm, one that goes further.
+3. Two or three that differ in structure and in what dominates: one calm, one that goes further than they expect. The
+   idea must be seen in the drawing, also in a code or a receipt. What the person asked for wins over your taste.
+   Include the parts of `knowledge/27-the-complete-email.md`.
 4. For each: values (px, hex, stack), light and dark, 375 and 680 px, without images, in Word.
 5. Criticize them yourself with the core list. The first idea is usually everybody's.
 

@@ -29,7 +29,7 @@ at the same size. **A recommendation with a reason**, and what would change it.
 
 ## 5. Decide
 
-- If they choose, go on with `workflows/create.md`, step 6.
+- If they choose, go on with `workflows/create.md`, step 7.
 - If they mix ("the A with the color of the B"), say what is gained and lost, and make one proposal.
 - If they do not choose any, ask what bothers them about each one: it is the best brief.
 - If there is nobody to ask, take the recommended one and say it.

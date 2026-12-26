@@ -42,11 +42,12 @@ fixing**: judging and correcting at the same time makes one defend what was done
 3. One last small batch if there is something serious. **And stop.**
 
 If after the second round there remains a blocker, it is a design problem, not one of finish: say it and return to
-`workflows/create.md`, step 5.
+`workflows/create.md`, step 6.
 
 ## Questions of the last look
 
-- What would I remove?
+- What would I remove? What is missing: logo, support, networks, legal identity, air?
+- Can the idea be seen, or only read in my report?
 - What will the reader remember tomorrow?
 - Would I be proud of receiving it?
 - What have I not seen?

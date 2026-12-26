@@ -57,7 +57,8 @@ accurate and unpleasant.
 ## Footer
 
 Three things in plain language: why they receive it, how to stop or choose, who is behind it. "This email was sent
-to…" plus a confidentiality paragraph is not one of them.
+to…" plus a confidentiality paragraph is not one of them. Logo, support, networks and legal links:
+[27-the-complete-email](27-the-complete-email.md).
 
 ## Mechanics
 

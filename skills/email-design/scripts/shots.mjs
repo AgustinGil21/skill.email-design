@@ -10,6 +10,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { isMainScript } from './lib/main.mjs';
 import { readArgs } from './lib/args.mjs';
+import { localImages } from './lib/local-images.mjs';
 
 export const WIDE = 680;
 export const NARROW = 375;
@@ -78,7 +79,7 @@ export async function shoot(files, { dark = false, darkToo = () => false, deskto
     const jobs = files.flatMap((file) => (darkToo(file) ? [false, true] : [dark]).map((isDark) => ({ file, isDark })));
     const capture = async ({ file, isDark }, worker) => {
       const page = join(work, `sheet-${worker}.html`);
-      writeFileSync(page, sheet(readFileSync(file, 'utf8'), isDark));
+      writeFileSync(page, sheet(localImages(readFileSync(file, 'utf8'), dirname(file)), isDark));
       const url = pathToFileURL(page).href;
       const common = ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run', '--no-default-browser-check', `--user-data-dir=${join(work, `profile-${worker}`)}`, `--blink-settings=preferredColorScheme=${isDark ? 0 : 1}`];
       const target = resolve(join(out ?? dirname(file), `${basename(file).replace(/\.html?$/i, '')}${isDark ? '-dark-system' : ''}.png`));

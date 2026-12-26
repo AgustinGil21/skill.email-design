@@ -7,19 +7,24 @@ The compact version of `workflows/create.md`.
 1. **Context.** `EMAIL-CONTEXT.md`, or the evidence step of `workflows/start.md`. Who receives it, what happened just
    before, what they fear.
 2. **Kind.** Transactional or marketing. Read its pattern (`knowledge/patterns/README.md`).
-3. **One sentence.** "After reading this they know ___ and do ___." Two "ands": two emails.
-4. **Slop core list** (`knowledge/slop/README.md`).
-5. **Inbox first.** Sender, three subjects, three preheaders, a recommendation.
-6. **Copy** complete, with real data and with the empty cases.
-7. **Idea.** One sentence from the sender's world. New look or campaign: two directions (`workflows/directions.md`).
-   Existing brand: its emails win.
-8. **Build** from `templates/components/skeleton.html`; read `cards/code.md`.
-9. **Plain text**: `scripts/plain-text.mjs`, then read and fix.
-10. **Look**: `scripts/simulate.mjs --shots`. Open every image.
-11. **Refine**: `workflows/refine.md`, required.
-12. **Report.**
+3. **Ask.** Two to four questions with options and a recommendation, if look, tone or parts are open
+   (`workflows/create.md`, step 2). Skip what is already answered.
+4. **One sentence.** "After reading this they know ___ and do ___." Two "ands": two emails.
+5. **Slop core list** (`knowledge/slop/README.md`).
+6. **Inbox first.** Sender, three subjects, three preheaders, a recommendation.
+7. **Copy** complete, with real data and with the empty cases.
+8. **Idea.** One sentence from the sender's world, turned into the drawing. Open look: two or three directions
+   (`workflows/directions.md`). Existing brand: its emails give the material, not the limit.
+9. **Parts.** Logo, support, networks, links, legal identity (`knowledge/27-the-complete-email.md`).
+10. **Build** from `templates/components/skeleton.html`; read `cards/code.md`.
+11. **Plain text**: `scripts/plain-text.mjs`, then read and fix.
+12. **Look**: `scripts/simulate.mjs --shots`. Open every image.
+13. **Refine**: `workflows/refine.md`, required.
+14. **Report**, and ask what they would change.
 
-## Non-negotiables
+## Defaults
+
+What the person asks for wins, except where it deceives, cannot be read or breaks.
 
 - The answer to the reader's question is the largest thing.
 - Tables, inline CSS, ghost table for Outlook, padding on cells.

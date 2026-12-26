@@ -37,7 +37,7 @@ Three or more of these and the email is not designed yet.
 11. False urgency, counters, "Last chance" three times in a month.
 12. Invented proof: "Trusted by 10,000+ teams", round figures, quotes from "Sarah K."
 13. Beige paper, thin serif and terracotta on anything that wants to look "crafted".
-14. A row of five social icons that nobody asked for.
+14. A row of social icons of networks the brand does not use, or without real links.
 15. Grey 10 px footer with the unsubscribe link camouflaged.
 16. First name inserted three times.
 17. A promotional banner in a receipt or security message.
@@ -46,6 +46,9 @@ Three or more of these and the email is not designed yet.
 20. Lines, boxes and tints around each paragraph because there was space.
 21. "It's not just X, it's Y"; three adjectives in a row; a dash in each sentence.
 22. A `noreply` sender that signs "with love, the team".
+
+The list describes habits, not sins. What the person asks for, or what the brand really is, wins: do it well and say
+it in the report.
 
 ## Hard bans (only an explicit request in this conversation unlocks them)
 

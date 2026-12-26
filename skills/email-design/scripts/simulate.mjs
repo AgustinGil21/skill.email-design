@@ -10,10 +10,11 @@
 //   --shots  also captures every variant, wide and narrow, with the installed Chrome (see shots.mjs)
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { basename, join } from 'node:path';
+import { basename, dirname, join } from 'node:path';
 import { isMainScript } from './lib/main.mjs';
 import { readArgs } from './lib/args.mjs';
 import { tokenize, parseStyle } from './lib/html.mjs';
+import { localImages } from './lib/local-images.mjs';
 import { parseColor } from './contrast.mjs';
 
 const serialize = (style) => Object.entries(style).map(([k, v]) => `${k}:${v}`).join(';');
@@ -176,7 +177,7 @@ if (isMainScript(import.meta.url)) {
   for (const file of files) {
     const dir = join(values.out ?? 'email-previews', basename(file).replace(/\.html?$/i, ''));
     mkdirSync(dir, { recursive: true });
-    for (const [name, html] of simulate(readFileSync(file, 'utf8'), values.only?.split(','))) {
+    for (const [name, html] of simulate(localImages(readFileSync(file, 'utf8'), dirname(file)), values.only?.split(','))) {
       const target = join(dir, `${name}.html`);
       writeFileSync(target, html);
       written.push(target);
