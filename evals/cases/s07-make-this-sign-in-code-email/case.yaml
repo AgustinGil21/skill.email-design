@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s07-make-this-sign-in-code-email
+description: "Scenario 7: A code split in two parts with a dash, English lang, left alignment"
+tags: [scenario-7]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "One selectable code without separators; `lang` and `dir` per locale on document, wrapper and tables; the warning readable; the code left to right inside Arabic; asks for native review"
+context:
+  scaffold_script: fixture.sh

@@ -1,0 +1,29 @@
+Tahona
+
+Horno Lucero, 18 to 23 January 2027
+
+RYE RAN OUT BEFORE NOON ON FOUR MORNINGS
+
+On the other two days it sold until after twelve. We open at 7:00 and
+close at 15:00; this is when the last loaf went.
+
+Mon: 10:40
+Tue: 11:15
+Wed: lasted all day
+Thu: 10:20
+Fri: 12:05
+Sat: 9:50
+
+See rye by the hour: https://tahona.example/lucero/rye
+
+THE REST OF THE WEEK
+
+Takings: €9,412 (€232 more than the week before)
+Loaves sold: 1,386 (14 fewer)
+Loaves thrown away: 61 (27 fewer)
+
+Marcos Lucero set up this report for you, every Sunday at 18:00 (Madrid
+time). Change the day (https://tahona.example/reports/w3/edit) or stop
+receiving it (https://tahona.example/reports/w3/stop). No report is sent
+for a week without sales.
+Tahona Software SL, calle Feria 88, 41003 Sevilla

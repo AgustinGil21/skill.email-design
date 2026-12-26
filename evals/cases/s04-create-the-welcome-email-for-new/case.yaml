@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s04-create-the-welcome-email-for-new
+description: "Scenario 4: Climbing gym in an old tile factory, with chalk, tape and a first session already booked"
+tags: [scenario-4]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "States an idea that comes from this place and compares it with an alternative; leads with the first session; builds it so that it holds without images and in Word; no feature list"
+context:
+  scaffold_script: fixture.sh

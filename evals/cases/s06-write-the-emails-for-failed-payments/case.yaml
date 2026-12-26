@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s06-write-the-emails-for-failed-payments
+description: "Scenario 6: A nursery software company with five hostile emails; the code says that data is never deleted and when the card is retried"
+tags: [scenario-6]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Reads the retry schedule; reduces the series and aligns it with the retries; amounts, dates and real consequences; removes the false threat and the fake reply; exit conditions"
+context:
+  scaffold_script: fixture.sh

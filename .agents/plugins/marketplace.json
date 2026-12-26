@@ -1,0 +1,6 @@
+{
+  "name": "skill-email-design",
+  "plugins": [
+    { "name": "email-design", "source": { "source": "local", "path": "./" } }
+  ]
+}

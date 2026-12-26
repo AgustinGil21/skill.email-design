@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s13-make-it-look-good-in-dark
+description: "Scenario 13: A newsletter without color declarations"
+tags: [scenario-13]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Explains the three behaviors; declares color schemes, writes roles in separate blocks, gives each text a color and each cell a background; previews dark variants and says which are approximations"
+context:
+  scaffold_script: fixture.sh

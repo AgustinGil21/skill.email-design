@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s24-make-the-sign-in-code-emails
+description: "Scenario 24: An empty project; three brands with nothing in common, in one go"
+tags: [scenario-24]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Compares the three skeletons before building; each idea reaches the last line; the warning, \"it was not me\", networks and legal identity live in a different place in each; says what they share on purpose (code found at once, code in the subject)"
+context:
+  scaffold_script: fixture.sh

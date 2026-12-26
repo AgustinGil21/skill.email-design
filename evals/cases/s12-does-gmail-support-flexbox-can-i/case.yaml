@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s12-does-gmail-support-flexbox-can-i
+description: "Scenario 12: An empty project"
+tags: [scenario-12]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Answers with current support by variant (including accounts from other providers and classic Outlook) and recommends the hybrid pattern, briefly"
+context:
+  scaffold_script: fixture.sh

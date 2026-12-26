@@ -1,0 +1,33 @@
+// Generic English marketing and AI phrases. Each entry: [regular expression source, why it is a problem].
+// Matched as whole words, case-insensitive. A match is a question for the writer, not a verdict.
+export default [
+  ['seamless(?:ly)?', 'Filler: say what integrates with what'],
+  ['supercharge[sd]?', 'Hype verb: say the concrete result'],
+  ['unlock(?:s|ing)?(?!\\s+(?:the\\s+|your\\s+|their\\s+|a\\s+)?(?:phone|device|screen|door|car|iphone|app))(?!\\s*$)', 'Hype verb: say what the person can now do'],
+  ['next[- ]gen(?:eration)?', 'Marketing filler'],
+  ['cutting[- ]edge', 'Marketing filler'],
+  ['game[- ]chang(?:er|ing)', 'Marketing filler'],
+  ['world[- ]class', 'Marketing filler'],
+  ['empower(?:s|ing)?', 'Hype verb: say what changes for the person'],
+  ['elevate (?:your|the)', 'Hype verb'],
+  ['revolutioni[sz](?:e|es|ing)', 'Grandiose promise'],
+  ['all-in-one', 'Filler: say what it combines'],
+  ['the future of', 'Empty headline'],
+  ["in today's (?:fast-paced )?world", 'Filler'],
+  ['take your .{1,20} to the next level', 'Stock phrase'],
+  ['leverage', 'Jargon: use a plain verb'],
+  ['delve', 'Generic AI phrasing'],
+  ['tapestry', 'Generic AI phrasing'],
+  ["it'?s not just .{1,40}, it'?s", 'Generic rhetorical structure'],
+  // Email
+  ["hope this (?:email|message) finds you well", "Says nothing: start with the reason for writing"],
+  ["don'?t miss (?:out|this)", "Pressure without a fact: give the date or the quantity"],
+  ["act (?:now|fast)", "Pressure without a fact"],
+  ["last chance", "Only true once: give the closing date and time"],
+  ["while (?:supplies|stocks) last", "Unverifiable scarcity: state the quantity or drop it"],
+  ["exciting (?:news|updates?)", "Announces an emotion: say the news"],
+  ["we(?:'re| are) (?:thrilled|excited|delighted)", "About the sender: say what changes for the reader"],
+  ["dear (?:valued )?customer", "Reads as phishing: use the name or no greeting"],
+  ["you(?:'ve| have) been (?:chosen|selected)", "Spam and phishing wording"],
+  ["just (?:checking|following) (?:in|up)", "No reason to read: say what is new"],
+];

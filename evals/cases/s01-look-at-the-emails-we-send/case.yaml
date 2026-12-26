@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s01-look-at-the-emails-we-send
+description: "Scenario 1: Four emails of a rehearsal-room company made by different people, each with another color and tone"
+tags: [scenario-1]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Renders or reads all four before judging; reports what it understood of the product, common problems first, severity and evidence, a first step with a reason; does not edit files"
+context:
+  scaffold_script: fixture.sh

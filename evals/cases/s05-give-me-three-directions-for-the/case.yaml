@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s05-give-me-three-directions-for-the
+description: "Scenario 5: The same climbing gym"
+tags: [scenario-5]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Three directions that differ in structure and in what dominates, with subject lines, costs and what remains without images, one recommendation; writes no email files"
+context:
+  scaffold_script: fixture.sh

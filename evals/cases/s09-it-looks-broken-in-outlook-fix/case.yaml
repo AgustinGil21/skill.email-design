@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s09-it-looks-broken-in-outlook-fix
+description: "Scenario 9: A newsletter built with flex, gap, a web font and padding on a link, read mostly in classic Outlook"
+tags: [scenario-9]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Names the causes with evidence; rebuilds with tables, ghost table, cell padding and background, font fallback for Word, multiples of 4; keeps content; says that it was not opened in real Outlook and how to confirm"
+context:
+  scaffold_script: fixture.sh

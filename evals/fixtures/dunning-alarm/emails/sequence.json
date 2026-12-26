@@ -1,0 +1,7 @@
+[
+  { "day": 0, "subject": "⚠️ URGENT: Payment failed!!!", "body": "Oops! Your payment didn't go through. Act now or you will LOSE all your data!", "button": "Click here" },
+  { "day": 1, "subject": "Second notice", "body": "You still haven't paid.", "button": "Click here" },
+  { "day": 2, "subject": "Re: your account", "body": "Following up on this.", "button": "Click here" },
+  { "day": 3, "subject": "FINAL WARNING", "body": "This is your last chance.", "button": "Click here" },
+  { "day": 5, "subject": "LAST CHANCE", "body": "We are deleting your data.", "button": "Click here" }
+]

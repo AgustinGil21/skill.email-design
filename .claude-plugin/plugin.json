@@ -1,0 +1,28 @@
+{
+  "name": "email-design",
+  "displayName": "Email Design",
+  "description": "HTML email design that survives every client: table-based layouts with inline CSS, dark mode, accessibility, copy, deliverability and a team of specialist reviewers.",
+  "author": {
+    "name": "Agustin Gil",
+    "url": "https://github.com/AgustinGil21"
+  },
+  "homepage": "https://github.com/AgustinGil21/skill.email-design",
+  "repository": "https://github.com/AgustinGil21/skill.email-design",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "html-email",
+    "email-design",
+    "outlook",
+    "gmail",
+    "dark-mode",
+    "deliverability",
+    "accessibility"
+  ],
+  "skills": [
+    "./skills/email-design"
+  ],
+  "experimental": {
+    "evals": "evals/cases"
+  }
+}
