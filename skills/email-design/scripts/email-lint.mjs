@@ -184,7 +184,9 @@ export function lint(html, { type = null, final = false, fragment = false } = {}
     const side = ['border-left', 'border-right'].filter((p) => px((s[p] ?? '').split(/\s+/)[0]) >= 2 && !/^0|none|transparent/.test(s[p]));
     const boxed = solidColor(n) || s.border || s['border-radius'] || s.padding;
     if (side.length === 1 && boxed) add(n.index, 'side-stripe', 'error', 'Colored stripe on one side of a block: a hard ban of this skill', open(n));
-    if (n.name === 'td' && px(n.attrs.width ? `${n.attrs.width}px` : null) <= 6 && solidColor(n) && !textOf(n).trim()) {
+    const width = n.attrs.width ?? s.width ?? '';
+    const narrow = /%$/.test(width) ? parseFloat(width) <= 1 : parseFloat(width) <= 6;
+    if (n.name === 'td' && narrow && solidColor(n) && !textOf(n).trim()) {
       const siblings = n.parent.children.filter((c) => c.name === 'td');
       if (siblings.length > 1 && (siblings[0] === n || siblings.at(-1) === n)) add(n.index, 'side-stripe', 'error', 'A narrow colored cell drawn as a side stripe: a hard ban of this skill', open(n));
     }

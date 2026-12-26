@@ -116,6 +116,10 @@ test('lint: colored side stripes are errors, borders on all sides are not', () =
   assert.ok(fragment('<td style="border-left:4px solid #ff0000;padding:16px">a</td>').has('side-stripe'));
   assert.ok(fragment('<table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td width="4" bgcolor="#ff0000"></td><td>a</td></tr></table>').has('side-stripe'));
   assert.ok(!fragment('<td style="border:1px solid #dddddd;padding:16px">a</td>').has('side-stripe'));
+  const bar = (width) => fragment(`<table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td ${width} bgcolor="#ff0000">&nbsp;</td><td>a</td></tr></table>`).has('side-stripe');
+  assert.ok(bar('width="1%"'));
+  assert.ok(!bar('width="42%"'), 'a bar of a chart is not a stripe');
+  assert.ok(!bar(''), 'a cell without a width is not a stripe');
 });
 
 test('lint: --final rejects unresolved data, and marketing needs a way out', () => {
