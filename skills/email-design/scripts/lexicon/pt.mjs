@@ -17,4 +17,6 @@ export default [
   ["n[aã]o perca", "Pressão sem um dado: informe a data ou a quantidade"],
   ["[uú]ltima chance", "Só é verdade uma vez: informe data e hora"],
   ["prezado cliente", "Parece phishing: use o nome ou nenhuma saudação"],
+  ['com sucesso', 'Enchimento: se aconteceu, deu certo'],
+  ['clique no (?:bot[aã]o|link) abaixo', 'Narra o óbvio: o botão já diz'],
 ];

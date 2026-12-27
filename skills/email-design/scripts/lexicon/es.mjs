@@ -20,4 +20,8 @@ export default [
   ["[uú]ltima oportunidad", "Solo es cierta una vez: dar fecha y hora de cierre"],
   ["estimad[oa] cliente", "Suena a phishing: usar el nombre o ningún saludo"],
   ["estamos (?:muy )?(?:emocionad|entusiasmad|encantad)[oa]s", "Habla del remitente: decir qué cambia para quien lee"],
+  ['exitosamente|con [eé]xito', 'Relleno: si ocurrió, salió bien'],
+  ['hac[eé](?:r)? clic en (?:el bot[oó]n|el enlace) (?:de abajo|a continuaci[oó]n|siguiente)|haga clic en (?:el bot[oó]n|el enlace) (?:de abajo|a continuaci[oó]n|siguiente)', 'Narra lo obvio: el botón ya lo dice'],
+  ['(?<!(?:la|de|una) )bienvenid[oa]s?', 'Supone un género: «Le damos la bienvenida», o empezar por la noticia'],
+  ['(?:fue|fuiste|ha sido|has sido) (?:invitad|convocad|agregad|a[nñ]adid|asignad|seleccionad)[oa]', 'Supone un género si habla de una persona: «Recibió una invitación», «Figura en la convocatoria»'],
 ];

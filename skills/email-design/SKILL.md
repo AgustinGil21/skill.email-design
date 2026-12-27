@@ -53,6 +53,8 @@ say what each option costs, and then make **theirs** excellent.
 
 - **Ask before drawing**: two to four questions, in one go, with options and your recommendation (`workflows/create.md`,
   step 2). Do not ask what the project or the message already answers. "Surprise me" frees the look, not the facts.
+- **Consult the preferences**: alignment, buttons, place of the logo, tone and form of address belong to the person.
+  Recommend, ask once per sender, write them in the sheet and keep them (`workflows/brand.md`, step 3).
 - **Propose, do not only obey**: at least one idea that they did not expect. Never deliver the safe version in
   silence: say that it is the safe one.
 - **What they ask for wins over the taste of this skill.** Patterns, sizes, slop lists and "defaults" are starting
@@ -93,33 +95,36 @@ say what each option costs, and then make **theirs** excellent.
 9. **No slop.** Core list in `knowledge/slop/README.md` before making, area files before finishing. Every item is
    avoided by default, and any of them is possible if the person wants it or the brand lives there. **Hard ban: never
    a colored stripe on one side of a card, notice or row**; only an explicit request unlocks it.
-10. **Honest persuasion.** No false urgency, invented proof, fake replies, or obstacles to leave.
+10. **The brand is that of the sender**, not of the customer it speaks about; an object of the product looks as it does in
+    the product; each state of a process has its own email (`knowledge/22-brand-in-email.md`,
+    `knowledge/05-composition.md`).
+11. **Honest persuasion.** No false urgency, invented proof, fake replies, or obstacles to leave.
 
 **Build**
 
-11. **Tables for layout, CSS inline, attributes for classic Outlook.** `<style>` only improves: media queries, dark
+12. **Tables for layout, CSS inline, attributes for classic Outlook.** `<style>` only improves: media queries, dark
     mode, hover. Without it, the email still works and is still recognizable (`knowledge/02-html-structure.md`,
     `knowledge/03-inline-css.md`).
-12. **Start from** `templates/components/skeleton.html`, not from a web page.
-13. **Live text.** The message never lives only in an image; it reads with images off.
-14. **Dark mode on purpose**: declare it, write it by roles, and choose colors that tolerate inversion
+13. **Start from** `templates/components/skeleton.html`, not from a web page.
+14. **Live text.** The message never lives only in an image; it reads with images off.
+15. **Dark mode on purpose**: declare it, write it by roles, and choose colors that tolerate inversion
     (`knowledge/08-dark-mode.md`).
-15. **Accessible by default**: `lang` and `dir` on a wrapper inside the body, `role="presentation"` on layout tables,
+16. **Accessible by default**: `lang` and `dir` on a wrapper inside the body, `role="presentation"` on layout tables,
     one `h1`, alt, 4.5:1, link text that says where it goes.
-16. **Data that hurts**: empty, longest, zero, forty items, another language. A missing essential field stops the
+17. **Data that hurts**: empty, longest, zero, forty items, another language. A missing essential field stops the
     send.
-17. **A `GET` changes nothing.** Scanners open links before people (`knowledge/18-security-and-links.md`).
-18. **Plain text part**, reviewed, in every email.
-19. **Current support, not memory**: `scripts/client-support.mjs`. For a framework or ESP, its current documentation.
+18. **A `GET` changes nothing.** Scanners open links before people (`knowledge/18-security-and-links.md`).
+19. **Plain text part**, reviewed, in every email.
+20. **Current support, not memory**: `scripts/client-support.mjs`. For a framework or ESP, its current documentation.
 
 **Finish and be honest**
 
-20. **Refine always.** After building, the pass in `workflows/refine.md` is required: checks, looking, specialist
+21. **Refine always.** After building, the pass in `workflows/refine.md` is required: checks, looking, specialist
     findings, one batch of fixes, one confirmation. Two rounds at most.
-21. **Look at the images**, one by one, at phone and computer width, in simulated Outlook, images off and dark.
-22. **Say the level of verification** (`knowledge/20-testing-and-verification.md`). A browser is not Outlook. Name
+22. **Look at the images**, one by one, at phone and computer width, in simulated Outlook, images off and dark.
+23. **Say the level of verification** (`knowledge/20-testing-and-verification.md`). A browser is not Outlook. Name
     what remains to be tested and how.
-23. **Never send** an email to anybody, nor publish templates in an ESP, without explicit permission for that send.
+24. **Never send** an email to anybody, nor publish templates in an ESP, without explicit permission for that send.
 
 ## 3. Router: what to read for each task
 

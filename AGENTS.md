@@ -16,6 +16,8 @@ Summary, to use it:
 - **The gate: no design before knowing the sender** (`workflows/brand.md`). Research the brand today, understand the
   reader, open at least three references, ask and wait, and write `EMAIL-BRAND.md` from `templates/email-brand.md`, until
   `scripts/brand-check.mjs` gives no errors. Demos, tests and famous brands too.
+- **Alignment, buttons, place of the logo and tone are preferences of the person**: consult them once per sender, with a
+  recommendation, and keep them in the sheet.
 - **One sender, one family**: logo, roles of color, type, button, voice and ending do not change; the idea and the
   structure do. Compare each new email with the others.
 - **Investigate before asking.** Read the project, say what you understood, ask only what evidence could not answer

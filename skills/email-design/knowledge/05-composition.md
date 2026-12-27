@@ -22,6 +22,23 @@ and three small. If everything is bold, colored and boxed, nothing is.
 The hero does not need to be the brand's sentence. "Arrives Thursday" beats "Thanks for your order" because it answers
 the question the reader had.
 
+## Light
+
+Little text, much air, one action, and no block that repeats the heading. Before adding, remove: if a section can go
+without anybody asking for it, it goes. Professional and alive, not a toy: the measure is showing it to a customer or a
+boss without explaining anything.
+
+## Objects of the product
+
+An order, a ticket, an event or a plan is copied from how it looks in the product. Open the screen or the component first;
+without access, ask for a capture.
+
+- Identifier and state on top, the state with its mark and color.
+- Properties in rows of label and value, in the same order. Not colored pills, which break in two lines on a phone.
+- Each value with the symbol and color it has there: priority with its icon, exported to PNG and with its word next to it.
+- Color only where it matters in the product. If everything has color, the state is lost.
+- Only the fields that this email needs; the rest is one click away.
+
 ## Three levels, clearly apart
 
 | Level | Typical size | Contains |

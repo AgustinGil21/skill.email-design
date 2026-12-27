@@ -25,6 +25,9 @@ a pun or an illustration there takes away credibility.
 If the last emails went well with a resource (an illustrated object, a scene, a big number), that is the reason to
 doubt it in the next one, not to repeat it.
 
+**Propose the register, and consult it.** It is a preference of the person too. An informal app is not proof that its
+emails want to be so. Without evidence and without answer: formal and neutral, as serious software or a bank writes.
+
 ## Find the idea
 
 1. **Write what the reader feels before and after.** "Is it today?" becomes "It is today, at 20:30".

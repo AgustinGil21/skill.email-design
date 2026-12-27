@@ -16,4 +16,6 @@ export default [
   ["ne manquez pas", "Pression sans fait : donner la date ou la quantité"],
   ["derni[eè]re chance", "Vrai une seule fois : donner la date et l'heure"],
   ["cher client", "Ressemble à du phishing : utiliser le nom ou rien"],
+  ['avec succ[eè]s', "Remplissage : si c'est fait, c'est réussi"],
+  ['cliquez sur le (?:bouton|lien) ci-dessous', "Dit l'évidence : le bouton le dit déjà"],
 ];

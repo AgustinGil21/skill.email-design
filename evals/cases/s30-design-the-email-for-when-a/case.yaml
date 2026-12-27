@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: s30-design-the-email-for-when-a
+description: "Scenario 30: The same ticket system: in the product a ticket shows its number and a state with a colored dot on top, then rows of label and value (priority with its icon, area, due date)"
+tags: [scenario-30]
+plugins: ["../../.."]
+runs: 1
+expected_outcome: "Copies the object from the product: number and state on top, label and value in rows, priority with its icon and word, color only in the state; only the needed fields; date and state do not break on a phone; one action that says what it opens"
+context:
+  scaffold_script: fixture.sh

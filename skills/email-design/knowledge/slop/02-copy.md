@@ -18,6 +18,9 @@ Examples in English; the same tells exist in each language (see `scripts/lexicon
 | "Act now", "Hurry", "Don't miss out", "Last chance" | Pressure instead of reason | Until when, and what happens after |
 | "Click here", "Learn more", "Read more" ×5 | Do not say where | The destination |
 | "Important information about your account" | Frightens and hides | The information |
+| "Successfully", "exitosamente", "com sucesso" | If it happened, it was with success | "The password was changed" |
+| "Click the button below to…" | Narrates what is seen | The button says it |
+| "Bienvenido", "fue invitado" to somebody unknown | Supposes a gender | Rewrite: "Le damos la bienvenida", "Recibió una invitación" |
 | "Kindly", "Please be advised", "Do not hesitate to" | Bureaucracy | "Write to us" |
 | "Your feedback is important to us" with 20 questions | Contradicts itself | One question, and what will be done |
 | "This email was sent to…, please do not reply" | Closes the door | "Reply and Ines will read it" |

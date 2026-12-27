@@ -54,3 +54,17 @@ the interface. Do not say the same in three channels at once: choose, and use th
 work.
 
 Document with `templates/sequence-plan.md`: one row per email, with what stops it.
+
+## One email for each state
+
+About to expire, grace period, suspended, limit exceeded: each notice of a process is its own email, not a generic one with
+another text. In each state the question, what dominates, the consequence and the action are different.
+
+| State | The reader asks | Dominates |
+| --- | --- | --- |
+| About to expire | Until when? | The date |
+| Grace | What still works, and until when? | What works, and the last day |
+| Suspended | What did I lose, and how do I recover it? | The way back, and that the data is kept, if it is true |
+| Limit exceeded | What stopped? | The figure against the limit |
+
+They share the constants of the sender. A template with five conditions inside is five emails that nobody has looked at.

@@ -18,6 +18,11 @@ before the button.
 - No arrows, no capitals, no exclamation. Two to four words; other languages will need 40% more space.
 - First person ("Reserve my place") only if the brand already talks like that.
 
+## Place
+
+On the axis of the text or always centered: the person chooses, once for all the emails of the sender
+(`workflows/brand.md`, step 3). In both, full width on phones, and the same distance to the text.
+
 ## Construction
 
 | Version | Clickable in classic Outlook | Rounded in classic Outlook | Choose it when |

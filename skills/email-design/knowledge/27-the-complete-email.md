@@ -29,7 +29,7 @@ are the same email.
 
 | Part | Places it can live |
 | --- | --- |
-| Logo | On the object, once. A second one in the footer needs a reason |
+| Logo | Where the person chose, the same in all the emails (top left, if nobody chose). Once. A second one in the footer needs a reason |
 | "It was not me" | A reply under the message, a line next to the account data, one sentence under the object, a return label |
 | Safety warning | A field of the object ("Share with: nobody"), an example, a sentence. If the email already says it, not again |
 | Networks | Marks, names in a sentence, a printed column |

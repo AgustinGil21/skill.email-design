@@ -30,4 +30,6 @@ export default [
   ["dear (?:valued )?customer", "Reads as phishing: use the name or no greeting"],
   ["you(?:'ve| have) been (?:chosen|selected)", "Spam and phishing wording"],
   ["just (?:checking|following) (?:in|up)", "No reason to read: say what is new"],
+  ['successfully', 'Filler: if it happened, it worked'],
+  ['click (?:on )?the (?:button|link) below', 'Narrates the obvious: the button says it'],
 ];

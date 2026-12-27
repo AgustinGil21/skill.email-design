@@ -39,6 +39,18 @@ and cardboard.
 | Which parts? | Logo, networks and legal texts have to be considered: the person, in this session | Complete ending in both |
 | Which logo and which entity in Argentina? | Not asked before the demos; assumed the ones in the files | Logo and legal identity |
 
+## Preferences
+
+The demos were made before the skill consulted this: what follows describes them.
+
+| Preference | Choice | Who decided |
+| --- | --- | --- |
+| Alignment of the text | To the left | Assumed, never asked |
+| Buttons | On the axis of the text | Assumed, never asked |
+| Place of the logo | Top left | Assumed, from the emails of the brand |
+| Tone, and how much humor | Close, one light image per email | The person asked for creativity, in this session |
+| Form of address and region | "Vos", Argentina | The person asked for Spanish, in this session; "vos" was assumed |
+
 ## References
 
 | Email or screen (link) | What it teaches | What we do not take |

@@ -28,7 +28,9 @@ Arabic, Chinese or Japanese.
 - Complete sentences with variables, never glued pieces. Order, gender and plural change.
 - Plural rules by library (ICU MessageFormat or similar): Polish and Arabic have more than two forms.
 - Form of address (tú, usted, vos; du, Sie) decided once per product.
-- Write around grammatical gender when you do not know the person: "Te damos la bienvenida" instead of "Bienvenido".
+- Write around grammatical gender when you do not know the person: "Te damos la bienvenida" instead of "Bienvenido";
+  "le envió una invitación" instead of "lo invitó"; "figura en la convocatoria" instead of "fue convocado"; "tiene el rol de
+  administración" instead of "es administradora". Not "o/a", "@" nor "x" as a patch: rewrite the sentence.
 
 ## Dates, numbers, names
 

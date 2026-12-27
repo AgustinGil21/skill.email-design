@@ -29,6 +29,12 @@ warm when somebody joins, dry when money fails, plain when there is danger. The 
 | Unlock the power of offline | Notes, photos and the map now work without a signal |
 | Don't miss this exclusive opportunity | We made too many pans |
 
+**Tone is consulted** (`workflows/brand.md`, step 3). If it is formal and neutral: no regional words, no jokes, no
+colloquial address; in Spanish, usted. Formal is not bureaucratic: short sentences, plain verbs.
+
+**It sounds like a person** when it could be read next to real emails of known products without standing out. Read two of the
+same kind before writing. Remove filler, "successfully", and what narrates the obvious ("Click the button below").
+
 ## Precision
 
 - Dates: weekday, day, month; year if it is another. Times with zone when people are in several.
@@ -59,6 +65,11 @@ accurate and unpleasant.
 Three things in plain language: why they receive it, how to stop or choose, who is behind it. "This email was sent
 to…" plus a confidentiality paragraph is not one of them. Logo, support, networks and legal links:
 [27-the-complete-email](27-the-complete-email.md).
+
+## Each email on its own
+
+Before the family, one by one: what is missing, what is left over, is it too much or too little text, does the button say
+exactly what it does?
 
 ## Mechanics
 

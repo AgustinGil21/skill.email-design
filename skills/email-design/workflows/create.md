@@ -10,6 +10,9 @@ Fill in `templates/brief.md` (in writing if there is more than one person or ema
 
 - **Does it have to exist?** Maybe the product, a push notice or another existing email solves it.
 - **Transactional or marketing.**
+- **Who sends it, and who pays whom.** The email wears the brand of the sender, also when it speaks of a customer's
+  account or organization. In plans, sponsorships and subscriptions, confirm what is contracted and with whom, and write
+  about what the plan enables in the product.
 - **What the person asks**, and what they need to be able to do without opening it.
 - **What will happen after the click.** If the page is bad, say so: the email does not fix it.
 
@@ -29,7 +32,7 @@ recommendation first. With a tool for questions, use it.
 | Idea | Which of these? | Two or three ideas in one sentence, from their world |
 | Parts | What must be there? | Logo, networks, app, support, legal texts |
 | Material | What do you have? | Logo files, typeface, photographs, earlier emails |
-| Voice | How do you speak to people? | Country, form of address, humor |
+| Preferences | How do you like your emails? | Alignment, buttons, place of the logo, tone, form of address: `workflows/brand.md`, step 3. Only if the sheet does not say it |
 | Limit | What must not change, or what do you dislike? | |
 
 - Everything decided, and a sender you know: do it. A new sender: confirm your reading and ask the two things with most
@@ -73,6 +76,9 @@ All the text, in the product's language, with believable content, and the table 
 - Decide the parts around the content, and where each one lives in the idea: `knowledge/27-the-complete-email.md`.
 - Write the skeleton in one line and compare it with your last emails for other senders (`knowledge/slop/README.md`,
   "Your own patterns"). If it coincides, change it now, before building.
+- **An object of the product** (order, ticket, event, plan) is copied from how it looks there, not invented:
+  `knowledge/05-composition.md`, "Objects of the product".
+- Alignment, buttons, logo and tone: those of "Preferences" in the sheet.
 - Draw the order in boxes, with a width of 375 px first.
 - Roles of color in light and dark; type with its fallback; steps of space. Values, before the code.
 

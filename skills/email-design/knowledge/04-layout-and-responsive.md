@@ -45,9 +45,17 @@ in Word, Gmail and Yahoo), 16 px at the sides on a phone, and the same alignment
 
 ## Alignment
 
-One axis. Left-aligned text, left-aligned button, left-aligned footer. Centered text works for one or two short lines;
-centering a paragraph makes every line start in a new place. The mix of centered heading, left paragraph and centered
-button is the most common sign of an email nobody designed.
+A preference of the person, with consequences that you explain (`workflows/brand.md`, step 3):
+
+| | Gives | Costs |
+| --- | --- | --- |
+| **All to the left** | One edge, easy to read, right for data and lists | A very short email can look unfinished on a computer |
+| **By content**: centered if it is short, with one action and no data (password, expiry, cancellation, maintenance); to the left with data, lists or cards | Each kind has its shape | Two shapes to keep in the family |
+| **Centered** | Ceremony, one message | Only short lines: in a paragraph each line starts in another place |
+
+The button may follow the text or be centered in all the emails, also with the text to the left: then it is a decision of the
+system, with the same place, size and distance each time, and full width on phones. What looks like nobody designed it is
+the mix by accident: one axis here and another there, without a rule.
 
 ## When somebody replies or forwards
 

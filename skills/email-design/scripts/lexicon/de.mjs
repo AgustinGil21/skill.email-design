@@ -15,4 +15,6 @@ export default [
   ["nicht verpassen", "Druck ohne Fakt: Datum oder Menge nennen"],
   ["letzte chance", "Nur einmal wahr: Datum und Uhrzeit nennen"],
   ["sehr geehrter kunde", "Klingt nach Phishing: Namen nennen oder weglassen"],
+  ['erfolgreich', 'Füllwort: wenn es geschehen ist, hat es geklappt'],
+  ['klicken sie (?:bitte )?auf den (?:button|link|knopf) unten', 'Sagt das Offensichtliche: der Button sagt es schon'],
 ];

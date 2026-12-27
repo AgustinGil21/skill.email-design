@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The gate before designing, and the coherence of a family. It reads a brand sheet (templates/email-brand.md, filled
-// in) and says what is still missing: facts without a source, a reader nobody described, questions never asked, no
-// references. With emails, it compares each one with the values of the sheet: colors, fonts, width, headings, buttons,
+// in) and says what is still missing: facts without a source, a reader nobody described, questions never asked,
+// preferences decided in silence, no references. With emails, it compares each one with the values of the sheet: colors, fonts, width, headings, buttons,
 // logo and fixed texts. It sees values, not whether the family looks good: that needs eyes.
 // Usage: node brand-check.mjs <EMAIL-BRAND.md> [emails or folders] [--json]   (exit 1 when there are errors)
 
@@ -17,6 +17,7 @@ const SECTIONS = [
   ['Evidence', 6, 'look at the product, the website, the emails already sent and what the sender publishes about its brand'],
   ['Reader', 5, 'say who receives it, where they read, what they know, what they fear and in which words they speak'],
   ['Questions', 2, 'ask the person at least two things that change the design, or write the assumption and why nobody could answer'],
+  ['Preferences', 5, 'consult alignment, buttons, place of the logo, tone and form of address, or write what was assumed and why'],
   ['References', 3, 'search and open at least three: this sender, the same situation, another sector'],
   ['Constant', 5, 'decide what every email of this sender repeats'],
   ['Free', 2, 'decide what each email may change'],

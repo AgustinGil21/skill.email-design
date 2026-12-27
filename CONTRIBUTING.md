@@ -25,6 +25,8 @@ way, ask.
 | **No molds.** Templates, demos and references teach decisions; none is a layout to fill in | Each good result was becoming the pattern of the next one |
 | All the emails of one sender are a family; those of different senders do not share a skeleton | Coherence and variety are two different things |
 | The brand and the reader decide the register: a bank is sober, a coffee shop may play | "Creative" for everybody is also a default |
+| Alignment, buttons, place of the logo and tone are **consulted**, never fixed as rules: once per sender, kept in its sheet | They are taste. The maintainer said it when they were about to become rules |
+| The email wears the brand of whoever sends it; objects of the product are copied from the product | Trust, and that whoever uses it recognizes it |
 | What the person asks for wins over the taste of the skill | They hired a designer, not a rulebook |
 | Complete email: real logo, networks, help, legal identity, and air | The first demo lacked all of it, and was cramped |
 | Never a colored stripe on one side of a card | The most repeated sign of generated design |
@@ -110,9 +112,11 @@ When the maintainer says that a result is wrong, the email is the symptom:
 2. Ask what allowed it: a missing rule, one that exists and is not reached, one with an exception too wide, or a tool
    that the agent did not have. Read what the skill says today **before** writing.
 3. Change that point. Remove the exception instead of adding another rule on top. Look for texts that say the opposite.
-4. Write the principle, not the case: "one color per role", not "Amazon in dark blue".
-5. Add a scenario to `evals/scenarios.md` with the failure that happened.
-6. What they liked is recorded too, as a principle: copied as a form, it becomes a mold.
+4. **Rule or preference?** What harms the reader or breaks in a client is a rule. What another person could want in the
+   opposite way, and be right, is a preference: it is consulted, with a recommendation.
+5. Write the principle, not the case: "one color per role", not "Amazon in dark blue".
+6. Add a scenario to `evals/scenarios.md` with the failure that happened.
+7. What they liked is recorded too, as a principle: copied as a form, it becomes a mold.
 
 ## 7. Check
 
@@ -146,12 +150,13 @@ in the report that they were not run. The command, when asked:
 
 ## 9. Where it stands
 
-> Updated: 2026-12-26. Whoever finishes something removes it from here; whoever leaves something half done writes it.
+> Updated: 2026-12-27. Whoever finishes something removes it from here; whoever leaves something half done writes it.
 
 **Not proved yet**
 
 - The tests and evals of the last changes were written and not run; `evals/results.md` has no runs. The most useful one:
   scenarios 26, 27 and 28, about the gate, the family and the references.
+- Scenarios 29 and 30 (preferences consulted, brand of the sender, objects of the product) neither.
 - Nobody has seen a model go through the whole gate in a clean session.
 - No email was opened in real Gmail or Outlook: only in a browser and in simulations.
 - The links to Email Love are those the connector returned; the site refuses automatic checks.

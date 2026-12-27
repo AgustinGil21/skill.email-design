@@ -11,7 +11,8 @@ The compact version of `workflows/create.md`.
    happened just before, what they fear.
 2. **Kind.** Transactional or marketing. Read its pattern (`knowledge/patterns/README.md`).
 3. **Ask, and wait.** Two to four questions with options and a recommendation; always for a new sender, for a known one
-   only what this email adds (`workflows/create.md`, step 2). Skip what is already answered.
+   only what this email adds (`workflows/create.md`, step 2). Skip what is already answered. **Alignment, buttons,
+   place of the logo and tone are consulted**, once per sender: they are preferences, not rules.
 4. **One sentence.** "After reading this they know ___ and do ___." Two "ands": two emails.
 5. **Slop core list** (`knowledge/slop/README.md`).
 6. **Inbox first.** Sender, three subjects, three preheaders, a recommendation.

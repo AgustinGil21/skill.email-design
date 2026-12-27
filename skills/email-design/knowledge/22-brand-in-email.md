@@ -50,7 +50,8 @@ what makes them open it is what does.
 
 | | Constant in every email | Free in each one |
 | --- | --- | --- |
-| **Logo** | File, size, place, space around it | |
+| **Logo** | File, size, place (the one chosen in "Preferences"), space around it | |
+| **Alignment and buttons** | The rule that was chosen, also if it is "by content" | |
 | **Color** | Each role, always the same value: ink, action, background, in light and dark | One color or scene of the idea, written in the sheet |
 | **Type** | Stack, two or three sizes of headline, text size | Which of those sizes |
 | **Button** | Color, shape, height, type | The verb |
@@ -78,9 +79,26 @@ Do not fill the gap with a trend. Take the subject: the material, tools, places,
 world. A wheel workshop has order tickets and metric sizes; a theater has black, one light and an hour. See
 [26-art-direction](26-art-direction.md).
 
+## Whose email is it?
+
+**Of whoever sends it, not of the customer it speaks about.** A tool that writes about a team, an account or an
+organization uses **its own** colors, logo and signature; the organization is named in the text. An email that changes
+color according to who triggers it stops looking like the product, and is trusted less.
+
+| The reader deals with | Brand of the email |
+| --- | --- |
+| The product: they have an account in it, although an organization invited them | The product |
+| A shop, a clinic, a school that uses a platform to write to its own clients | The shop: next section |
+
+In doubt: who is in the From, and whom would the reader ask for help?
+
+**In commercial emails, first who buys from whom.** Plans, sponsorships and subscriptions are easy to tell backwards.
+Confirm what is contracted, with whom and who pays, and speak of what the plan enables in the product.
+
 ## Emails sent in somebody else's name
 
-Platforms that send for their customers (shops, booking, invoicing): the customer is the sender the reader knows.
+Platforms that send for their customers (shops, booking, invoicing) to people who deal only with that customer: the customer
+is the sender the reader knows.
 Their name and color go first, yours in the footer. Limit what they can break: check contrast of any color they choose
 and pick the text color for them; accept any logo shape in a box with maximum height; give a default that looks good
 with nothing filled. [QuickBooks](https://mobbin.com/screens/1e1e7d7e-71a6-4569-8ae2-815eee18367c) and

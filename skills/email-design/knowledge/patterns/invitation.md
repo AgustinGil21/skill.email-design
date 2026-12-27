@@ -5,6 +5,8 @@
 ## Decide first
 
 - **The person is the news**, not your brand: "Marta Rinaldi invited you to Harbour Lane".
+- **The look is that of the product**, although an organization invites: it is named in the text, without its colors
+  ([22-brand](../22-brand-in-email.md), "Whose email is it?").
 - **What will happen on accepting**: account creation, visibility for others, cost. Say it before the click.
 - **Message from the inviter**: allowed, short, quoted and escaped. It is a door for spam: limit and moderate.
 

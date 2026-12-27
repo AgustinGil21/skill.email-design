@@ -18,6 +18,11 @@
 4. What happens with their data if they leave.
 5. Price if it changes: before and after, from when.
 
+## Several states
+
+About to end, grace, suspended, limit exceeded: one email for each ([23-lifecycle](../23-lifecycle-and-sequences.md), "One
+email for each state").
+
 ## Copy
 
 - Subject: "Fieldnote renews on 14 January: €96.00". Preheader: "Change or cancel before the 13th, in two steps."

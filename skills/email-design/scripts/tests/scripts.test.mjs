@@ -254,6 +254,13 @@ test('slop: phrases by language, emoji, fake replies and stripes, without touchi
   for (const file of templates) assert.deepEqual(findSlop(read(EMAILS, file), file === 'event-reminder.html' ? es : en, { path: file }), [], file);
 });
 
+test('slop: supposed gender, filler and narrated buttons, without flagging the rewritten sentence', async () => {
+  const lexicon = await loadLexicon(['es', 'en']);
+  const hits = (text) => findSlop(text, lexicon, { path: 'a.txt' }).length;
+  for (const text of ['Bienvenido a Ostra', 'Usted fue invitada al equipo', 'La clave se cambió exitosamente', 'Haga clic en el botón de abajo', 'Your password was changed successfully', 'Click the button below']) assert.equal(hits(text), 1, text);
+  for (const text of ['Le damos la bienvenida a Ostra', 'Un mail de bienvenida', 'Marta le envió una invitación', 'La clave se cambió', 'Your password was changed']) assert.equal(hits(text), 0, text);
+});
+
 test('freshness: valid, malformed and expired stamps', () => {
   const stamp = '> Verified: 2026-12-26 · Review by: 2027-06-30 · Time-sensitive: rules.';
   assert.deepEqual(readStamp(stamp), { verified: '2026-12-26', reviewBy: '2027-06-30', what: 'rules.' });
@@ -270,6 +277,7 @@ test('brand sheet: a complete one opens the gate and the empty template does not
   for (const rule of ['cell-empty', 'section-thin', 'values']) assert.ok(template.has(rule), rule);
   assert.ok(errors(sheet.replace(/^## Reader$/m, '## Audience')).includes('section-missing'));
   assert.ok(errors(sheet.replace('| logo.png | High |', '| I remember it | High |')).includes('source-missing'));
+  assert.ok(errors(sheet.replace(/^\| Buttons \|.*\n/m, '')).includes('section-thin'), 'preferences are consulted, not decided in silence');
   assert.ok(errors(sheet.replace(/^\| How far with the tape.*\n/m, '')).includes('section-thin'));
   assert.ok(errors(sheet.replace('"width": 560,', '"width": 560,,')).includes('values'));
   const gap = checkSheet(sheet.replace('Name with a pebble', '[data: logo file] Name with a pebble'));

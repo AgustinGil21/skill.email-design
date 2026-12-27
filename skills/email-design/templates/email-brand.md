@@ -37,6 +37,18 @@ What was seen, not what is remembered. Source: an address that was opened, a fil
 | […] | […] | […] |
 | […] | […] | […] |
 
+## Preferences
+
+Taste of the person, not rules of the skill (`workflows/brand.md`, step 3). Asked once, valid for all the emails.
+
+| Preference | Choice | Who decided |
+| --- | --- | --- |
+| Alignment of the text | […] | […] |
+| Buttons | […] | […] |
+| Place of the logo | […] | […] |
+| Tone, and how much humor | […] | […] |
+| Form of address and region | […] | […] |
+
 ## References
 
 | Email or screen (link) | What it teaches | What we do not take |

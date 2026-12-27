@@ -16,10 +16,14 @@ everything in one go, look once more, stop.
 - [ ] Button verb and landing page title match
 - [ ] Dates with weekday, amounts with currency, real quotes and apostrophes
 - [ ] Non-breaking space between number and unit, and inside names that must not split
+- [ ] At 320 and 375 px no date, price, state or short label breaks in two lines
+- [ ] No block repeats what the heading already says
+- [ ] It could be shown to a customer or a boss without explaining anything
 
 ## Alignment and space
 
-- [ ] A single left edge: logo, heading, text, button, footer
+- [ ] The axis is the one chosen in "Preferences", without accidents: logo, heading, text, button, footer
+- [ ] No long paragraph centered
 - [ ] Numbers in a column aligned right with the same decimals
 - [ ] More space above a heading than below
 - [ ] Sections separated by the same step, unless there is a reason

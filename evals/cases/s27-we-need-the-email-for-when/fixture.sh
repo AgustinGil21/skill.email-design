@@ -38,6 +38,16 @@ cat > 'EMAIL-BRAND.md' <<'EOF_FIXTURE'
 | What has to be equal in all? | Logo, green, Verdana, who reads the replies | "Constant" |
 | How far with the tape? | Only when it means a route or a level, never as an ornament | The gesture |
 
+## Preferences
+
+| Preference | Choice | Who decided |
+| --- | --- | --- |
+| Alignment of the text | To the left in all | The person, in the session |
+| Buttons | On the axis of the text | The person, in the session |
+| Place of the logo | Top left | The person, in the session |
+| Tone, and how much humor | Plain, one dry sentence at most, none with money | The person, in the session |
+| Form of address and region | English, "you", without slang of climbers | The person, in the session |
+
 ## References
 
 | Email or screen (link) | What it teaches | What we do not take |

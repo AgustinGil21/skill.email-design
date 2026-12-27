@@ -26,6 +26,8 @@ Look for each row, and write **where you saw it**. Follow the order: the first s
 | What it sells, to whom, what makes it different | Project, home page, "about", pages of plans |
 | Color with its role, type, shapes, pictures | Screens and CSS of the product today; brand or press page |
 | Logo: file, versions, clear space, what is forbidden | Project; brand or press page. Never redrawn |
+| The objects its emails will show (order, ticket, event, plan) as they look in the product: fields, order, states, icons, colors | Screens and components of the product |
+| Who sends, who pays and for what | Plans, terms, From of its emails |
 | Voice, with two or three real sentences | Interface, help pages, emails, notices of errors. Not only advertising |
 | Emails it already sends | The person's inbox; project; galleries (`workflows/reference.md`), by **brand** |
 | How its readers check that an email is really theirs | Its help and security pages. It changes links, sender and warnings |
@@ -76,6 +78,27 @@ would change the design. Do not ask what is in front of you, nor "do you like it
 | What they like, and what they cannot stand | "Show me one email you would sign, and one you hate" |
 | What is true | Hours, prices, conditions, who answers |
 
+### Preferences: consult them, do not decide them in silence
+
+Alignment and tone are taste as much as craft: there is no right answer for everybody. Unless the sheet, the emails of
+the sender or the person already say it, include them in the round, **together in one question**, with your
+recommendation and its reason:
+
+| Preference | Options, and what each one gives |
+| --- | --- |
+| **Alignment** | Everything to the left: calm, good with data and lists · Centered in short emails with one action and no data, to the left in the rest: each kind has its shape · Centered |
+| **Buttons** | On the axis of the text · Always centered, full width on phones: found in the same place in every email |
+| **Logo** | Top left, also when the body is centered: recognized at a glance · Centered · On the object of the idea |
+| **Tone** | Formal and neutral, as a bank or serious software · Close and plain · With the personality of the brand, humor included |
+| **Form of address and region** | usted, tú, vos; neutral, or of one country |
+
+An informal app does not prove that its emails want to be informal: ask. The answer goes to "Preferences" in the sheet and
+holds for all the emails of that sender, so it is asked **once**. If nobody answers, write what you assumed: alignment
+by content, and a formal, neutral tone when there is no evidence of another.
+
+What is not a preference: a long paragraph is not centered (each line starts in another place), and what is chosen is
+the same in the whole family.
+
 - Everything seems decided: confirm the reading and ask the two things with most risk. One short message.
 - **"Surprise me"** gives freedom over the look. It does not say who reads, what is true, nor what cannot change.
 - They answer half: use it, and ask again only for what blocks. If they say not to ask, do not insist: assume, and
@@ -92,7 +115,7 @@ closest world; one of the same situation; one of another sector. How to search: 
 
 This is what makes a family (`knowledge/22-brand-in-email.md`, "Coherence"):
 
-- **Constant**: logo with its place and size, roles of color, type and its scale, button, voice and form of address,
+- **Constant**: the preferences of step 3, logo with its place and size, roles of color, type and its scale, button, voice and form of address,
   ending with its legal identity, one or two gestures.
 - **Free**: the idea, the structure, the picture, how loud it is.
 
